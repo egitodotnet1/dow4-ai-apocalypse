@@ -1,0 +1,63 @@
+{
+  "command": "verify",
+  "failed": 0,
+  "live_check": "not run",
+  "units": [
+    {
+      "id": "eldar_vypers",
+      "lod": {
+        "0": {
+          "max_vertex_error": 5.347186871063059e-07,
+          "slices": 17,
+          "triangles": 5981,
+          "vertices": 5997
+        }
+      },
+      "matched_clips": 13,
+      "mode": "all",
+      "status": "verified"
+    },
+    {
+      "id": "eldar_fire_prism",
+      "lod": {
+        "0": {
+          "max_vertex_error": 3.710504119514013e-07,
+          "slices": 22,
+          "triangles": 5503,
+          "vertices": 5956
+        }
+      },
+      "matched_clips": 14,
+      "mode": "all",
+      "status": "verified"
+    },
+    {
+      "id": "tyranids_trygon",
+      "lod": {
+        "0": {
+          "max_vertex_error": 1.6714573733978e-06,
+          "slices": 9,
+          "triangles": 6088,
+          "vertices": 3685
+        }
+      },
+      "matched_clips": 33,
+      "mode": "all",
+      "status": "verified"
+    },
+    {
+      "id": "tyranids_carnifex_tervigon",
+      "lod": {
+        "0": {
+          "max_vertex_error": 1.4033413848757448e-06,
+          "slices": 11,
+          "triangles": 10717,
+          "vertices": 13392
+        }
+      },
+      "matched_clips": 62,
+      "mode": "all",
+      "status": "verified"
+    }
+  ]
+}

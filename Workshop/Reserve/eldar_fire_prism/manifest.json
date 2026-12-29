@@ -1,0 +1,181 @@
+{
+  "schema": "aia.converted.1",
+  "entity": "eldar_fire_prism",
+  "animator": "art/ebps/races/eldar/troops/fire_prism_codex",
+  "module": "UltimateApocalypse_18955a_hotfix2",
+  "sourceAssignment": "direct Lua assignment matched",
+  "exportField": "Luis Melo",
+  "credit": "../Notices/CREDITS.md",
+  "logicalSources": {
+    "art/ebps/races/eldar/texture_share/falcon_upgrades.rsh": {
+      "bytes": 351036,
+      "sha256": "49152508b9197407ddbf840874928fe053fe6a916c839fa6050df8af64895403",
+      "crc32": "DD31544F",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/falcon_upgrades_default.wtp": {
+      "bytes": 2621885,
+      "sha256": "dcca72fb54335f3d0d5f65c7a468ef48896a2652f7c68515fade750922a69907",
+      "crc32": "52B25805",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/fire_prism.rsh": {
+      "bytes": 176264,
+      "sha256": "840ef83a3a1bd29709d02b9c4669d962ffd7a62cf30b457c2b8e98f1036b8069",
+      "crc32": "B820C0C0",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/fire_prism_default.wtp": {
+      "bytes": 1180076,
+      "sha256": "958199a8a4652666f9d8a4a195bbf9931ac0c8672c0853601eb6171ff456c11e",
+      "crc32": "8A0DC494",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/grav_platform_shield.rsh": {
+      "bytes": 88912,
+      "sha256": "4c37e9bbb8d998025c9001b3bcdbec22854ce8f53ac3da683dcf54f2166ad463",
+      "crc32": "37F050A5",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/grav_tank.rsh": {
+      "bytes": 569950,
+      "sha256": "1b80c04baa2ce5fe5168f1aba092dae231bcf66b2eb1b34cbc35dfb7bfefbe33",
+      "crc32": "F413804A",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/grav_tank_default.wtp": {
+      "bytes": 2621895,
+      "sha256": "1a910b431968daad8555296eb1e5a648a31971bc126322a363a17b72337d7ba8",
+      "crc32": "15ED1297",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/grav_tank_top.rsh": {
+      "bytes": 569974,
+      "sha256": "4bb60360937dd95c948b39b67368af03783aa5182a590d9e91d3a68366072d89",
+      "crc32": "00922485",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/grav_tank_top_default.wtp": {
+      "bytes": 2621935,
+      "sha256": "61e81a02450c5b605926a42bb318c0d8c242589b6257833dbbddb241469658e5",
+      "crc32": "67155FE5",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/troops/falcon_grav_tank.whm": {
+      "bytes": 388293,
+      "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+      "crc32": "CDBCE1AE",
+      "roles": [
+        "external_clips"
+      ],
+      "layer": "w40k",
+      "mod_root": null
+    },
+    "art/ebps/races/eldar/troops/fire_prism_codex.whe": {
+      "bytes": 25963,
+      "sha256": "81066378c80f4cb5364657133148cfcecbe544266da079fa78ffe621ca6243a8",
+      "crc32": "FE3C4A16",
+      "roles": [
+        "whe"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/troops/fire_prism_codex.whm": {
+      "bytes": 321606,
+      "sha256": "800d26b8861a19f46e359f2a566444990d746169747a0057b03024aafe7c517b",
+      "crc32": "0F44EA46",
+      "roles": [
+        "whm"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "attrib/ebps/races/eldar/troops/eldar_fire_prism.lua": {
+      "bytes": 152093,
+      "sha256": "b09cb09e0ad9fef475e49a9aa61a44b7fd004ac1986d1c774f26b0f02851f9fa",
+      "crc32": "71AA816E",
+      "roles": [
+        "entity"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    }
+  },
+  "files": {
+    "model.json": "63379e82abe2ac7335c975ca406a2d29637d09ab1056b02e031cee4d7dcf442c",
+    "audit.json": "7255618d0642eafbdd798fc58e3059da617d009edc35a10ba45e2fddf4e581cc",
+    "eldar_fire_prism.glb": "c511929759acd264a2af14e2fe9d2e70d523f8cfbd803b8435829e7ffee3e92b",
+    "textures/000_albedo.png": "4a9f79db1bcf7dea664486c0472f635ceb44318c2c322d0066623b8be1b978d6",
+    "textures/000_dirt.png": "59d3fefee0c2a9aec9f96787c1489462a6a936316915a962ab6962074f480b7a",
+    "textures/000_layer_0.png": "c998a29f001713326b014645117c23a8596fa73037db8f6fcac774e17e599acd",
+    "textures/000_layer_1.png": "36e983763b4254f9c9da3d88d1ddca9639475b984e358dd145924f08d6822e23",
+    "textures/000_layer_2.png": "75f95ad2f6b73b7d9a299246e3d9dcf9b63a2c5745d16b8d70abdb8672d2fc1c",
+    "textures/000_layer_3.png": "60b5e0df3315eecd8309e83bf2a315bfe9acdef6af5a5b9522df0608c2348f7b",
+    "textures/000_layer_4.png": "908faf29cc660a1c4b07f561304e04b3c3fcdbdfe35497688b12402589c8bd13",
+    "textures/000_layer_5.png": "58e23448ee2dac58fee30f865d229d1cc223405690b9bcfb23f65ad5b594c40e",
+    "textures/001_albedo.png": "308aba1757b35b0d7f2b93b4a018af5eaa789b679a113b33611f16ab675dff93",
+    "textures/001_dirt.png": "44e4359c37bf09d683bc7ce082b4a1b7b4479a3507dd5a27174f01fd9fbf5ba6",
+    "textures/001_layer_0.png": "883c6047af579881a993343333ce2aa4d2700dba1f2b53ba9f74a2d93486f817",
+    "textures/001_layer_1.png": "b5c560f24c85ad76cb7c08d1146a4a30abe733eef1f972012c65b7b79482620a",
+    "textures/001_layer_2.png": "135d071ee69f4bf35358addde3112d5b896b8f776ac253d4742d0e69bf7414f4",
+    "textures/001_layer_3.png": "45c150d196c31a03f6d463034981ccad7172ab32adbbc4fb1db7582e751c2ce0",
+    "textures/001_layer_4.png": "4a9d9d5868380e533d064910231374997d8b8d5cbd9a45eb971adec4d4ffaf17",
+    "textures/001_layer_5.png": "eede41622337e34f37cc6ab6a38b5a25bf3e7ad45f1c57285823e0d8324a91e3",
+    "textures/002_albedo.png": "766a57dc90a665e5b887df78fc05504634b8beecd871269243e414181c5da67f",
+    "textures/002_dirt.png": "bd2ee442cdf704f6c1c44a20cef6e42d667abb11aa1e58c563e106756463c5fd",
+    "textures/002_layer_0.png": "efc8912fc1624a804f25c537ddb9a18e916e33df3db2fee3bf5da50e99f60027",
+    "textures/002_layer_1.png": "5179bb11977a61088666fded7a427eebeced62b4ce87ffe3623f124031707ebe",
+    "textures/002_layer_2.png": "6283762667e30430a9cdf1cfe98bf7f09a58e94e0cba902258ced449ea7b01f2",
+    "textures/002_layer_3.png": "498be1e9983dc67185f76d7006fc72c3d792655a58a35b9c6767ea92f0cfa638",
+    "textures/002_layer_4.png": "2860370550c03ead1c3f48a9b6ecdd03f70ebf990eea01196bbb11987a626840",
+    "textures/002_layer_5.png": "bee2af5fbaa2fdaedb6634f6101be4e6853015653454bc45e4a4e98dac019f5e",
+    "textures/003_albedo.png": "16ad995a09ceb79459ad77d2ceab781fc5ceca8333c29f2441a84e8963c03345",
+    "textures/004_albedo.png": "1cac8beeb97f358c8b5c8de646b78c48934503b5dc1eee23cacbbecaa9d840cd",
+    "textures/004_dirt.png": "201c68b0192baa60fb892613671308f759e5e5cc1f25c7fd379c9e56f1d53f83",
+    "textures/004_layer_0.png": "d4046882b159fd7030073ad6a4433eade4b03187086fc40dd06f6c89b77fc2bc",
+    "textures/004_layer_1.png": "215165b58fbb4987fedfbb2cfe3761d1738a0f11caf21fb4c427fb4c40c7576f",
+    "textures/004_layer_3.png": "81999516e473291ca1a2dd94d6a9763a93b39689b35f6b063570908390ce6221",
+    "textures/004_layer_4.png": "49f52b6fdfe2a9ce9f5935cd10fa92c36f013ef0fa7c6e579844ff172abad3c7",
+    "textures/004_layer_5.png": "84e0c15e5ab3aa79e8dd740f3a593921a804c82d73686d3fab0f19e6dc72ca69"
+  },
+  "scope": "Converted delivery. Source paths record provenance only.",
+  "liveCheck": false,
+  "limits": "Ten motions use the Falcon rig. Two tracks have no matching joint. Team colours leave the shield untouched."
+}

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; script-src 'sha256-@HASH@'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>AI Apocalypse · Reserve collection</title>
+<style>
+:root{color-scheme:dark;--bg:#101316;--ink:#eeeae1;--faint:#9ca8ac;--line:#32383d;--tint:#9dddd5;--mono:"Cascadia Mono",Consolas,monospace}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);margin:0;font:15px/1.45 "Segoe UI",Arial,sans-serif}
+header,nav,.stagebar,.end,.inline,.chiprow,.bar,.timeline,.wordmark{display:flex;align-items:center}
+header{justify-content:space-between;border-bottom:1px solid var(--line);height:66px;padding:0 clamp(18px,3vw,52px);gap:22px}
+.wordmark{gap:14px;font-size:15px;font-weight:650;letter-spacing:.13em;text-transform:uppercase;white-space:nowrap}
+.wordmark svg{width:38px;fill:var(--tint)}
+.tiny,dt,.headtxt,.number,.count,.label,.fraction,small{font:12px/1.4 var(--mono);letter-spacing:.065em;text-transform:uppercase;color:var(--faint)}
+.tiny span,.label,.fraction{color:var(--tint)}
+main{max-width:1730px;margin:auto;padding:24px clamp(18px,3vw,52px) 28px}
+button,select,input{font:inherit;color:inherit;cursor:pointer;min-width:0;accent-color:var(--tint)}
+button,select{border:1px solid #414950;background:#1b2025;border-radius:5px;padding:9px 12px}
+button:hover,select:hover{background:#2b3539;border-color:#78878a}
+button[aria-pressed="true"]{color:var(--tint);border-color:var(--tint)}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:2px solid var(--tint);outline-offset:3px}
+nav{gap:0;border:1px solid var(--line);border-radius:6px 6px 0 0;overflow:hidden;background:#15191d}
+nav button{background:none;color:#bcc2c3;text-align:left;border-radius:0;border:0;flex:1;position:relative;display:flex;align-items:center;gap:14px;padding:15px 20px;min-height:69px}
+nav button+button{border-left:1px solid var(--line)}
+nav button[aria-pressed="true"]{color:var(--ink);background:color-mix(in srgb,var(--tint) 9%,#11171b);box-shadow:inset 0 3px var(--tint);border-color:var(--line)}
+nav button[aria-pressed="true"] .number{color:var(--tint)}
+.number{font-size:13px}
+nav strong{font-size:16px;font-weight:600;display:block}
+nav small{display:block;font-size:10px}
+article{display:grid;grid-template-columns:minmax(0,1fr) 326px;border:1px solid var(--line);border-top:0;border-radius:0 0 6px 6px;overflow:hidden}
+#plate{background:#101517;display:flex;min-width:0;flex-direction:column}
+#stage{position:relative;flex:1;min-height:clamp(460px,56vh,870px);overflow:hidden;background:radial-gradient(ellipse 67% 80% at 47% 45%,color-mix(in srgb,var(--tint) 16%,#172126) 0%,#161f24 58%,#11171b 91%)}
+#stage::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#d5e7ec08 1px,transparent 1px),linear-gradient(90deg,#d5e7ec08 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(to top,#000,transparent 81%)}
+#stage::after{content:"";position:absolute;bottom:9%;left:17%;right:17%;height:9%;pointer-events:none;background:radial-gradient(ellipse,#04090c73,transparent 67%);filter:blur(6px)}
+canvas{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:1}
+#model{touch-action:none;cursor:grab}
+#model:active{cursor:grabbing}
+#joints{pointer-events:none;z-index:2}
+.stagebar,.chiprow{position:absolute;left:22px;right:22px;justify-content:space-between;gap:10px;pointer-events:none;z-index:3}
+.stagebar{top:21px}
+.chiprow{bottom:17px}
+.chiprow button,.stagebar button{pointer-events:auto}
+.chiprow button{background:#13191ed9;padding:7px 12px;font-size:13px}
+.stagebar .headtxt{font-weight:600;color:#b5c7ca}
+#message{position:absolute;z-index:5;inset:0;display:grid;place-content:center;padding:20px;text-align:center;background:#13191eee}
+#message[hidden]{display:none}
+aside{background:#171b1f;border-left:1px solid var(--line);padding:25px 23px}
+h1{font-size:clamp(33px,3.4vw,46px);line-height:1.07;margin:8px 0 16px;font-weight:510;letter-spacing:-.038em}
+p{font-size:14px;color:#bfc7c8;margin:10px 0 18px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:15px 22px;margin:20px 0;border-block:1px solid var(--line);padding:18px 0}
+dt{font-size:10.5px}
+dd{margin:1px 0 0;font:21px/1.3 var(--mono);letter-spacing:-.04em}
+label{display:block}
+label:not(.inline)>span{display:block;margin-bottom:7px}
+select{width:100%;background-color:#101518;min-height:40px;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;font-size:14px;padding:7px 9px}
+aside>label{margin:16px 0}
+.inline{gap:10px}
+.inline label{flex:1}
+#paint{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:10px 0}
+#paint label{padding:2px 0 4px}
+input[type=color]{width:100%;height:29px;background:transparent;border:1px solid #727b7d;padding:0;border-radius:3px}
+#paint span{letter-spacing:0;font:11px var(--mono);color:#a6b0b3;margin-bottom:4px}
+#paint[hidden]{display:none}
+.bar{justify-content:space-between;gap:10px;margin-top:12px}
+.bar small{font-size:11px}
+#speed{width:85px}
+.controls{border-top:1px solid var(--line);background:#161b1f;padding:18px 23px}
+.timeline{gap:11px;margin-top:15px}
+.timeline button{padding:7px 10px;font-size:15px;min-width:36px;line-height:1.2;height:38px}
+#play{min-width:78px;background:var(--tint);border-color:transparent;color:#10191a;font-weight:620}
+input[type=range]{flex:1;width:100%;height:30px;padding:0;margin:0}
+.fraction{font-size:13px;text-align:right;min-width:9ch}
+#clip{font-family:var(--mono)}
+#clips{flex:1}
+#rate{flex:0 0 auto}
+#help{font:12px/1.6 var(--mono);color:#a5afaf}
+.end{gap:20px;justify-content:space-between;align-items:flex-start;padding-top:21px}
+.end p{margin:0;font-size:13px;color:#97a5a9;max-width:75ch}
+details{font-size:13px;color:#b8c5c8;max-width:54ch}
+summary{cursor:pointer;color:var(--tint);white-space:nowrap;text-align:right}
+details p{padding-top:9px}
+#state{color:var(--tint)}
+@media(max-width:980px){article{grid-template-columns:minmax(0,1fr) 276px}aside{padding:22px 17px}.controls{padding:17px 14px}.timeline{gap:7px}nav button{gap:9px;padding:12px}.headtxt{font-size:10px}.fraction{font-size:12px}#help{font-size:11px}}
+@media(max-width:760px){header{height:54px}.tiny{font-size:10px}.wordmark{font-size:12px;gap:8px}.wordmark svg{width:29px}main{padding:14px 13px 24px}nav button{justify-content:center;padding:12px 2px;min-height:59px}nav small{font-size:9px;letter-spacing:.02em}.number{display:none}nav strong{font-size:14px;font-weight:550}article{grid-template-columns:1fr}aside{border-left:0;border-top:1px solid var(--line);padding:20px}#stage{min-height:clamp(286px,50vh,465px)}.stagebar,.chiprow{left:14px;right:14px}.stagebar{top:12px}.chiprow{bottom:12px}.end{display:block}summary{text-align:left;margin-top:12px}.timeline{gap:6px}.timeline button{min-width:31px;padding:5px}#play{min-width:60px;font-size:14px}.controls{padding:13px 10px}h1{font-size:33px}dl{grid-template-columns:repeat(4,1fr);gap:9px}dd{font-size:17px}.inline{gap:8px}.fraction{min-width:8ch;font-size:11px}.tiny span,#help span{display:none}#help{font-size:10px}.stagebar .headtxt{max-width:58%}}
+@media(max-width:409px){nav strong{font-size:12px}.tiny{font-size:9px}.wordmark{font-size:11px}.timeline button{min-width:27px}.fraction{letter-spacing:0}.timeline{gap:4px}#speed{width:74px}dt{font-size:9px}}
+</style>
+</head>
+<body>
+<header>
+<div class="wordmark"><svg viewBox="0 0 50 32" aria-hidden="true"><path d="M1 27 14 3h5l-3 6-10 18zm10 0L24 3h3l13 24h-6l-9-17-9 17zm11 0 3-6 3 6zm10-24h5l13 24h-5z"/></svg>AI Apocalypse</div>
+<div class="tiny"><span>Workshop &nbsp; / &nbsp;</span> Reserve collection</div>
+</header>
+<main>
+<nav id="units" aria-label="Choose a unit"></nav>
+<article>
+<section id="plate" aria-label="Animated model">
+<div id="stage">
+<div class="stagebar"><span class="headtxt" id="identity">Preparing</span><span class="headtxt" id="state" role="status">Local files</span></div>
+<canvas id="model" tabindex="0" aria-label="Drag to orbit, scroll to zoom, or use arrow keys to turn. Press F to frame the current pose."></canvas>
+<canvas id="joints" aria-hidden="true"></canvas>
+<div class="chiprow"><div class="inline"><button id="rig" aria-pressed="false">Rig</button><button id="spin" aria-pressed="false">Orbit</button></div><button id="fit" title="Reframe the current pose (F)">Frame pose</button></div>
+<div id="message">Opening the converted models…</div>
+</div>
+<div class="controls">
+<div class="inline">
+<label id="clips"><span class="headtxt">Animation</span><select id="clip"></select></label>
+<label id="rate"><span class="headtxt">Speed</span><select id="speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option><option value="2">2×</option></select></label>
+</div>
+<div class="timeline">
+<button id="play" aria-keyshortcuts="Space">Play</button><button id="prev" aria-label="Previous frame" title="Previous frame">‹</button>
+<input type="range" id="time" aria-label="Animation frame" min="0" max="1" step="1" value="0">
+<button id="next" aria-label="Next frame" title="Next frame">›</button><output id="number" class="fraction" for="time"></output>
+</div>
+<div class="bar"><span id="help">Drag to rotate · Scroll to zoom<span> · Space to pause</span></span><small id="duration"></small></div>
+</div>
+</section>
+<aside>
+<div class="label" id="faction"></div><h1 id="name"></h1>
+<p id="note"></p>
+<dl>
+<div><dt>Clips</dt><dd id="takes"></dd></div>
+<div><dt>Frames</dt><dd id="frames"></dd></div>
+<div><dt>Joints</dt><dd id="bones"></dd></div>
+<div><dt>Triangles</dt><dd id="tri"></dd></div>
+</dl>
+<label><span class="headtxt">Visible parts</span><select id="parts"></select></label>
+<label><span class="headtxt">Surface</span><select id="mode"><option value="1">Team colour study</option><option value="0">Original albedo</option><option value="2">Neutral clay</option><option value="3">Team masks</option></select></label>
+<div id="paint"></div>
+<div class="bar"><button id="reset">Reset view</button><button id="restore">Reset paint</button></div>
+<p id="context"></p>
+</aside>
+</article>
+<div class="end">
+<p>Offline model review. Clip playback uses the recorded joint keys. The part and colour controls are visual studies. Gameplay conditions, team presets, effects and sounds require a separate runtime check.</p>
+<details><summary>Credits and sources</summary>
+<p>AI Apocalypse by Demeisen. Ultimate Apocalypse, Tyranids_Art, Relic Entertainment and the original Dawn of War contributors. Warhammer 40,000 belongs to Games Workshop. The author list and component terms accompany these files.</p>
+<p>Model export fields include Marco Melo, Luis Melo, Jschober, Marcos2_Admin and Warsmith. Credit to 星辰StarrySky for the described review workflow.</p>
+</details>
+</div>
+</main>
+@DATA@
+<script>@CODE@</script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+{
+  "accepted": false,
+  "aia_adapt": false,
+  "faction": "both",
+  "mode": "original",
+  "ok": false,
+  "pairs_verified": 4,
+  "schema": "aia.restore.1",
+  "scope": "full",
+  "units": [
+    {
+      "active_module": "UltimateApocalypse_18955a_hotfix2",
+      "animator": "art/ebps/races/eldar/troops/vyper_codex",
+      "dependencies": {
+        "clips_resolved": 22,
+        "files_checked": 11,
+        "materials": 5,
+        "missing": [
+          {
+            "any_of": [
+              "art/ebps/races/eldar/texture_share/grav_platform_shield_default.wtp",
+              "art/ebps/races/eldar/texture_share/grav_platform_shield.wtp"
+            ],
+            "kind": "team_mask",
+            "required": false,
+            "shader": "art/ebps/races/eldar/texture_share/grav_platform_shield"
+          }
+        ],
+        "providers": {
+          "art/ebps/races/eldar/troops/falcon_grav_tank.whm": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0"
+        },
+        "state": "blocked",
+        "whe_xrefs": 2
+      },
+      "entity": "attrib/ebps/races/eldar/troops/eldar_vypers.lua",
+      "entity_check": "direct Lua assignment matched",
+      "files": {
+        "whe": {
+          "bytes": 20720,
+          "crc32": "FDB711BB",
+          "path": "AIA/Factions/Eldar/Animations/UltimateApocalypse_18955a_hotfix2/Data/art/ebps/races/eldar/troops/vyper_codex.whe",
+          "pinned": true,
+          "sha256": "3f813c7465a4b001546e64ccdf896f35a8a12cf6d5c60bf8a75e2465024efa8d"
+        },
+        "whm": {
+          "bytes": 362954,
+          "crc32": "287A4EE1",
+          "path": "AIA/Factions/Eldar/Models/UltimateApocalypse_18955a_hotfix2/Data/art/ebps/races/eldar/troops/vyper_codex.whm",
+          "pinned": true,
+          "sha256": "21708a7369de733c1cc8d6403c3925f194f4522ce8509fe249a966b78c3c87c7"
+        }
+      },
+      "id": "eldar_vypers",
+      "issues": [
+        "animation 'death_1' -> art/ebps/races/eldar/troops/falcon_grav_tank.whm#death_1: death_1: incompatible external bind for grav_tank_body",
+        "animation 'idle_1_hull' -> art/ebps/races/eldar/troops/falcon_grav_tank.whm#idle_1_hull: idle_1_hull: incompatible external bind for grav_tank_body"
+      ],
+      "pair": "verified"
+    },
+    {
+      "active_module": "UltimateApocalypse_18955a_hotfix2",
+      "animator": "art/ebps/races/eldar/troops/fire_prism_codex",
+      "dependencies": {
+        "clips_resolved": 9,
+        "files_checked": 11,
+        "materials": 5,
+        "missing": [
+          {
+            "any_of": [
+              "art/ebps/races/eldar/texture_share/grav_platform_shield_default.wtp",
+              "art/ebps/races/eldar/texture_share/grav_platform_shield.wtp"
+            ],
+            "kind": "team_mask",
+            "required": false,
+            "shader": "art/ebps/races/eldar/texture_share/grav_platform_shield"
+          }
+        ],
+        "providers": {
+          "art/ebps/races/eldar/troops/falcon_grav_tank.whm": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0"
+        },
+        "state": "blocked",
+        "whe_xrefs": 10
+      },
+      "entity": "attrib/ebps/races/eldar/troops/eldar_fire_prism.lua",
+      "entity_check": "direct Lua assignment matched",
+      "files": {
+        "whe": {
+          "bytes": 25963,
+          "crc32": "FE3C4A16",
+          "path": "AIA/Factions/Eldar/Animations/UltimateApocalypse_18955a_hotfix2/Data/art/ebps/races/eldar/troops/fire_prism_codex.whe",
+          "pinned": true,
+          "sha256": "81066378c80f4cb5364657133148cfcecbe544266da079fa78ffe621ca6243a8"
+        },
+        "whm": {
+          "bytes": 321606,
+          "crc32": "0F44EA46",
+          "path": "AIA/Factions/Eldar/Models/UltimateApocalypse_18955a_hotfix2/Data/art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "pinned": true,
+          "sha256": "800d26b8861a19f46e359f2a566444990d746169747a0057b03024aafe7c517b"
+        }
+      },
+      "id": "eldar_fire_prism",
+      "issues": [
+        "animation 'aim_horizontal_left' -> art/ebps/races/eldar/troops/falcon_grav_tank.whm#aim_horizontal_left: aim_horizontal_left: incompatible external bind for bone02",
+        "animation 'aim_horizontal_main' -> art/ebps/races/eldar/troops/falcon_grav_tank.whm#aim_horizontal_main: aim_horizontal_main: incompatible external bind for aim_horizontal_main",
+        "animation 'aim_vertical_main' -> art/ebps/races/eldar/troops/falcon_grav_tank.whm#aim_vertical_main: aim_vertical_main: incompatible external bind for aim_vertical_main",
+        "animation 'aim_vertical_right' -> art/ebps/races/eldar/troops/falcon_grav_tank.whm#aim_vertical_right: aim_vertical_right: incompatible external bind for aim_vertical_right",
+        "animation 'death_1' -> art/ebps/races/eldar/troops/falcon_grav_tank.whm#death_1: death_1: incompatible external bind for grav_tank_body",
+        "animation 'fire_twin' -> art/ebps/races/eldar/troops/falcon_grav_tank.whm#fire_twin: fire_twin: incompatible external bind for twin_linked_shur_cats_base",
+        "animation 'idle_1_hull' -> art/ebps/races/eldar/troops/falcon_grav_tank.whm#idle_1_hull: idle_1_hull: incompatible external bind for grav_tank_body",
+        "animation 'idle_2_twin' -> art/ebps/races/eldar/troops/falcon_grav_tank.whm#idle_2_twin: idle_2_twin: incompatible external bind for twin_linked_shur_cats_base",
+        "animation 'idle_3_twin' -> art/ebps/races/eldar/troops/falcon_grav_tank.whm#idle_3_twin: idle_3_twin: incompatible external bind for twin_linked_shur_cats_base"
+      ],
+      "pair": "verified"
+    },
+    {
+      "active_module": "Tyranids_Art",
+      "animator": "art/ebps/races/tyranids/troops/trygon",
+      "dependencies": {
+        "clips_resolved": 33,
+        "excluded_helper": {
+          "constant_uv": [
+            0.0,
+            7.006492321624085e-45
+          ],
+          "joint": 7,
+          "name": "trygon_head-ctrl",
+          "parent": "trygon_neck",
+          "scope": "material-check-only",
+          "shader": "08 - default",
+          "slice": 9,
+          "vertices": 36,
+          "vtype": 37,
+          "whm_sha256": "8941dc16b308f4326a54e973bf154da1461c63a83b58c05219884e3901b480ae"
+        },
+        "files_checked": 3,
+        "materials": 1,
+        "missing": [],
+        "providers": {},
+        "state": "checked",
+        "whe_xrefs": 0
+      },
+      "entity": "attrib/ebps/races/tyranids/troops/tyranids_trygon.lua",
+      "entity_check": "direct Lua assignment matched",
+      "files": {
+        "whe": {
+          "bytes": 18262,
+          "crc32": "DFCCED88",
+          "path": "AIA/Factions/Tyranids/Animations/Tyranids_Art/Data/art/ebps/races/tyranids/troops/trygon.whe",
+          "pinned": true,
+          "sha256": "a471d2c8e8b4c1f37cde2a3d306bf456198da030291d43906187b11b95f00063"
+        },
+        "whm": {
+          "bytes": 1211681,
+          "crc32": "F96BB93D",
+          "path": "AIA/Factions/Tyranids/Models/Tyranids_Art/Data/art/ebps/races/tyranids/troops/trygon.whm",
+          "pinned": true,
+          "sha256": "8941dc16b308f4326a54e973bf154da1461c63a83b58c05219884e3901b480ae"
+        }
+      },
+      "id": "tyranids_trygon",
+      "issues": [],
+      "pair": "verified"
+    },
+    {
+      "active_module": "UltimateApocalypse_18955a_hotfix2",
+      "animator": "art/ebps/races/tyranids/troops/carnifex_uber",
+      "dependencies": {
+        "clips_resolved": 70,
+        "files_checked": 17,
+        "materials": 8,
+        "missing": [],
+        "providers": {},
+        "state": "checked",
+        "whe_xrefs": 0
+      },
+      "entity": "attrib/ebps/races/tyranids/troops/tyranids_carnifex_tervigon.lua",
+      "entity_check": "direct Lua assignment matched",
+      "files": {
+        "whe": {
+          "bytes": 20385,
+          "crc32": "F8F17CB7",
+          "path": "AIA/Factions/Tyranids/Animations/UltimateApocalypse_18955a_hotfix2/Data/art/ebps/races/tyranids/troops/carnifex_uber.whe",
+          "pinned": true,
+          "sha256": "caa946546439c18d81e15277967b2d78eb3734755329ef54a0e099874c924369"
+        },
+        "whm": {
+          "bytes": 3586975,
+          "crc32": "52FBD126",
+          "path": "AIA/Factions/Tyranids/Models/UltimateApocalypse_18955a_hotfix2/Data/art/ebps/races/tyranids/troops/carnifex_uber.whm",
+          "pinned": true,
+          "sha256": "be8f8fbdf4358d49d74250ec4b5705c9db76cf1b4a7b78c62c1234208d756f2a"
+        }
+      },
+      "id": "tyranids_carnifex_tervigon",
+      "issues": [],
+      "pair": "verified",
+      "shared_animator": "Also used by the Uber. Do not merge entities or copy gameplay."
+    }
+  ]
+}

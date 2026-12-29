@@ -1,0 +1,5493 @@
+{
+  "actions": {
+    "aim_weapons": [
+      [
+        [
+          "aim_main_horizontal",
+          3,
+          null
+        ],
+        [
+          "aim_main_vertical",
+          3,
+          null
+        ],
+        [
+          "aim_right_horizontal",
+          3,
+          null
+        ],
+        [
+          "aim_right_vertical",
+          3,
+          null
+        ],
+        [
+          "aim_left_horizontal",
+          3,
+          null
+        ],
+        [
+          "aim_left_vertical",
+          3,
+          null
+        ]
+      ],
+      []
+    ],
+    "default": [
+      [],
+      [
+        [
+          "vis_all",
+          3,
+          null
+        ],
+        [
+          "aim_weapons",
+          3,
+          null
+        ],
+        [
+          "weapon_main_turret_firing",
+          0,
+          "weapon_main_turret_firing"
+        ],
+        [
+          "weapon_main_turret_idle",
+          2,
+          null
+        ],
+        [
+          "weapon_right_firing",
+          0,
+          "weapon_right_firing"
+        ],
+        [
+          "weapon_left_firing",
+          0,
+          "weapon_left_firing"
+        ],
+        [
+          "move",
+          0,
+          "move"
+        ],
+        [
+          "idle",
+          2,
+          null
+        ]
+      ]
+    ],
+    "die": [
+      [],
+      [
+        [
+          "vis_all_dead",
+          3,
+          null
+        ],
+        [
+          "die_normal",
+          3,
+          null
+        ]
+      ]
+    ],
+    "die_normal": [
+      [
+        [
+          "death",
+          3,
+          null
+        ]
+      ],
+      []
+    ],
+    "idle": [
+      [
+        [
+          "idle_hull_shared",
+          3,
+          null
+        ]
+      ],
+      []
+    ],
+    "jump_breakdown": [
+      [],
+      [
+        [
+          "ref_standard",
+          3,
+          null
+        ],
+        [
+          "weapon_main_turret_firing",
+          0,
+          "weapon_main_turret_firing"
+        ],
+        [
+          "weapon_main_turret_idle",
+          2,
+          null
+        ],
+        [
+          "weapon_right_firing",
+          0,
+          "weapon_right_firing"
+        ]
+      ]
+    ],
+    "jump_flying": [
+      [],
+      [
+        [
+          "ref_standard",
+          3,
+          null
+        ],
+        [
+          "weapon_main_turret_firing",
+          0,
+          "weapon_main_turret_firing"
+        ],
+        [
+          "weapon_main_turret_idle",
+          2,
+          null
+        ],
+        [
+          "weapon_right_firing",
+          0,
+          "weapon_right_firing"
+        ],
+        [
+          "move",
+          3,
+          null
+        ]
+      ]
+    ],
+    "jump_godown": [
+      [],
+      [
+        [
+          "ref_standard",
+          3,
+          null
+        ],
+        [
+          "weapon_main_turret_firing",
+          0,
+          "weapon_main_turret_firing"
+        ],
+        [
+          "weapon_main_turret_idle",
+          2,
+          null
+        ],
+        [
+          "weapon_right_firing",
+          0,
+          "weapon_right_firing"
+        ]
+      ]
+    ],
+    "jump_goup": [
+      [],
+      [
+        [
+          "ref_standard",
+          3,
+          null
+        ],
+        [
+          "weapon_main_turret_firing",
+          0,
+          "weapon_main_turret_firing"
+        ],
+        [
+          "weapon_main_turret_idle",
+          2,
+          null
+        ],
+        [
+          "weapon_right_firing",
+          0,
+          "weapon_right_firing"
+        ]
+      ]
+    ],
+    "jump_setup": [
+      [],
+      [
+        [
+          "ref_standard",
+          3,
+          null
+        ],
+        [
+          "weapon_main_turret_firing",
+          0,
+          "weapon_main_turret_firing"
+        ],
+        [
+          "weapon_main_turret_idle",
+          2,
+          null
+        ],
+        [
+          "weapon_right_firing",
+          0,
+          "weapon_right_firing"
+        ]
+      ]
+    ],
+    "move": [
+      [
+        [
+          "move_shared",
+          3,
+          null
+        ],
+        [
+          "move_star_engines",
+          0,
+          "move_fast_star_engine"
+        ]
+      ],
+      []
+    ],
+    "ref_standard": [
+      [
+        [
+          "vis_standard",
+          3,
+          null
+        ],
+        [
+          "vis_shuriken_cannon",
+          0,
+          "upgrade_main_shuriken_cannon"
+        ],
+        [
+          "vis_shuriken_catapult",
+          2,
+          null
+        ]
+      ],
+      []
+    ],
+    "special_ability_1": [
+      [],
+      [
+        [
+          "vis_all",
+          3,
+          null
+        ],
+        [
+          "aim_weapons",
+          3,
+          null
+        ],
+        [
+          "special_ability__1",
+          3,
+          null
+        ],
+        [
+          "idle",
+          2,
+          null
+        ]
+      ]
+    ],
+    "special_ability__1": [
+      [
+        [
+          "fire_fire_prism_ability",
+          3,
+          null
+        ]
+      ],
+      []
+    ],
+    "thrown": [
+      [],
+      [
+        [
+          "default",
+          3,
+          null
+        ]
+      ]
+    ],
+    "thrown_getup": [
+      [],
+      [
+        [
+          "default",
+          3,
+          null
+        ]
+      ]
+    ],
+    "vis_all": [
+      [],
+      [
+        [
+          "ref_standard",
+          3,
+          null
+        ],
+        [
+          "vis_wargear",
+          3,
+          null
+        ]
+      ]
+    ],
+    "vis_all_dead": [
+      [],
+      [
+        [
+          "ref_standard",
+          3,
+          null
+        ],
+        [
+          "vis_wargear_dead",
+          3,
+          null
+        ]
+      ]
+    ],
+    "vis_wargear": [
+      [
+        [
+          "vis_wargear_holofield",
+          0,
+          "wargear_upgrade_holo_field"
+        ],
+        [
+          "vis_wargear_spirit_stone",
+          0,
+          "wargear_upgrade_spirit_stone"
+        ],
+        [
+          "vis_wargear_star_engines",
+          0,
+          "wargear_upgrade_star_engines"
+        ],
+        [
+          "vis_wargear_vectored_engines",
+          0,
+          "wargear_upgrade_vectored_engines"
+        ]
+      ],
+      []
+    ],
+    "vis_wargear_dead": [
+      [
+        [
+          "vis_wargear_holofield_dead",
+          0,
+          "wargear_upgrade_holo_field"
+        ],
+        [
+          "vis_wargear_spirit_stone_dead",
+          0,
+          "wargear_upgrade_spirit_stone"
+        ],
+        [
+          "vis_wargear_star_engines_dead",
+          0,
+          "wargear_upgrade_star_engines"
+        ],
+        [
+          "vis_wargear_vectored_engines_dead",
+          0,
+          "wargear_upgrade_vectored_engines"
+        ]
+      ],
+      []
+    ],
+    "weapon_left_firing": [
+      [
+        [
+          "fire_fire_prism_2",
+          3,
+          null
+        ]
+      ],
+      []
+    ],
+    "weapon_main_turret_firing": [
+      [
+        [
+          "fire_shuriken_cannon",
+          0,
+          "upgrade_main_shuriken_cannon"
+        ],
+        [
+          "fire_shuriken_catapult",
+          2,
+          null
+        ]
+      ],
+      []
+    ],
+    "weapon_main_turret_idle": [
+      [
+        [
+          "idle_twin_shared",
+          3,
+          null
+        ]
+      ],
+      []
+    ],
+    "weapon_right_firing": [
+      [
+        [
+          "fire_fire_prism",
+          3,
+          null
+        ]
+      ],
+      []
+    ]
+  },
+  "bones": [
+    {
+      "bind_world": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          0.013350069522857666
+        ],
+        [
+          0.0,
+          1.1102230246251565e-16,
+          0.9999999999999999,
+          3.258882999420166
+        ],
+        [
+          0.0,
+          -0.9999999999999999,
+          1.1102230246251565e-16,
+          -0.11556656658649445
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "tank_master",
+      "parent": -1,
+      "position": [
+        0.013350069522857666,
+        3.258882999420166,
+        -0.11556656658649445
+      ],
+      "quaternion_xyzw": [
+        -0.7071067690849304,
+        -0.0,
+        0.0,
+        0.7071067690849304
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          -1.192787542070306e-07,
+          1.1913978639129603e-07,
+          -0.9999999999999857,
+          0.013375977985560894
+        ],
+        [
+          0.0011657474549086595,
+          -0.9999993205161976,
+          -1.192787542070306e-07,
+          3.2588982582092285
+        ],
+        [
+          -0.9999993205161976,
+          -0.0011657474549229272,
+          1.19139786391296e-07,
+          -0.11547262966632843
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "body",
+      "parent": 0,
+      "position": [
+        2.5908462703227997e-05,
+        -9.393692016601562e-05,
+        1.52587890625e-05
+      ],
+      "quaternion_xyzw": [
+        -0.49970847368240356,
+        -0.5002914071083069,
+        0.49970847368240356,
+        0.5002912878990173
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          0.9999999999999536,
+          -2.979884444728157e-07,
+          -5.977832043694352e-08,
+          0.013453692458200396
+        ],
+        [
+          5.977835564503455e-08,
+          1.1920924722472288e-07,
+          0.9999999999999908,
+          3.2590001712672336
+        ],
+        [
+          -2.9798843760230997e-07,
+          -0.9999999999999483,
+          1.1920926523434693e-07,
+          -0.11556668366129462
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "grav_tank_body",
+      "parent": 1,
+      "position": [
+        9.41727266763337e-05,
+        -0.00010180333629250526,
+        -7.771449600113556e-05
+      ],
+      "quaternion_xyzw": [
+        0.4997085630893707,
+        0.5002912878990173,
+        -0.4997084438800812,
+        0.5002913475036621
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          5.977840042131461e-08,
+          -8.066816223821369e-07,
+          -0.9999999999996725,
+          -0.19042424900862018
+        ],
+        [
+          -0.999999999999904,
+          -4.331257970658063e-07,
+          -5.977805043024998e-08,
+          3.1141982570573927
+        ],
+        [
+          -4.331257490401802e-07,
+          0.9999999999995803,
+          -8.066816480180015e-07,
+          0.65315345021954
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "aim_horizontal_main",
+      "parent": 2,
+      "position": [
+        -0.20387817919254303,
+        -0.7687200903892517,
+        -0.1448018103837967
+      ],
+      "quaternion_xyzw": [
+        -0.7071067690849304,
+        2.7957361226071953e-07,
+        0.7071067690849304,
+        5.015460828872165e-07
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          3.0901942547352173e-07,
+          -1.169089719116678e-07,
+          -0.999999999999945,
+          -0.19042424587290452
+        ],
+        [
+          6.017132082127723e-07,
+          -0.9999999999998115,
+          1.169091584491799e-07,
+          3.11419827169213
+        ],
+        [
+          -0.9999999999997706,
+          -6.017132445373206e-07,
+          -3.0901935487216556e-07,
+          0.653153457710419
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "aim_vertical_main",
+      "parent": 3,
+      "position": [
+        -1.4634740530539148e-08,
+        7.490870146398265e-09,
+        -3.1357225704908842e-09
+      ],
+      "quaternion_xyzw": [
+        -1.1348170403380209e-07,
+        -2.3841860752327193e-07,
+        -0.7071068286895752,
+        0.7071067094802856
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          0.9999999999998423,
+          5.474380051234852e-07,
+          -1.215095050921977e-07,
+          -0.18997054319415424
+        ],
+        [
+          1.2150930561445255e-07,
+          3.632946296596112e-07,
+          0.999999999999926,
+          3.1142822824360135
+        ],
+        [
+          5.474380490115803e-07,
+          -0.9999999999997835,
+          3.632945633381326e-07,
+          0.6531533399007078
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "twin_linked_shur_cats_base",
+      "parent": 4,
+      "position": [
+        1.1800046451071466e-07,
+        -8.401079685427248e-05,
+        -0.00045370266889221966
+      ],
+      "quaternion_xyzw": [
+        0.4999998211860657,
+        0.5000000596046448,
+        -0.5000000596046448,
+        0.5000000596046448
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          0.9999999999998423,
+          5.474380051234852e-07,
+          -1.215095050921977e-07,
+          -0.189970681753291
+        ],
+        [
+          1.2150930561445255e-07,
+          3.632946296596112e-07,
+          0.999999999999926,
+          3.1142824980478134
+        ],
+        [
+          5.474380490115803e-07,
+          -0.9999999999997835,
+          3.632945633381326e-07,
+          1.1092254617594053
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "twin_linked_shuriken_catapults",
+      "parent": 5,
+      "position": [
+        1.1111212216974309e-07,
+        -0.4560721218585968,
+        3.813003388586367e-07
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          0.9999999999999096,
+          -4.069653802919289e-07,
+          -1.1904505962864978e-07,
+          -0.32996056072356394
+        ],
+        [
+          1.2150965358370294e-07,
+          0.006061403710008165,
+          0.9999816295237869,
+          2.8871955034702665
+        ],
+        [
+          -4.0623632423361494e-07,
+          -0.9999816295237114,
+          0.006061403710057268,
+          0.43265877633023936
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "shuriken_cannon",
+      "parent": 5,
+      "position": [
+        -0.1399901658296585,
+        0.22049440443515778,
+        -0.2270868420600891
+      ],
+      "quaternion_xyzw": [
+        0.0030305341351777315,
+        1.4450706187218998e-09,
+        4.768349981532083e-07,
+        0.9999954104423523
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          5.977840042131461e-08,
+          -8.066816223821369e-07,
+          -0.9999999999996725,
+          0.009833169093827657
+        ],
+        [
+          -0.999999999999904,
+          -4.331257970658063e-07,
+          -5.977805043024998e-08,
+          3.9101516556273648
+        ],
+        [
+          -4.331257490401802e-07,
+          0.9999999999995803,
+          -8.066816480180015e-07,
+          -1.6682977613084036
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "bone02",
+      "parent": 2,
+      "position": [
+        -0.0036200217436999083,
+        1.5527311563491821,
+        0.6511512994766235
+      ],
+      "quaternion_xyzw": [
+        -0.7071067690849304,
+        2.7957361226071953e-07,
+        0.7071067690849304,
+        5.015460828872165e-07
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          0.9999999999997801,
+          2.4753441822885076e-07,
+          6.14570967304032e-07,
+          0.009999499343968956
+        ],
+        [
+          -6.145711784300207e-07,
+          8.503586665707891e-07,
+          0.999999999999449,
+          3.9102359052600826
+        ],
+        [
+          2.475338953673407e-07,
+          -0.9999999999996071,
+          8.503588188944917e-07,
+          -1.6049999306156504
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "grav_tank_turrett",
+      "parent": 8,
+      "position": [
+        -8.427703869529068e-05,
+        0.0632978305220604,
+        -0.00016638131637591869
+      ],
+      "quaternion_xyzw": [
+        0.7071070075035095,
+        -3.452024657235597e-07,
+        -0.7071065306663513,
+        5.017438908794247e-08
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          -4.975236964101911e-07,
+          -1.3596289825138618e-06,
+          -0.9999999999989515,
+          0.8053995744281279
+        ],
+        [
+          7.609524388512817e-07,
+          -0.9999999999987855,
+          1.3596286045551302e-06,
+          4.224339595304102
+        ],
+        [
+          -0.999999999999586,
+          -7.609517625993556e-07,
+          4.975247312779932e-07,
+          -1.7560841132086233
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "aim_vertical_right",
+      "parent": 9,
+      "position": [
+        0.7953998446464539,
+        0.15108464658260345,
+        0.3141040503978729
+      ],
+      "quaternion_xyzw": [
+        -0.49999967217445374,
+        -0.5,
+        0.5000004172325134,
+        0.5
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          0.99999999999971,
+          7.533420257808302e-07,
+          1.0807624184349107e-07,
+          0.7989585578613609
+        ],
+        [
+          -1.0722260757682038e-07,
+          -0.0011330384402487533,
+          0.999999358111734,
+          4.224424132834089
+        ],
+        [
+          7.534639964471039e-07,
+          -0.9999993581114559,
+          -0.0011330384401674837,
+          -1.7560845304701056
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "fire_prism_r_part",
+      "parent": 10,
+      "position": [
+        4.2053036963807244e-07,
+        -8.45287722768262e-05,
+        0.006441016681492329
+      ],
+      "quaternion_xyzw": [
+        0.4997158348560333,
+        0.5002833604812622,
+        -0.4997170865535736,
+        0.5002833604812622
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          0.9999999999999536,
+          -2.979884444728157e-07,
+          -5.977832043694352e-08,
+          1.0628336757830623
+        ],
+        [
+          5.977835564503455e-08,
+          1.1920924722472288e-07,
+          0.9999999999999908,
+          3.2511631836558674
+        ],
+        [
+          -2.9798843760230997e-07,
+          -0.9999999999999483,
+          1.1920926523434693e-07,
+          -1.1880004689783876
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "grav_tank_jet_l",
+      "parent": 2,
+      "position": [
+        1.0493803024291992,
+        1.0724334716796875,
+        -0.007837178185582161
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          0.9999999999999536,
+          -2.979884444728157e-07,
+          -5.977832043694352e-08,
+          -1.0507091193980846
+        ],
+        [
+          5.977835564503455e-08,
+          1.1920924722472288e-07,
+          0.9999999999999908,
+          3.2511631578945783
+        ],
+        [
+          -2.9798843760230997e-07,
+          -0.9999999999999483,
+          1.1920926523434693e-07,
+          -1.1879997199577705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "grav_tank_jet_r",
+      "parent": 2,
+      "position": [
+        -1.0641624927520752,
+        1.072433352470398,
+        -0.007837077602744102
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          0.9999999999999559,
+          -2.941172362693853e-07,
+          -3.38841817986604e-08,
+          -1.7267395693429355
+        ],
+        [
+          3.388421679287269e-08,
+          1.2005110909748615e-07,
+          0.9999999999999919,
+          2.97134866605536
+        ],
+        [
+          -2.9411723245717487e-07,
+          -0.9999999999999493,
+          1.200511192597834e-07,
+          -1.020366435619705
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "star_engine_r",
+      "parent": 2,
+      "position": [
+        -1.7401930093765259,
+        0.9048002362251282,
+        -0.28765150904655457
+      ],
+      "quaternion_xyzw": [
+        4.2093084573480155e-10,
+        1.2947069194524374e-08,
+        -1.935604121428014e-09,
+        1.0
+      ]
+    },
+    {
+      "bind_world": [
+        [
+          0.9999999999999536,
+          -2.979884444728157e-07,
+          -5.977832043694352e-08,
+          1.7540684502952415
+        ],
+        [
+          5.977835564503455e-08,
+          1.1920924722472288e-07,
+          0.9999999999999908,
+          2.971348695318299
+        ],
+        [
+          -2.9798843760230997e-07,
+          -0.9999999999999483,
+          1.1920926523434693e-07,
+          -1.020366578790598
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "name": "star_engine_l",
+      "parent": 2,
+      "position": [
+        1.7406150102615356,
+        0.9047993421554565,
+        -0.2876516878604889
+      ],
+      "quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "clips": {
+    "aim_horizontal_left": {
+      "animated_bones": [
+        "bone02"
+      ],
+      "bind_transfer": {
+        "mapping": "same joint and ancestor names, transfer local motion relative to rest",
+        "provider": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+        "rebased": [
+          {
+            "joint": "bone02",
+            "offset": 0.00046827735688793936,
+            "pos_keys": 0,
+            "rot_keys": 4
+          }
+        ],
+        "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+        "source_clip": "AIM_HORIZONTAL_LEFT",
+        "unbound": {}
+      },
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "aim_horizontal_left"
+        ],
+        [
+          "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+          "aim_horizontal_left"
+        ]
+      ],
+      "frames": 37,
+      "seconds": 1.2333333492279053,
+      "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+      "source": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+      "source_clip": "AIM_HORIZONTAL_LEFT",
+      "visibility": {
+        "eldar_wraithlord_starcannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_scatter_laser": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "wraithlord_brightlance": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "whe_xref": {
+        "clip": "aim_horizontal_left",
+        "model": "art/ebps/races/eldar/troops/falcon_grav_tank.whm"
+      }
+    },
+    "aim_horizontal_main": {
+      "animated_bones": [
+        "aim_horizontal_main"
+      ],
+      "bind_transfer": {
+        "mapping": "same joint and ancestor names, transfer local motion relative to rest",
+        "provider": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+        "rebased": [
+          {
+            "joint": "aim_horizontal_main",
+            "offset": 0.00046866653908911115,
+            "pos_keys": 0,
+            "rot_keys": 4
+          }
+        ],
+        "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+        "source_clip": "AIM_HORIZONTAL_MAIN",
+        "unbound": {}
+      },
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "aim_horizontal_main"
+        ],
+        [
+          "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+          "aim_horizontal_main"
+        ]
+      ],
+      "frames": 37,
+      "seconds": 1.2333333492279053,
+      "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+      "source": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+      "source_clip": "AIM_HORIZONTAL_MAIN",
+      "visibility": {
+        "eldar_wraithlord_starcannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_scatter_laser": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "wraithlord_brightlance": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "whe_xref": {
+        "clip": "aim_horizontal_main",
+        "model": "art/ebps/races/eldar/troops/falcon_grav_tank.whm"
+      }
+    },
+    "aim_vertical_main": {
+      "animated_bones": [
+        "aim_vertical_main"
+      ],
+      "bind_transfer": {
+        "mapping": "same joint and ancestor names, transfer local motion relative to rest",
+        "provider": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+        "rebased": [
+          {
+            "joint": "aim_vertical_main",
+            "offset": 5.443546122450546e-08,
+            "pos_keys": 0,
+            "rot_keys": 4
+          }
+        ],
+        "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+        "source_clip": "AIM_VERTICAL_MAIN",
+        "unbound": {}
+      },
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "aim_vertical_main"
+        ],
+        [
+          "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+          "aim_vertical_main"
+        ]
+      ],
+      "frames": 37,
+      "seconds": 1.2333333492279053,
+      "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+      "source": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+      "source_clip": "AIM_VERTICAL_MAIN",
+      "visibility": {
+        "eldar_wraithlord_starcannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_scatter_laser": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "wraithlord_brightlance": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "whe_xref": {
+        "clip": "aim_vertical_main",
+        "model": "art/ebps/races/eldar/troops/falcon_grav_tank.whm"
+      }
+    },
+    "aim_vertical_right": {
+      "animated_bones": [
+        "aim_vertical_right"
+      ],
+      "bind_transfer": {
+        "mapping": "same joint and ancestor names, transfer local motion relative to rest",
+        "provider": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+        "rebased": [
+          {
+            "joint": "aim_vertical_right",
+            "offset": 0.0004487318224453985,
+            "pos_keys": 0,
+            "rot_keys": 4
+          }
+        ],
+        "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+        "source_clip": "AIM_VERTICAL_RIGHT",
+        "unbound": {}
+      },
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "aim_vertical_right"
+        ],
+        [
+          "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+          "aim_vertical_right"
+        ]
+      ],
+      "frames": 37,
+      "seconds": 1.2333333492279053,
+      "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+      "source": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+      "source_clip": "AIM_VERTICAL_RIGHT",
+      "visibility": {
+        "eldar_wraithlord_starcannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_scatter_laser": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "wraithlord_brightlance": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "whe_xref": {
+        "clip": "aim_vertical_right",
+        "model": "art/ebps/races/eldar/troops/falcon_grav_tank.whm"
+      }
+    },
+    "death_1": {
+      "animated_bones": [
+        "grav_tank_body",
+        "grav_tank_jet_l",
+        "grav_tank_jet_r",
+        "grav_tank_turrett"
+      ],
+      "bind_transfer": {
+        "mapping": "same joint and ancestor names, transfer local motion relative to rest",
+        "provider": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+        "rebased": [
+          {
+            "joint": "grav_tank_body",
+            "offset": 0.00015648185937059837,
+            "pos_keys": 22,
+            "rot_keys": 26
+          },
+          {
+            "joint": "grav_tank_jet_r",
+            "offset": 8.90649605071435e-05,
+            "pos_keys": 0,
+            "rot_keys": 4
+          },
+          {
+            "joint": "grav_tank_jet_l",
+            "offset": 8.975517974955691e-05,
+            "pos_keys": 0,
+            "rot_keys": 4
+          },
+          {
+            "joint": "grav_tank_turrett",
+            "offset": 0.0004484900305517944,
+            "pos_keys": 0,
+            "rot_keys": 4
+          }
+        ],
+        "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+        "source_clip": "DEATH_1",
+        "unbound": {
+          "twin_linked_shur_cats_l": {
+            "position": [],
+            "rotation": [
+              [
+                0.0,
+                4.4674923211762e-15,
+                -6.356359705250725e-08,
+                9.7960080327965e-16,
+                1.0
+              ],
+              [
+                0.03703703731298447,
+                0.04240170493721962,
+                -0.163959801197052,
+                -0.2534499764442444,
+                0.9524086713790894
+              ],
+              [
+                0.07407407462596893,
+                -0.008671178482472897,
+                -0.3299637734889984,
+                -0.44676581025123596,
+                0.8315341472625732
+              ],
+              [
+                0.9999997615814209,
+                -0.008671197108924389,
+                -0.3299638032913208,
+                -0.4467657506465912,
+                0.8315341472625732
+              ]
+            ]
+          },
+          "twin_linked_shur_cats_r": {
+            "position": [],
+            "rotation": [
+              [
+                0.0,
+                4.4674923211762e-15,
+                -6.356359705250725e-08,
+                9.7960080327965e-16,
+                1.0
+              ],
+              [
+                0.03703703731298447,
+                -0.038588494062423706,
+                0.2938624322414398,
+                0.011874107643961906,
+                0.9549946784973145
+              ],
+              [
+                0.07407407462596893,
+                -0.06672489643096924,
+                0.5603577494621277,
+                0.04535884037613869,
+                0.8243116140365601
+              ],
+              [
+                0.9999997615814209,
+                -0.06672491133213043,
+                0.5603577494621277,
+                0.045358818024396896,
+                0.8243115544319153
+              ]
+            ]
+          }
+        }
+      },
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "death_1"
+        ],
+        [
+          "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+          "death_1"
+        ]
+      ],
+      "frames": 28,
+      "seconds": 0.9333333373069763,
+      "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+      "source": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+      "source_clip": "DEATH_1",
+      "visibility": {
+        "eldar_wraithlord_starcannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_scatter_laser": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "wraithlord_brightlance": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "whe_xref": {
+        "clip": "death_1",
+        "model": "art/ebps/races/eldar/troops/falcon_grav_tank.whm"
+      }
+    },
+    "fire_fire_prism": {
+      "animated_bones": [
+        "fire_prism_r_part",
+        "grav_tank_turrett"
+      ],
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "fire_fire_prism"
+        ]
+      ],
+      "frames": 151,
+      "seconds": 5.0333333015441895,
+      "sha256": "800d26b8861a19f46e359f2a566444990d746169747a0057b03024aafe7c517b",
+      "source": "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+      "source_clip": "fire_fire_prism",
+      "visibility": {
+        "fire_prism_l_part": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "fire_prism_lower_part": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "fire_prism_r_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_weapon_holder01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter02": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter03": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "shuriken_cannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "soul_stone": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "star_engine_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "star_engine_r": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shuriken_catapults": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "vectored_engine_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "vectored_engine_l01": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "fire_twin": {
+      "animated_bones": [
+        "twin_linked_shur_cats_base"
+      ],
+      "bind_transfer": {
+        "mapping": "same joint and ancestor names, transfer local motion relative to rest",
+        "provider": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+        "rebased": [
+          {
+            "joint": "twin_linked_shur_cats_base",
+            "offset": 0.0004614050700937029,
+            "pos_keys": 13,
+            "rot_keys": 0
+          }
+        ],
+        "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+        "source_clip": "FIRE_TWIN",
+        "unbound": {}
+      },
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "fire_twin"
+        ],
+        [
+          "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+          "fire_twin"
+        ]
+      ],
+      "frames": 13,
+      "seconds": 0.4333333373069763,
+      "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+      "source": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+      "source_clip": "FIRE_TWIN",
+      "visibility": {
+        "eldar_wraithlord_starcannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_scatter_laser": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "wraithlord_brightlance": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "whe_xref": {
+        "clip": "fire_twin",
+        "model": "art/ebps/races/eldar/troops/falcon_grav_tank.whm"
+      }
+    },
+    "idle_1_hull": {
+      "animated_bones": [
+        "grav_tank_body"
+      ],
+      "bind_transfer": {
+        "mapping": "same joint and ancestor names, transfer local motion relative to rest",
+        "provider": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+        "rebased": [
+          {
+            "joint": "grav_tank_body",
+            "offset": 0.00015648185937059837,
+            "pos_keys": 41,
+            "rot_keys": 8
+          }
+        ],
+        "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+        "source_clip": "IDLE_1_HULL",
+        "unbound": {}
+      },
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "idle_1_hull"
+        ],
+        [
+          "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+          "idle_1_hull"
+        ]
+      ],
+      "frames": 61,
+      "seconds": 2.0333333015441895,
+      "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+      "source": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+      "source_clip": "IDLE_1_HULL",
+      "visibility": {
+        "eldar_wraithlord_starcannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_scatter_laser": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "wraithlord_brightlance": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "whe_xref": {
+        "clip": "idle_1_hull",
+        "model": "art/ebps/races/eldar/troops/falcon_grav_tank.whm"
+      }
+    },
+    "idle_1_twin": {
+      "animated_bones": [],
+      "bind_transfer": {
+        "mapping": "same joint and ancestor names, transfer local motion relative to rest",
+        "provider": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+        "rebased": [],
+        "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+        "source_clip": "IDLE_1_TWIN",
+        "unbound": {}
+      },
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "idle_1_twin"
+        ],
+        [
+          "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+          "idle_1_twin"
+        ]
+      ],
+      "frames": 11,
+      "seconds": 0.36666667461395264,
+      "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+      "source": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+      "source_clip": "IDLE_1_TWIN",
+      "visibility": {
+        "eldar_wraithlord_starcannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_scatter_laser": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "wraithlord_brightlance": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "whe_xref": {
+        "clip": "idle_1_twin",
+        "model": "art/ebps/races/eldar/troops/falcon_grav_tank.whm"
+      }
+    },
+    "idle_2_twin": {
+      "animated_bones": [
+        "twin_linked_shur_cats_base"
+      ],
+      "bind_transfer": {
+        "mapping": "same joint and ancestor names, transfer local motion relative to rest",
+        "provider": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+        "rebased": [
+          {
+            "joint": "twin_linked_shur_cats_base",
+            "offset": 0.0004614050700937029,
+            "pos_keys": 0,
+            "rot_keys": 21
+          }
+        ],
+        "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+        "source_clip": "IDLE_2_TWIN",
+        "unbound": {}
+      },
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "idle_2_twin"
+        ],
+        [
+          "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+          "idle_2_twin"
+        ]
+      ],
+      "frames": 101,
+      "seconds": 3.366666555404663,
+      "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+      "source": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+      "source_clip": "IDLE_2_TWIN",
+      "visibility": {
+        "eldar_wraithlord_starcannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_scatter_laser": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "wraithlord_brightlance": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "whe_xref": {
+        "clip": "idle_2_twin",
+        "model": "art/ebps/races/eldar/troops/falcon_grav_tank.whm"
+      }
+    },
+    "idle_3_twin": {
+      "animated_bones": [
+        "twin_linked_shur_cats_base"
+      ],
+      "bind_transfer": {
+        "mapping": "same joint and ancestor names, transfer local motion relative to rest",
+        "provider": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+        "rebased": [
+          {
+            "joint": "twin_linked_shur_cats_base",
+            "offset": 0.0004614050700937029,
+            "pos_keys": 0,
+            "rot_keys": 11
+          }
+        ],
+        "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+        "source_clip": "IDLE_3_TWIN",
+        "unbound": {}
+      },
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "idle_3_twin"
+        ],
+        [
+          "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+          "idle_3_twin"
+        ]
+      ],
+      "frames": 101,
+      "seconds": 3.366666555404663,
+      "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+      "source": "art/ebps/races/eldar/troops/falcon_grav_tank.whm",
+      "source_clip": "IDLE_3_TWIN",
+      "visibility": {
+        "eldar_wraithlord_starcannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_scatter_laser": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "wraithlord_brightlance": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "whe_xref": {
+        "clip": "idle_3_twin",
+        "model": "art/ebps/races/eldar/troops/falcon_grav_tank.whm"
+      }
+    },
+    "vis_holo_field": {
+      "animated_bones": [
+        "twin_linked_shur_cats_base"
+      ],
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "vis_holo_field"
+        ]
+      ],
+      "frames": 2,
+      "seconds": 0.06666667014360428,
+      "sha256": "800d26b8861a19f46e359f2a566444990d746169747a0057b03024aafe7c517b",
+      "source": "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+      "source_clip": "vis_holo_field",
+      "visibility": {
+        "fire_prism_l_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "fire_prism_lower_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "fire_prism_r_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_weapon_holder01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "holo_emitter01": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "holo_emitter02": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "holo_emitter03": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "shuriken_cannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "soul_stone": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "star_engine_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "star_engine_r": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "twin_linked_shuriken_catapults": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "vectored_engine_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "vectored_engine_l01": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "vis_spirit_stone": {
+      "animated_bones": [
+        "twin_linked_shur_cats_base"
+      ],
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "vis_spirit_stone"
+        ]
+      ],
+      "frames": 2,
+      "seconds": 0.06666667014360428,
+      "sha256": "800d26b8861a19f46e359f2a566444990d746169747a0057b03024aafe7c517b",
+      "source": "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+      "source_clip": "vis_spirit_stone",
+      "visibility": {
+        "fire_prism_l_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "fire_prism_lower_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "fire_prism_r_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_weapon_holder01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter02": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter03": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "shuriken_cannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "soul_stone": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "star_engine_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "star_engine_r": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "twin_linked_shuriken_catapults": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "vectored_engine_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "vectored_engine_l01": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "vis_standard": {
+      "animated_bones": [],
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "vis_standard"
+        ]
+      ],
+      "frames": 2,
+      "seconds": 0.06666667014360428,
+      "sha256": "800d26b8861a19f46e359f2a566444990d746169747a0057b03024aafe7c517b",
+      "source": "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+      "source_clip": "vis_standard",
+      "visibility": {
+        "fire_prism_l_part": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "fire_prism_lower_part": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "fire_prism_r_part": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "grav_tank_weapon_holder01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter02": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter03": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "shuriken_cannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "soul_stone": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "star_engine_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "star_engine_r": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shuriken_catapults": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "vectored_engine_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "vectored_engine_l01": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "vis_star_engines": {
+      "animated_bones": [
+        "twin_linked_shur_cats_base"
+      ],
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "vis_star_engines"
+        ]
+      ],
+      "frames": 2,
+      "seconds": 0.06666667014360428,
+      "sha256": "800d26b8861a19f46e359f2a566444990d746169747a0057b03024aafe7c517b",
+      "source": "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+      "source_clip": "vis_star_engines",
+      "visibility": {
+        "fire_prism_l_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "fire_prism_lower_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "fire_prism_r_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_weapon_holder01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter02": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter03": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "shuriken_cannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "soul_stone": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "star_engine_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "star_engine_r": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "twin_linked_shuriken_catapults": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "vectored_engine_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "vectored_engine_l01": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "vis_vectored_engines": {
+      "animated_bones": [
+        "twin_linked_shur_cats_base"
+      ],
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "vis_vectored_engines"
+        ]
+      ],
+      "frames": 2,
+      "seconds": 0.06666667014360428,
+      "sha256": "800d26b8861a19f46e359f2a566444990d746169747a0057b03024aafe7c517b",
+      "source": "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+      "source_clip": "vis_vectored_engines",
+      "visibility": {
+        "fire_prism_l_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "fire_prism_lower_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "fire_prism_r_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_weapon_holder01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter02": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter03": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "shuriken_cannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "soul_stone": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "star_engine_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "star_engine_r": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "twin_linked_shuriken_catapults": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "vectored_engine_l": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "vectored_engine_l01": [
+          [
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "vis_weapon_hull_shuriken_cannon": {
+      "animated_bones": [],
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "vis_weapon_hull_shuriken_cannon"
+        ]
+      ],
+      "frames": 2,
+      "seconds": 0.06666667014360428,
+      "sha256": "800d26b8861a19f46e359f2a566444990d746169747a0057b03024aafe7c517b",
+      "source": "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+      "source_clip": "vis_weapon_hull_shuriken_cannon",
+      "visibility": {
+        "fire_prism_l_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "fire_prism_lower_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "fire_prism_r_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_weapon_holder01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter02": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter03": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "shuriken_cannon": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "soul_stone": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "star_engine_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "star_engine_r": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shuriken_catapults": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "vectored_engine_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "vectored_engine_l01": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "vis_weapon_hull_twinlink_shuriken": {
+      "animated_bones": [],
+      "chain": [
+        [
+          "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+          "vis_weapon_hull_twinlink_shuriken"
+        ]
+      ],
+      "frames": 2,
+      "seconds": 0.06666667014360428,
+      "sha256": "800d26b8861a19f46e359f2a566444990d746169747a0057b03024aafe7c517b",
+      "source": "art/ebps/races/eldar/troops/fire_prism_codex.whm",
+      "source_clip": "vis_weapon_hull_twinlink_shuriken",
+      "visibility": {
+        "fire_prism_l_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "fire_prism_lower_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "fire_prism_r_part": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_body": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_jet_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_jet_r": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrett": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_turrettglass": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_weapon_holder": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "grav_tank_weapon_holder01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter01": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter02": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "holo_emitter03": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "shuriken_cannon": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "soul_stone": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "star_engine_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "star_engine_r": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "twin_linked_shur_cats_base": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "twin_linked_shuriken_catapults": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "vectored_engine_l": [
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "vectored_engine_l01": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    }
+  },
+  "coordinates": "Raw WHM coordinates above. GLB mirrors X, reverses winding and keeps source scale.",
+  "default_state": [
+    [],
+    null,
+    {
+      "aim_weapons": [
+        "aim_main_horizontal",
+        "aim_main_vertical",
+        "aim_right_horizontal",
+        "aim_right_vertical",
+        "aim_left_horizontal",
+        "aim_left_vertical"
+      ],
+      "default": [],
+      "idle": [
+        "idle_hull_shared"
+      ],
+      "ref_standard": [
+        "vis_standard",
+        "vis_shuriken_catapult"
+      ],
+      "vis_all": [],
+      "vis_wargear": [],
+      "weapon_main_turret_idle": [
+        "idle_twin_shared"
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "name": "marker_twinshrct_l",
+      "parent": "twin_linked_shuriken_catapults",
+      "position": [
+        0.2189616709947586,
+        -0.41092124581336975,
+        -0.020973186939954758
+      ],
+      "rotation": [
+        [
+          9.521606836315755e-10,
+          -3.1391505217470694e-07,
+          -0.9999999403953552
+        ],
+        [
+          0.006066197529435158,
+          -0.9999816417694092,
+          3.139150805964164e-07
+        ],
+        [
+          -0.9999815821647644,
+          -0.0060661970637738705,
+          9.521180510674299e-10
+        ]
+      ]
+    },
+    {
+      "name": "marker_twinshrct_r",
+      "parent": "twin_linked_shuriken_catapults",
+      "position": [
+        -0.21559855341911316,
+        -0.4109211266040802,
+        -0.020973622798919678
+      ],
+      "rotation": [
+        [
+          0.008889513090252876,
+          2.968198842268066e-08,
+          0.9999603629112244
+        ],
+        [
+          0.006950675044208765,
+          -0.9999758005142212,
+          -6.17608820903115e-05
+        ],
+        [
+          0.9999361634254456,
+          0.006950948387384415,
+          -0.00888929795473814
+        ]
+      ]
+    },
+    {
+      "name": "marker_shuriken_cannon_barrel",
+      "parent": "twin_linked_shur_cats_base",
+      "position": [
+        -0.13911771774291992,
+        -1.7592726945877075,
+        -0.0154122244566679
+      ],
+      "rotation": [
+        [
+          -1.0000001192092896,
+          -1.1046702184103196e-06,
+          9.087686692055286e-08
+        ],
+        [
+          1.1025937283193343e-06,
+          -0.9997933506965637,
+          -0.020336182788014412
+        ],
+        [
+          1.1332286931065028e-07,
+          -0.02033618465065956,
+          0.9997934699058533
+        ]
+      ]
+    },
+    {
+      "name": "marker_prism_cannon_prism",
+      "parent": "fire_prism_r_part",
+      "position": [
+        0.024982355535030365,
+        -2.460549831390381,
+        -0.032432347536087036
+      ],
+      "rotation": [
+        [
+          -1.0000001192092896,
+          -1.1046702184103196e-06,
+          -2.3841851088945987e-06
+        ],
+        [
+          1.1046693089156179e-06,
+          -1.0000001192092896,
+          4.130715467454138e-07
+        ],
+        [
+          -2.3841860183893004e-06,
+          4.130508841626579e-07,
+          1.000000238418579
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_glo_01",
+      "parent": "fire_prism_r_part",
+      "position": [
+        0.08773685991764069,
+        -1.9783902168273926,
+        0.10310471057891846
+      ],
+      "rotation": [
+        [
+          -0.1430729776620865,
+          -0.9575995206832886,
+          -0.25006648898124695
+        ],
+        [
+          0.48558521270751953,
+          -0.2880832254886627,
+          0.8253574967384338
+        ],
+        [
+          -0.8624019622802734,
+          -0.0033422382548451424,
+          0.5062131285667419
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_glo_bck_01",
+      "parent": "fire_prism_r_part",
+      "position": [
+        0.0005775591707788408,
+        -1.2631903886795044,
+        0.19699224829673767
+      ],
+      "rotation": [
+        [
+          -0.0027762383688241243,
+          -0.9789548516273499,
+          0.20405812561511993
+        ],
+        [
+          0.0006272835889831185,
+          0.20405717194080353,
+          0.978958785533905
+        ],
+        [
+          -0.9999960660934448,
+          0.0028458256274461746,
+          4.757101851282641e-05
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_glo_bck_02",
+      "parent": "fire_prism_r_part",
+      "position": [
+        0.19499355554580688,
+        -1.264617919921875,
+        0.0929318442940712
+      ],
+      "rotation": [
+        [
+          0.14774620532989502,
+          -0.9839041829109192,
+          0.10051693022251129
+        ],
+        [
+          0.8089008331298828,
+          0.1786910593509674,
+          0.5601329803466797
+        ],
+        [
+          -0.5690786838531494,
+          -0.0014493081253021955,
+          0.8222818374633789
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_glo_bck_03",
+      "parent": "fire_prism_r_part",
+      "position": [
+        0.20592518150806427,
+        -1.2632744312286377,
+        -0.14626213908195496
+      ],
+      "rotation": [
+        [
+          0.16070865094661713,
+          -0.984207808971405,
+          -0.07421626150608063
+        ],
+        [
+          0.8796536326408386,
+          0.17692716419696808,
+          -0.44148215651512146
+        ],
+        [
+          0.4476410448551178,
+          0.005665395874530077,
+          0.8941956162452698
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_glo_bck_04",
+      "parent": "fire_prism_r_part",
+      "position": [
+        0.0470789298415184,
+        -1.2622352838516235,
+        -0.2570510506629944
+      ],
+      "rotation": [
+        [
+          0.0026933306362479925,
+          -0.974239706993103,
+          -0.22549889981746674
+        ],
+        [
+          0.0289190374314785,
+          0.22548125684261322,
+          -0.9738181233406067
+        ],
+        [
+          0.9995781183242798,
+          -0.0038983970880508423,
+          0.02878137119114399
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_glo_02",
+      "parent": "fire_prism_r_part",
+      "position": [
+        0.1533205211162567,
+        -1.9823248386383057,
+        -0.024961117655038834
+      ],
+      "rotation": [
+        [
+          -0.23314274847507477,
+          -0.9722355008125305,
+          -0.02006300538778305
+        ],
+        [
+          0.9657644629478455,
+          -0.23390613496303558,
+          0.11219122260808945
+        ],
+        [
+          -0.11376916617155075,
+          0.006780433934181929,
+          0.9934840798377991
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_glo_03",
+      "parent": "fire_prism_r_part",
+      "position": [
+        0.10315010696649551,
+        -1.9838601350784302,
+        -0.1500873863697052
+      ],
+      "rotation": [
+        [
+          -0.15083841979503632,
+          -0.9610010385513306,
+          0.2317858785390854
+        ],
+        [
+          0.6345464587211609,
+          -0.27391237020492554,
+          -0.722719132900238
+        ],
+        [
+          0.7580228447914124,
+          0.03806509077548981,
+          0.6511162519454956
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_glo_04",
+      "parent": "fire_prism_r_part",
+      "position": [
+        -0.027972299605607986,
+        -1.9851737022399902,
+        -0.17045986652374268
+      ],
+      "rotation": [
+        [
+          0.09575486183166504,
+          -0.9587101340293884,
+          0.26777970790863037
+        ],
+        [
+          -0.5442444086074829,
+          -0.2756693363189697,
+          -0.7923412322998047
+        ],
+        [
+          0.8334441781044006,
+          -0.0698670744895935,
+          -0.5481692552566528
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_glo_05",
+      "parent": "fire_prism_r_part",
+      "position": [
+        -0.10393181443214417,
+        -1.9841936826705933,
+        -0.04864586144685745
+      ],
+      "rotation": [
+        [
+          0.24680180847644806,
+          -0.9685139656066895,
+          0.032705482095479965
+        ],
+        [
+          -0.9633806943893433,
+          -0.2488645315170288,
+          -0.09982108324766159
+        ],
+        [
+          0.10481735318899155,
+          -0.006871809251606464,
+          -0.9944679141044617
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_glo_06",
+      "parent": "fire_prism_r_part",
+      "position": [
+        -0.06349991261959076,
+        -1.9757320880889893,
+        0.10050132125616074
+      ],
+      "rotation": [
+        [
+          0.13915278017520905,
+          -0.9626824855804443,
+          -0.23211821913719177
+        ],
+        [
+          -0.6149863004684448,
+          -0.26772916316986084,
+          0.7416958212852478
+        ],
+        [
+          -0.7761625051498413,
+          0.03954049199819565,
+          -0.629291832447052
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_glo_bck_05",
+      "parent": "fire_prism_r_part",
+      "position": [
+        -0.13852737843990326,
+        -1.2604881525039673,
+        -0.1629754900932312
+      ],
+      "rotation": [
+        [
+          -0.05867692083120346,
+          -0.9871371388435364,
+          -0.14871911704540253
+        ],
+        [
+          -0.8122381567955017,
+          0.13381902873516083,
+          -0.567768931388855
+        ],
+        [
+          0.5803673267364502,
+          0.08748043328523636,
+          -0.8096426725387573
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_glo_bck_06",
+      "parent": "fire_prism_r_part",
+      "position": [
+        -0.16194599866867065,
+        -1.2598628997802734,
+        0.07837029546499252
+      ],
+      "rotation": [
+        [
+          -0.1634906679391861,
+          -0.9840443134307861,
+          0.07019660621881485
+        ],
+        [
+          -0.93011075258255,
+          0.17746825516223907,
+          0.3215567469596863
+        ],
+        [
+          -0.3288838267326355,
+          -0.012719090096652508,
+          -0.9442848563194275
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_glo_centre",
+      "parent": "fire_prism_r_part",
+      "position": [
+        0.023627230897545815,
+        -1.6139934062957764,
+        -0.0306735597550869
+      ],
+      "rotation": [
+        [
+          -1.6571046216995455e-05,
+          -0.0057571143843233585,
+          -0.9999833703041077
+        ],
+        [
+          -0.0028162365779280663,
+          -0.9999794960021973,
+          0.005757139064371586
+        ],
+        [
+          -0.9999960660934448,
+          0.0028162854723632336,
+          3.57312501364504e-07
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_glo_centre_bck",
+      "parent": "fire_prism_r_part",
+      "position": [
+        0.025290999561548233,
+        -1.0171446800231934,
+        -0.03410958871245384
+      ],
+      "rotation": [
+        [
+          -1.6571046216995455e-05,
+          -0.0057571143843233585,
+          -0.9999833703041077
+        ],
+        [
+          -0.0028162365779280663,
+          -0.9999794960021973,
+          0.005757139064371586
+        ],
+        [
+          -0.9999960660934448,
+          0.0028162854723632336,
+          3.57312501364504e-07
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_cn_lsr_sd_01",
+      "parent": "aim_vertical_right",
+      "position": [
+        -1.244337797164917,
+        0.0006742060068063438,
+        1.1949405670166016
+      ],
+      "rotation": [
+        [
+          -0.15747210383415222,
+          0.07337913662195206,
+          -0.984793484210968
+        ],
+        [
+          -0.7485997676849365,
+          -0.6592546701431274,
+          0.0705813392996788
+        ],
+        [
+          -0.6440504789352417,
+          0.7483307123184204,
+          0.15874584019184113
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_cn_lsr_sd_04",
+      "parent": "aim_vertical_right",
+      "position": [
+        -1.242262601852417,
+        0.0942659080028534,
+        1.2015856504440308
+      ],
+      "rotation": [
+        [
+          -0.2153029888868332,
+          -0.13528156280517578,
+          -0.9671316146850586
+        ],
+        [
+          -0.6389157176017761,
+          0.7684919238090515,
+          0.034739505499601364
+        ],
+        [
+          0.7385332584381104,
+          0.6253950595855713,
+          -0.2518921494483948
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_cn_lsr_sd_03",
+      "parent": "aim_vertical_right",
+      "position": [
+        -1.1242129802703857,
+        0.09404472261667252,
+        1.1818368434906006
+      ],
+      "rotation": [
+        [
+          -0.3128458857536316,
+          -0.054530076682567596,
+          -0.9482373595237732
+        ],
+        [
+          0.7652490735054016,
+          0.5768874287605286,
+          -0.2856486737728119
+        ],
+        [
+          0.5626025795936584,
+          -0.8150016665458679,
+          -0.13874775171279907
+        ]
+      ]
+    },
+    {
+      "name": "marker_prism_cannon_laser",
+      "parent": "aim_vertical_right",
+      "position": [
+        -1.265010118484497,
+        0.04708142206072807,
+        0.835878312587738
+      ],
+      "rotation": [
+        [
+          -0.9766712784767151,
+          0.00782516598701477,
+          0.21459732949733734
+        ],
+        [
+          -0.2145904302597046,
+          0.0017180463764816523,
+          -0.9767026305198669
+        ],
+        [
+          -0.008011547848582268,
+          -0.9999678730964661,
+          1.2392309827191639e-06
+        ]
+      ]
+    },
+    {
+      "name": "marker_prsm_cn_lsr_sd_02",
+      "parent": "aim_vertical_right",
+      "position": [
+        -1.1358366012573242,
+        -0.007684210781008005,
+        1.1766337156295776
+      ],
+      "rotation": [
+        [
+          -0.3085712194442749,
+          0.10030565410852432,
+          -0.9458976984024048
+        ],
+        [
+          0.6390722393989563,
+          -0.7146883010864258,
+          -0.28426605463027954
+        ],
+        [
+          -0.7045356631278992,
+          -0.6922134757041931,
+          0.156429722905159
+        ]
+      ]
+    },
+    {
+      "name": "marker_position_fire_prism",
+      "parent": "grav_tank_turrett",
+      "position": [
+        0.7889588475227356,
+        0.15108488500118256,
+        0.3141879737377167
+      ],
+      "rotation": [
+        [
+          1.0,
+          8.803614067397995e-15,
+          1.271942124958514e-07
+        ],
+        [
+          -6.5105472248983606e-15,
+          1.0,
+          -9.05205543768467e-14
+        ],
+        [
+          -1.271942124958514e-07,
+          1.0281725015652554e-13,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "marker_position_bright_lance",
+      "parent": "grav_tank_turrett",
+      "position": [
+        0.7364630103111267,
+        0.1605088859796524,
+        0.3764728903770447
+      ],
+      "rotation": [
+        [
+          1.0,
+          4.768372150465439e-07,
+          5.06667961641563e-15
+        ],
+        [
+          -4.768372150465439e-07,
+          1.0,
+          -5.017172997044163e-14
+        ],
+        [
+          -1.577626477535215e-14,
+          8.000970220557735e-14,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "marker_position_star_cannon",
+      "parent": "grav_tank_turrett",
+      "position": [
+        0.834749162197113,
+        0.2595638632774353,
+        0.3993357717990875
+      ],
+      "rotation": [
+        [
+          1.0,
+          1.4305117019830504e-06,
+          -1.0090949140195184e-14
+        ],
+        [
+          -1.4305117019830504e-06,
+          1.0,
+          -8.316092904364289e-14
+        ],
+        [
+          -1.577626477535215e-14,
+          8.000970220557735e-14,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "marker_position_scatter_laser",
+      "parent": "grav_tank_turrett",
+      "position": [
+        0.8885701894760132,
+        -0.35057929158210754,
+        0.4258355498313904
+      ],
+      "rotation": [
+        [
+          1.0,
+          1.4305117019830504e-06,
+          -1.0090949140195184e-14
+        ],
+        [
+          -1.4305117019830504e-06,
+          1.0,
+          -8.316092904364289e-14
+        ],
+        [
+          -1.577626477535215e-14,
+          8.000970220557735e-14,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "marker_gt_atnn_rod_l",
+      "parent": "grav_tank_turrett",
+      "position": [
+        -0.527786910533905,
+        1.0172230005264282,
+        1.0223031044006348
+      ],
+      "rotation": [
+        [
+          8.963224900071509e-07,
+          -8.963219784163812e-07,
+          -1.0
+        ],
+        [
+          1.0,
+          1.4007100617163815e-06,
+          8.96321239451936e-07
+        ],
+        [
+          1.4007093795953551e-06,
+          -1.0,
+          8.963231721281772e-07
+        ]
+      ]
+    },
+    {
+      "name": "marker_gt_atnn_rod_r",
+      "parent": "grav_tank_turrett",
+      "position": [
+        0.5368695855140686,
+        1.0098129510879517,
+        1.0223032236099243
+      ],
+      "rotation": [
+        [
+          8.994362019620894e-07,
+          8.931968977776705e-07,
+          -1.0
+        ],
+        [
+          -0.9999758005142212,
+          0.00696039292961359,
+          -8.931974662118591e-07
+        ],
+        [
+          0.00696039292961359,
+          0.9999758005142212,
+          8.994357472147385e-07
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_jglo_01",
+      "parent": "grav_tank_turrett",
+      "position": [
+        -0.4628576934337616,
+        0.08891652524471283,
+        0.4495275914669037
+      ],
+      "rotation": [
+        [
+          1.7411334738426376e-06,
+          -0.9981114268302917,
+          -0.06142894923686981
+        ],
+        [
+          -5.576238493176788e-08,
+          -0.06142895296216011,
+          0.9981114864349365
+        ],
+        [
+          -1.0,
+          -1.7344200387015007e-06,
+          -1.6261307678178127e-07
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_engine_r",
+      "parent": "grav_tank_jet_l",
+      "position": [
+        0.008532915264368057,
+        0.5202944278717041,
+        -0.01662031188607216
+      ],
+      "rotation": [
+        [
+          -8.25004120574846e-10,
+          -0.01887371763586998,
+          0.9998218417167664
+        ],
+        [
+          -7.825890109558475e-12,
+          0.9998218417167664,
+          0.01887371763586998
+        ],
+        [
+          -1.0000001192092896,
+          7.76094379734138e-12,
+          -8.250031213741238e-10
+        ]
+      ]
+    },
+    {
+      "name": "marker_vect_engine_r",
+      "parent": "grav_tank_jet_l",
+      "position": [
+        -0.002604090142995119,
+        0.960036039352417,
+        -0.001579701667651534
+      ],
+      "rotation": [
+        [
+          -1.2006861993540952e-07,
+          -0.018873360008001328,
+          0.9998218417167664
+        ],
+        [
+          -1.133115268281415e-09,
+          0.9998218417167664,
+          0.018873360008001328
+        ],
+        [
+          -1.0000001192092896,
+          1.13319664762912e-09,
+          -1.2006863414626423e-07
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_engine_l",
+      "parent": "grav_tank_jet_r",
+      "position": [
+        -0.00030359296943061054,
+        0.5202945470809937,
+        -0.016619972884655
+      ],
+      "rotation": [
+        [
+          -8.249958494133125e-10,
+          -0.01887359842658043,
+          0.9998218417167664
+        ],
+        [
+          -7.8031565584058e-12,
+          0.9998218417167664,
+          0.01887359842658043
+        ],
+        [
+          -1.0000001192092896,
+          7.76094379734138e-12,
+          -8.249960159467662e-10
+        ]
+      ]
+    },
+    {
+      "name": "marker_vect_engine_l",
+      "parent": "grav_tank_jet_r",
+      "position": [
+        -0.00040205594268627465,
+        0.9600358009338379,
+        0.0021056351251900196
+      ],
+      "rotation": [
+        [
+          -1.2006861993540952e-07,
+          -0.018873360008001328,
+          0.9998218417167664
+        ],
+        [
+          -1.133115268281415e-09,
+          0.9998218417167664,
+          0.018873360008001328
+        ],
+        [
+          -1.0000001192092896,
+          1.13319664762912e-09,
+          -1.2006863414626423e-07
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_jglo_03",
+      "parent": "grav_tank_body",
+      "position": [
+        0.8790056705474854,
+        -2.7251086235046387,
+        0.10998951643705368
+      ],
+      "rotation": [
+        [
+          -1.6289575910377607e-07,
+          -0.9998471736907959,
+          -0.017480434849858284
+        ],
+        [
+          -1.657686254930013e-07,
+          -0.017480434849858284,
+          0.9998471736907959
+        ],
+        [
+          -1.0,
+          1.6576856864958245e-07,
+          -1.6289583015804965e-07
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_jglo_02",
+      "parent": "grav_tank_body",
+      "position": [
+        -0.861203670501709,
+        -2.725109100341797,
+        0.10998983681201935
+      ],
+      "rotation": [
+        [
+          -1.6289575910377607e-07,
+          -0.9998471736907959,
+          -0.017480434849858284
+        ],
+        [
+          -1.657686254930013e-07,
+          -0.017480434849858284,
+          0.9998471736907959
+        ],
+        [
+          -1.0,
+          1.6576856864958245e-07,
+          -1.6289583015804965e-07
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_jglo_05",
+      "parent": "grav_tank_body",
+      "position": [
+        -2.0168943405151367,
+        0.08741023391485214,
+        -0.21740832924842834
+      ],
+      "rotation": [
+        [
+          4.3373700009397e-07,
+          -0.9998472332954407,
+          -0.017480434849858284
+        ],
+        [
+          -0.7587997317314148,
+          -0.011385757476091385,
+          0.6512245535850525
+        ],
+        [
+          -0.6513242125511169,
+          0.013263869099318981,
+          -0.7586838603019714
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_jglo_04",
+      "parent": "grav_tank_body",
+      "position": [
+        2.0426666736602783,
+        0.06952252984046936,
+        -0.21812497079372406
+      ],
+      "rotation": [
+        [
+          3.135964163902827e-07,
+          -0.9998471736907959,
+          -0.017480434849858284
+        ],
+        [
+          0.5432212352752686,
+          -0.014676222577691078,
+          0.8394613265991211
+        ],
+        [
+          -0.8395897150039673,
+          -0.009496008977293968,
+          0.543138325214386
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_exhst_r02",
+      "parent": "grav_tank_body",
+      "position": [
+        1.735141396522522,
+        0.4272128939628601,
+        -0.5098284482955933
+      ],
+      "rotation": [
+        [
+          0.23248200118541718,
+          0.030780915170907974,
+          0.9721134305000305
+        ],
+        [
+          0.9503759145736694,
+          0.20525901019573212,
+          -0.23378275334835052
+        ],
+        [
+          -0.20673105120658875,
+          0.9782233238220215,
+          0.01846558228135109
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_exhst_r01",
+      "parent": "grav_tank_body",
+      "position": [
+        1.763535976409912,
+        0.6332451701164246,
+        -0.47871243953704834
+      ],
+      "rotation": [
+        [
+          0.23248200118541718,
+          0.030780915170907974,
+          0.9721134305000305
+        ],
+        [
+          0.9503759145736694,
+          0.20525901019573212,
+          -0.23378275334835052
+        ],
+        [
+          -0.20673105120658875,
+          0.9782233238220215,
+          0.01846558228135109
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_exhst_l04",
+      "parent": "grav_tank_body",
+      "position": [
+        -1.7503052949905396,
+        0.4205482304096222,
+        -0.519509494304657
+      ],
+      "rotation": [
+        [
+          -0.24186836183071136,
+          0.02882929891347885,
+          0.9698807597160339
+        ],
+        [
+          -0.9432478547096252,
+          0.22743265330791473,
+          -0.24198701977729797
+        ],
+        [
+          -0.22755883634090424,
+          -0.9733668565750122,
+          -0.02781558595597744
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_exhst_l03",
+      "parent": "grav_tank_body",
+      "position": [
+        -1.7617204189300537,
+        0.6259556412696838,
+        -0.4709572494029999
+      ],
+      "rotation": [
+        [
+          -0.24186836183071136,
+          0.02882929891347885,
+          0.9698807597160339
+        ],
+        [
+          -0.9432478547096252,
+          0.22743265330791473,
+          -0.24198701977729797
+        ],
+        [
+          -0.22755883634090424,
+          -0.9733668565750122,
+          -0.02781558595597744
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_body_smoke",
+      "parent": "grav_tank_body",
+      "position": [
+        0.24649393558502197,
+        0.8660182356834412,
+        0.6885473132133484
+      ],
+      "rotation": [
+        [
+          3.1332368166658853e-07,
+          -0.9981115460395813,
+          -0.06142895296216011
+        ],
+        [
+          -3.8205581631700625e-07,
+          -0.06142895296216011,
+          0.9981115460395813
+        ],
+        [
+          -0.9999999403953552,
+          -2.8926265827067255e-07,
+          -4.005813707408379e-07
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_death_impact",
+      "parent": "grav_tank_body",
+      "position": [
+        -0.05204251781105995,
+        1.5263129472732544,
+        -0.5849303007125854
+      ],
+      "rotation": [
+        [
+          3.1391112997880555e-07,
+          -0.9999828338623047,
+          0.005869776476174593
+        ],
+        [
+          -1.647633354195932e-07,
+          0.005869776476174593,
+          0.9999828338623047
+        ],
+        [
+          -0.9999998807907104,
+          -3.1487277851738327e-07,
+          -1.6291788540456764e-07
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_death_impact_front",
+      "parent": "grav_tank_body",
+      "position": [
+        -0.7799395322799683,
+        -2.632520914077759,
+        -0.39201122522354126
+      ],
+      "rotation": [
+        [
+          3.1391112997880555e-07,
+          -0.9999828338623047,
+          0.005869776476174593
+        ],
+        [
+          -1.647633354195932e-07,
+          0.005869776476174593,
+          0.9999828338623047
+        ],
+        [
+          -0.9999998807907104,
+          -3.1487277851738327e-07,
+          -1.6291788540456764e-07
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_vent_l",
+      "parent": "grav_tank_body",
+      "position": [
+        -1.0759021043777466,
+        -0.07361465692520142,
+        0.1871526688337326
+      ],
+      "rotation": [
+        [
+          5.51713469576498e-07,
+          -0.9988745450973511,
+          0.04743194952607155
+        ],
+        [
+          -6.990973133724765e-08,
+          0.04743194952607155,
+          0.9988745450973511
+        ],
+        [
+          -0.9999998807907104,
+          -5.544083592212701e-07,
+          -4.366219741314126e-08
+        ]
+      ]
+    },
+    {
+      "name": "marker_grvt_vent_r",
+      "parent": "grav_tank_body",
+      "position": [
+        1.0783706903457642,
+        -0.07361359894275665,
+        0.18715304136276245
+      ],
+      "rotation": [
+        [
+          5.51713469576498e-07,
+          -0.9988745450973511,
+          0.04743194952607155
+        ],
+        [
+          -6.990973133724765e-08,
+          0.04743194952607155,
+          0.9988745450973511
+        ],
+        [
+          -0.9999998807907104,
+          -5.544083592212701e-07,
+          -4.366219741314126e-08
+        ]
+      ]
+    },
+    {
+      "name": "marker_spirit_stone_glow",
+      "parent": "grav_tank_body",
+      "position": [
+        0.4471031427383423,
+        0.07654420286417007,
+        0.5754520297050476
+      ],
+      "rotation": [
+        [
+          -0.012773951515555382,
+          -0.9638999104499817,
+          -0.2659584879875183
+        ],
+        [
+          -0.004644779488444328,
+          -0.26592013239860535,
+          0.9639840126037598
+        ],
+        [
+          -0.9999078512191772,
+          0.013549203053116798,
+          -0.0010802516480907798
+        ]
+      ]
+    },
+    {
+      "name": "marker_star_engine_r",
+      "parent": "star_engine_r",
+      "position": [
+        0.0020903684198856354,
+        0.16995614767074585,
+        0.002189602004364133
+      ],
+      "rotation": [
+        [
+          -7.519441735936994e-10,
+          -0.018873604014515877,
+          0.9998218417167664
+        ],
+        [
+          -3.8783385392093805e-09,
+          0.9998219013214111,
+          0.018873605877161026
+        ],
+        [
+          -1.0000001192092896,
+          -3.863445563467849e-09,
+          -8.25007728799676e-10
+        ]
+      ]
+    },
+    {
+      "name": "marker_star_engine_l",
+      "parent": "star_engine_l",
+      "position": [
+        -0.0026837633922696114,
+        0.16839365661144257,
+        -4.521554001257755e-05
+      ],
+      "rotation": [
+        [
+          -1.4651835300583116e-09,
+          -0.018873989582061768,
+          0.9998219013214111
+        ],
+        [
+          1.5311437095988367e-07,
+          0.9998219013214111,
+          0.018873989582061768
+        ],
+        [
+          -1.0000001192092896,
+          1.531147688638157e-07,
+          1.4249568192070683e-09
+        ]
+      ]
+    },
+    {
+      "name": "marker_holo_field_01",
+      "parent": "grav_tank_body",
+      "position": [
+        1.2366783618927002,
+        -1.9283801317214966,
+        0.11423210799694061
+      ],
+      "rotation": [
+        [
+          0.8710571527481079,
+          -0.44534847140312195,
+          -0.20718197524547577
+        ],
+        [
+          0.1893974393606186,
+          -0.08464997261762619,
+          0.978244960308075
+        ],
+        [
+          -0.45319780707359314,
+          -0.8913469314575195,
+          0.01061288919299841
+        ]
+      ]
+    },
+    {
+      "name": "marker_holo_field_02",
+      "parent": "grav_tank_body",
+      "position": [
+        1.363524079322815,
+        -1.34292471408844,
+        0.10193110257387161
+      ],
+      "rotation": [
+        [
+          0.9617456793785095,
+          -0.17922382056713104,
+          -0.20718197524547577
+        ],
+        [
+          0.20565100014209747,
+          -0.02728857286274433,
+          0.9782449007034302
+        ],
+        [
+          -0.180978462100029,
+          -0.9834298491477966,
+          0.010612890124320984
+        ]
+      ]
+    },
+    {
+      "name": "marker_holo_field_03",
+      "parent": "grav_tank_body",
+      "position": [
+        -1.227887511253357,
+        -1.9283795356750488,
+        0.11423222720623016
+      ],
+      "rotation": [
+        [
+          0.8710572123527527,
+          0.44534802436828613,
+          0.207181915640831
+        ],
+        [
+          -0.189397394657135,
+          -0.08464986830949783,
+          0.9782447814941406
+        ],
+        [
+          0.45319733023643494,
+          -0.8913469314575195,
+          0.01061287708580494
+        ]
+      ]
+    },
+    {
+      "name": "marker_holo_field_04",
+      "parent": "grav_tank_body",
+      "position": [
+        -1.3547331094741821,
+        -1.342923879623413,
+        0.10193122923374176
+      ],
+      "rotation": [
+        [
+          0.9617456197738647,
+          0.17922323942184448,
+          0.2071819305419922
+        ],
+        [
+          -0.20565098524093628,
+          -0.02728845924139023,
+          0.9782448410987854
+        ],
+        [
+          0.18097786605358124,
+          -0.9834298491477966,
+          0.010612879879772663
+        ]
+      ]
+    },
+    {
+      "name": "marker_icon",
+      "parent": "tank_master",
+      "position": [
+        -0.026519600301980972,
+        0.38593828678131104,
+        -0.5659534931182861
+      ],
+      "rotation": [
+        [
+          -0.9999987483024597,
+          -0.00023618507839273661,
+          -0.0015506738563999534
+        ],
+        [
+          0.0002377572818659246,
+          -0.9999995827674866,
+          -0.0010137545177713037
+        ],
+        [
+          -0.0015504335751757026,
+          -0.0010141218081116676,
+          0.9999982714653015
+        ]
+      ]
+    },
+    {
+      "name": "marker_position_star_cannon01",
+      "parent": "",
+      "position": [
+        0.10786688327789307,
+        0.12293106317520142,
+        0.09953165054321289
+      ],
+      "rotation": [
+        [
+          2.2197248483735166e-07,
+          -1.0,
+          2.2197247062649694e-07
+        ],
+        [
+          1.0,
+          2.2197245641564223e-07,
+          -1.490116545710407e-07
+        ],
+        [
+          1.4901161193847656e-07,
+          2.2197249904820637e-07,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "materials": {
+    "art/ebps/races/eldar/texture_share/falcon_upgrades": {
+      "albedo": "source/art/ebps/races/eldar/texture_share/falcon_upgrades.rsh",
+      "badge": null,
+      "banner": null,
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reference": "art/ebps/races/eldar/texture_share/falcon_upgrades",
+      "shader": "art/ebps/races/eldar/texture_share/falcon_upgrades",
+      "size": [
+        512,
+        512
+      ],
+      "wtp": "source/art/ebps/races/eldar/texture_share/falcon_upgrades_default.wtp",
+      "wtp_size": [
+        512,
+        512
+      ]
+    },
+    "art/ebps/races/eldar/texture_share/fire_prism": {
+      "albedo": "source/art/ebps/races/eldar/texture_share/fire_prism.rsh",
+      "badge": null,
+      "banner": null,
+      "layers": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "reference": "art/ebps/races/eldar/texture_share/fire_prism",
+      "shader": "art/ebps/races/eldar/texture_share/fire_prism",
+      "size": [
+        512,
+        256
+      ],
+      "wtp": "source/art/ebps/races/eldar/texture_share/fire_prism_default.wtp",
+      "wtp_size": [
+        512,
+        256
+      ]
+    },
+    "art/ebps/races/eldar/texture_share/grav_platform_shield": {
+      "albedo": "source/art/ebps/races/eldar/texture_share/grav_platform_shield.rsh",
+      "reference": "art/ebps/races/eldar/texture_share/grav_platform_shield",
+      "shader": "art/ebps/races/eldar/texture_share/grav_platform_shield",
+      "size": [
+        256,
+        256
+      ],
+      "wtp": null
+    },
+    "art/ebps/races/eldar/texture_share/grav_tank": {
+      "albedo": "source/art/ebps/races/eldar/texture_share/grav_tank.rsh",
+      "badge": null,
+      "banner": null,
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reference": "art/ebps/races/eldar/texture_share/grav_tank",
+      "shader": "art/ebps/races/eldar/texture_share/grav_tank",
+      "size": [
+        512,
+        512
+      ],
+      "wtp": "source/art/ebps/races/eldar/texture_share/grav_tank_default.wtp",
+      "wtp_size": [
+        512,
+        512
+      ]
+    },
+    "art/ebps/races/eldar/texture_share/grav_tank_top": {
+      "albedo": "source/art/ebps/races/eldar/texture_share/grav_tank_top.rsh",
+      "badge": [
+        271.0,
+        151.0,
+        64.0,
+        64.0
+      ],
+      "banner": null,
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reference": "art/ebps/races/eldar/texture_share/grav_tank_top",
+      "shader": "art/ebps/races/eldar/texture_share/grav_tank_top",
+      "size": [
+        512,
+        512
+      ],
+      "wtp": "source/art/ebps/races/eldar/texture_share/grav_tank_top_default.wtp",
+      "wtp_size": [
+        512,
+        512
+      ]
+    }
+  },
+  "motions": {
+    "aim_left_horizontal": [
+      "aim_horizontal_left"
+    ],
+    "aim_left_vertical": [
+      "aim_vertical_right"
+    ],
+    "aim_main_horizontal": [
+      "aim_horizontal_main"
+    ],
+    "aim_main_vertical": [
+      "aim_vertical_main"
+    ],
+    "aim_right_horizontal": [
+      "aim_horizontal_left"
+    ],
+    "aim_right_vertical": [
+      "aim_vertical_right"
+    ],
+    "death": [],
+    "death_1": [
+      "death_1"
+    ],
+    "fire_fire_prism": [
+      "fire_fire_prism"
+    ],
+    "fire_fire_prism_2": [
+      "fire_fire_prism"
+    ],
+    "fire_fire_prism_ability": [
+      "fire_fire_prism"
+    ],
+    "fire_shuriken_cannon": [
+      "fire_twin"
+    ],
+    "fire_shuriken_catapult": [
+      "fire_twin"
+    ],
+    "idle_1_hull": [
+      "idle_1_hull"
+    ],
+    "idle_1_twin": [
+      "idle_1_twin"
+    ],
+    "idle_2_twin": [
+      "idle_2_twin"
+    ],
+    "idle_3_twin": [
+      "idle_3_twin"
+    ],
+    "idle_hull_shared": [],
+    "idle_twin_shared": [],
+    "move_1": [
+      "idle_1_hull"
+    ],
+    "move_shared": [],
+    "move_star_engines": [
+      "idle_1_hull"
+    ],
+    "vis_shuriken_cannon": [
+      "vis_weapon_hull_shuriken_cannon"
+    ],
+    "vis_shuriken_catapult": [
+      "vis_weapon_hull_twinlink_shuriken"
+    ],
+    "vis_standard": [
+      "vis_standard"
+    ],
+    "vis_wargear_holofield": [
+      "vis_holo_field"
+    ],
+    "vis_wargear_holofield_dead": [
+      "vis_holo_field"
+    ],
+    "vis_wargear_spirit_stone": [
+      "vis_spirit_stone"
+    ],
+    "vis_wargear_spirit_stone_dead": [
+      "vis_spirit_stone"
+    ],
+    "vis_wargear_star_engines": [
+      "vis_star_engines"
+    ],
+    "vis_wargear_star_engines_dead": [
+      "vis_star_engines"
+    ],
+    "vis_wargear_vectored_engines": [
+      "vis_vectored_engines"
+    ],
+    "vis_wargear_vectored_engines_dead": [
+      "vis_vectored_engines"
+    ]
+  },
+  "review_gaps": [
+    "WHE conditions, visibility tracks, FX and gameplay require local review.",
+    "Marker axes are stored as read. Confirm orientation in the owner tools.",
+    "No surface detail fitted, no collision or live game test."
+  ],
+  "slices": [
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/grav_tank_top"
+      ],
+      "name": "grav_tank_weapon_holder01",
+      "slice": 0,
+      "triangles": 7,
+      "vertices": 10,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/grav_tank_top"
+      ],
+      "name": "grav_tank_weapon_holder",
+      "slice": 1,
+      "triangles": 7,
+      "vertices": 13,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/grav_tank_top"
+      ],
+      "name": "grav_tank_turrettglass",
+      "slice": 2,
+      "triangles": 16,
+      "vertices": 15,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/grav_tank"
+      ],
+      "name": "fire_prism_lower_part",
+      "slice": 3,
+      "triangles": 26,
+      "vertices": 78,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/falcon_upgrades"
+      ],
+      "name": "holo_emitter",
+      "slice": 4,
+      "triangles": 100,
+      "vertices": 82,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/falcon_upgrades"
+      ],
+      "name": "holo_emitter01",
+      "slice": 5,
+      "triangles": 100,
+      "vertices": 82,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/falcon_upgrades"
+      ],
+      "name": "holo_emitter03",
+      "slice": 6,
+      "triangles": 100,
+      "vertices": 82,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/falcon_upgrades"
+      ],
+      "name": "holo_emitter02",
+      "slice": 7,
+      "triangles": 100,
+      "vertices": 82,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/grav_platform_shield"
+      ],
+      "name": "soul_stone",
+      "slice": 8,
+      "triangles": 40,
+      "vertices": 33,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/grav_tank"
+      ],
+      "name": "star_engine_l",
+      "slice": 9,
+      "triangles": 216,
+      "vertices": 190,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/grav_tank"
+      ],
+      "name": "star_engine_r",
+      "slice": 10,
+      "triangles": 216,
+      "vertices": 190,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/falcon_upgrades"
+      ],
+      "name": "vectored_engine_l",
+      "slice": 11,
+      "triangles": 340,
+      "vertices": 264,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/grav_tank"
+      ],
+      "name": "grav_tank_jet_r",
+      "slice": 12,
+      "triangles": 216,
+      "vertices": 250,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/falcon_upgrades"
+      ],
+      "name": "vectored_engine_l01",
+      "slice": 13,
+      "triangles": 340,
+      "vertices": 264,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/grav_tank"
+      ],
+      "name": "grav_tank_jet_l",
+      "slice": 14,
+      "triangles": 216,
+      "vertices": 251,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/fire_prism"
+      ],
+      "name": "fire_prism_l_part",
+      "slice": 15,
+      "triangles": 372,
+      "vertices": 630,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/fire_prism"
+      ],
+      "name": "fire_prism_r_part",
+      "slice": 16,
+      "triangles": 296,
+      "vertices": 488,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/grav_tank"
+      ],
+      "name": "grav_tank_turrett",
+      "slice": 17,
+      "triangles": 318,
+      "vertices": 203,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/grav_tank",
+        "art/ebps/races/eldar/texture_share/grav_platform_shield"
+      ],
+      "name": "shuriken_cannon",
+      "slice": 18,
+      "triangles": 206,
+      "vertices": 305,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/grav_tank"
+      ],
+      "name": "twin_linked_shuriken_catapults",
+      "slice": 19,
+      "triangles": 138,
+      "vertices": 190,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/grav_tank"
+      ],
+      "name": "twin_linked_shur_cats_base",
+      "slice": 20,
+      "triangles": 172,
+      "vertices": 253,
+      "visible_at_default": true
+    },
+    {
+      "bound": true,
+      "lod": 0,
+      "materials": [
+        "art/ebps/races/eldar/texture_share/grav_tank",
+        "art/ebps/races/eldar/texture_share/grav_tank_top"
+      ],
+      "name": "grav_tank_body",
+      "slice": 21,
+      "triangles": 1961,
+      "vertices": 2001,
+      "visible_at_default": true
+    }
+  ],
+  "visibility_rule": "all slices (no visibility animation found)"
+}

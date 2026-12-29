@@ -1,0 +1,182 @@
+{
+  "schema": "aia.converted.1",
+  "entity": "eldar_vypers",
+  "animator": "art/ebps/races/eldar/troops/vyper_codex",
+  "module": "UltimateApocalypse_18955a_hotfix2",
+  "sourceAssignment": "direct Lua assignment matched",
+  "exportField": "Marco Melo",
+  "credit": "../Notices/CREDITS.md",
+  "logicalSources": {
+    "art/ebps/races/eldar/texture_share/falcon_upgrades.rsh": {
+      "bytes": 351036,
+      "sha256": "49152508b9197407ddbf840874928fe053fe6a916c839fa6050df8af64895403",
+      "crc32": "DD31544F",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/falcon_upgrades_default.wtp": {
+      "bytes": 2621885,
+      "sha256": "dcca72fb54335f3d0d5f65c7a468ef48896a2652f7c68515fade750922a69907",
+      "crc32": "52B25805",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/grav_platform_shield.rsh": {
+      "bytes": 88912,
+      "sha256": "4c37e9bbb8d998025c9001b3bcdbec22854ce8f53ac3da683dcf54f2166ad463",
+      "crc32": "37F050A5",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/grav_tank.rsh": {
+      "bytes": 569950,
+      "sha256": "1b80c04baa2ce5fe5168f1aba092dae231bcf66b2eb1b34cbc35dfb7bfefbe33",
+      "crc32": "F413804A",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/grav_tank_default.wtp": {
+      "bytes": 2621895,
+      "sha256": "1a910b431968daad8555296eb1e5a648a31971bc126322a363a17b72337d7ba8",
+      "crc32": "15ED1297",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/grav_tank_top.rsh": {
+      "bytes": 569974,
+      "sha256": "4bb60360937dd95c948b39b67368af03783aa5182a590d9e91d3a68366072d89",
+      "crc32": "00922485",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/grav_tank_top_default.wtp": {
+      "bytes": 2621935,
+      "sha256": "61e81a02450c5b605926a42bb318c0d8c242589b6257833dbbddb241469658e5",
+      "crc32": "67155FE5",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/vyper_unit.rsh": {
+      "bytes": 351016,
+      "sha256": "f01fd27796eda65f73714dd24daeae2f8acf1c9713ce73ee8d939257df990f7b",
+      "crc32": "358B2944",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/texture_share/vyper_unit_default.wtp": {
+      "bytes": 2621896,
+      "sha256": "655e4e0a40ad36bb8c5845347275bcefedd2ae2f05d88962d372859a8aecc22b",
+      "crc32": "DC967339",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/troops/falcon_grav_tank.whm": {
+      "bytes": 388293,
+      "sha256": "1d9ba8be7b4c3b9f1d01230aa496ae41ec9be7ba80d3fdc2482b9a5e9d36e2b0",
+      "crc32": "CDBCE1AE",
+      "roles": [
+        "external_clips"
+      ],
+      "layer": "w40k",
+      "mod_root": null
+    },
+    "art/ebps/races/eldar/troops/vyper_codex.whe": {
+      "bytes": 20720,
+      "sha256": "3f813c7465a4b001546e64ccdf896f35a8a12cf6d5c60bf8a75e2465024efa8d",
+      "crc32": "FDB711BB",
+      "roles": [
+        "whe"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/eldar/troops/vyper_codex.whm": {
+      "bytes": 362954,
+      "sha256": "21708a7369de733c1cc8d6403c3925f194f4522ce8509fe249a966b78c3c87c7",
+      "crc32": "287A4EE1",
+      "roles": [
+        "whm"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "attrib/ebps/races/eldar/troops/eldar_vypers.lua": {
+      "bytes": 139871,
+      "sha256": "39685cc50f3d7d0066fdc57da24d202bc2bf211d6ef992a558f7887d8b1eccd2",
+      "crc32": "03CD4253",
+      "roles": [
+        "entity"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    }
+  },
+  "files": {
+    "model.json": "86f0fa95f2c508b823c9481c8d21187e9ae1dfdd76edc2cbff3280c1a80cdd5f",
+    "audit.json": "8f0f7e3617b406822b4e19915eb734ecf5359ff8388f8fe31b509db70a6add95",
+    "eldar_vypers.glb": "028e295ab61495351474a873aa115b5ef251d06d9d5a98af82f187e21b65e24d",
+    "textures/000_albedo.png": "87424c5ae616fe64013cd3dd31258896717375d82c54fbee2d1d088f6ef9acf2",
+    "textures/000_dirt.png": "4b35038a56ac483211a951463ea9cd99689e4cf7422f940318d4ea16e425a09a",
+    "textures/000_layer_0.png": "4a0444c3f1bca8e679579ead7f9b52c92bfef16c70932bcba6ba62f1cd0ff447",
+    "textures/000_layer_1.png": "7d95f7f84d0e0ffce9e1da3c636cfedbc32dd204000eb81da33c748940577755",
+    "textures/000_layer_2.png": "54271a64e1dd28b476d93c9319950c087bd633eb32fffa6774bedec38e1b7e37",
+    "textures/000_layer_3.png": "46b445cd448dd5e1948de4cb0f38142dc6b14cbe47c3e8938b9b6672c2de14ab",
+    "textures/000_layer_4.png": "848f5ee3c18dc68c1e21ccc4b6127f2e7ca493241451540b4aa03730b2ee9440",
+    "textures/000_layer_5.png": "440c9d43194dd71c80cb494b97827f7e53020b27d4878a4a5b6cced028aef51d",
+    "textures/001_albedo.png": "766a57dc90a665e5b887df78fc05504634b8beecd871269243e414181c5da67f",
+    "textures/001_dirt.png": "bd2ee442cdf704f6c1c44a20cef6e42d667abb11aa1e58c563e106756463c5fd",
+    "textures/001_layer_0.png": "efc8912fc1624a804f25c537ddb9a18e916e33df3db2fee3bf5da50e99f60027",
+    "textures/001_layer_1.png": "5179bb11977a61088666fded7a427eebeced62b4ce87ffe3623f124031707ebe",
+    "textures/001_layer_2.png": "6283762667e30430a9cdf1cfe98bf7f09a58e94e0cba902258ced449ea7b01f2",
+    "textures/001_layer_3.png": "498be1e9983dc67185f76d7006fc72c3d792655a58a35b9c6767ea92f0cfa638",
+    "textures/001_layer_4.png": "2860370550c03ead1c3f48a9b6ecdd03f70ebf990eea01196bbb11987a626840",
+    "textures/001_layer_5.png": "bee2af5fbaa2fdaedb6634f6101be4e6853015653454bc45e4a4e98dac019f5e",
+    "textures/002_albedo.png": "308aba1757b35b0d7f2b93b4a018af5eaa789b679a113b33611f16ab675dff93",
+    "textures/002_dirt.png": "44e4359c37bf09d683bc7ce082b4a1b7b4479a3507dd5a27174f01fd9fbf5ba6",
+    "textures/002_layer_0.png": "883c6047af579881a993343333ce2aa4d2700dba1f2b53ba9f74a2d93486f817",
+    "textures/002_layer_1.png": "b5c560f24c85ad76cb7c08d1146a4a30abe733eef1f972012c65b7b79482620a",
+    "textures/002_layer_2.png": "135d071ee69f4bf35358addde3112d5b896b8f776ac253d4742d0e69bf7414f4",
+    "textures/002_layer_3.png": "45c150d196c31a03f6d463034981ccad7172ab32adbbc4fb1db7582e751c2ce0",
+    "textures/002_layer_4.png": "4a9d9d5868380e533d064910231374997d8b8d5cbd9a45eb971adec4d4ffaf17",
+    "textures/002_layer_5.png": "eede41622337e34f37cc6ab6a38b5a25bf3e7ad45f1c57285823e0d8324a91e3",
+    "textures/003_albedo.png": "16ad995a09ceb79459ad77d2ceab781fc5ceca8333c29f2441a84e8963c03345",
+    "textures/004_albedo.png": "4a9f79db1bcf7dea664486c0472f635ceb44318c2c322d0066623b8be1b978d6",
+    "textures/004_dirt.png": "59d3fefee0c2a9aec9f96787c1489462a6a936316915a962ab6962074f480b7a",
+    "textures/004_layer_0.png": "c998a29f001713326b014645117c23a8596fa73037db8f6fcac774e17e599acd",
+    "textures/004_layer_1.png": "36e983763b4254f9c9da3d88d1ddca9639475b984e358dd145924f08d6822e23",
+    "textures/004_layer_2.png": "75f95ad2f6b73b7d9a299246e3d9dcf9b63a2c5745d16b8d70abdb8672d2fc1c",
+    "textures/004_layer_3.png": "60b5e0df3315eecd8309e83bf2a315bfe9acdef6af5a5b9522df0608c2348f7b",
+    "textures/004_layer_4.png": "908faf29cc660a1c4b07f561304e04b3c3fcdbdfe35497688b12402589c8bd13",
+    "textures/004_layer_5.png": "58e23448ee2dac58fee30f865d229d1cc223405690b9bcfb23f65ad5b594c40e"
+  },
+  "scope": "Converted delivery. Source paths record provenance only.",
+  "liveCheck": false,
+  "limits": "Choose a turret weapon below. The Falcon supplied two motions. Five tracks with no matching joint stay in the data file."
+}

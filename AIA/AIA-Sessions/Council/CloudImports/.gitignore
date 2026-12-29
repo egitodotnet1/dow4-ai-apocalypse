@@ -1,0 +1,15 @@
+# Generated files and local inputs stay out of the source handoff.
+/delivery/
+/inputs/
+/work/
+/sample/
+/sample-result/
+__pycache__/
+*.py[cod]
+*.zip
+*.sga
+*.whm
+*.whe
+*.rsh
+*.wtp
+*.glb

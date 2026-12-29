@@ -1,0 +1,136 @@
+{
+  "adapter": "ebf751c47178e79e67485df4c912879c7fbeb23c783efb836cb6f7c8e5d622fe",
+  "checked": {
+    "eldar_vypers": {
+      "jointFrames": 89,
+      "clips": {
+        "death_1": {
+          "frames": 28,
+          "mapped": [
+            "grav_tank_body"
+          ],
+          "unbound": [
+            "grav_tank_jet_l",
+            "grav_tank_jet_r",
+            "grav_tank_turrett",
+            "twin_linked_shur_cats_l",
+            "twin_linked_shur_cats_r"
+          ],
+          "visibilityOnly": false,
+          "maxLocalError": 6.255000681992806e-08
+        },
+        "idle_1_hull": {
+          "frames": 61,
+          "mapped": [
+            "grav_tank_body"
+          ],
+          "unbound": [],
+          "visibilityOnly": false,
+          "maxLocalError": 6.360013146849187e-08
+        }
+      }
+    },
+    "eldar_fire_prism": {
+      "jointFrames": 536,
+      "clips": {
+        "aim_horizontal_left": {
+          "frames": 37,
+          "mapped": [
+            "bone02"
+          ],
+          "unbound": [],
+          "visibilityOnly": false,
+          "maxLocalError": 1.1834000829269442e-07
+        },
+        "aim_horizontal_main": {
+          "frames": 37,
+          "mapped": [
+            "aim_horizontal_main"
+          ],
+          "unbound": [],
+          "visibilityOnly": false,
+          "maxLocalError": 1.1834000829269442e-07
+        },
+        "aim_vertical_main": {
+          "frames": 37,
+          "mapped": [
+            "aim_vertical_main"
+          ],
+          "unbound": [],
+          "visibilityOnly": false,
+          "maxLocalError": 6.050987749750547e-08
+        },
+        "aim_vertical_right": {
+          "frames": 37,
+          "mapped": [
+            "aim_vertical_right"
+          ],
+          "unbound": [],
+          "visibilityOnly": false,
+          "maxLocalError": 6.245962310827834e-08
+        },
+        "death_1": {
+          "frames": 28,
+          "mapped": [
+            "grav_tank_body",
+            "grav_tank_jet_r",
+            "grav_tank_jet_l",
+            "grav_tank_turrett"
+          ],
+          "unbound": [
+            "twin_linked_shur_cats_l",
+            "twin_linked_shur_cats_r"
+          ],
+          "visibilityOnly": false,
+          "maxLocalError": 6.658391434044564e-08
+        },
+        "fire_twin": {
+          "frames": 13,
+          "mapped": [
+            "twin_linked_shur_cats_base"
+          ],
+          "unbound": [],
+          "visibilityOnly": false,
+          "maxLocalError": 3.393316086452991e-09
+        },
+        "idle_1_hull": {
+          "frames": 61,
+          "mapped": [
+            "grav_tank_body"
+          ],
+          "unbound": [],
+          "visibilityOnly": false,
+          "maxLocalError": 6.40682202326886e-08
+        },
+        "idle_1_twin": {
+          "frames": 11,
+          "mapped": [],
+          "unbound": [],
+          "visibilityOnly": true,
+          "maxLocalError": 0.0
+        },
+        "idle_2_twin": {
+          "frames": 101,
+          "mapped": [
+            "twin_linked_shur_cats_base"
+          ],
+          "unbound": [],
+          "visibilityOnly": false,
+          "maxLocalError": 6.282034738950989e-08
+        },
+        "idle_3_twin": {
+          "frames": 101,
+          "mapped": [
+            "twin_linked_shur_cats_base"
+          ],
+          "unbound": [],
+          "visibilityOnly": false,
+          "maxLocalError": 7.372754355205991e-08
+        }
+      }
+    }
+  },
+  "mode": "Local joint deltas compared against independently sampled Falcon transforms",
+  "negative": 11,
+  "live": false
+}

@@ -1,0 +1,43 @@
+{
+  "source": "AIA Eldar and Tyranid animator records, December 2026. Sizes are uncompressed bytes. CRC32 is hexadecimal.",
+  "units": [
+    {
+      "id": "eldar_vypers",
+      "aliases": ["vyper", "eldar_vyper", "vyper_codex"],
+      "entity": "attrib/ebps/races/eldar/troops/eldar_vypers.lua",
+      "animator": "art/ebps/races/eldar/troops/vyper_codex",
+      "pairs": [
+        {"mod": "UltimateApocalypse_18955a_hotfix2", "whm": [362954, "287A4EE1"], "whe": [20720, "FDB711BB"]}
+      ]
+    },
+    {
+      "id": "eldar_fire_prism",
+      "aliases": ["fire_prism", "fireprism", "fire_prism_codex"],
+      "entity": "attrib/ebps/races/eldar/troops/eldar_fire_prism.lua",
+      "animator": "art/ebps/races/eldar/troops/fire_prism_codex",
+      "pairs": [
+        {"mod": "UltimateApocalypse_18955a_hotfix2", "whm": [321606, "0F44EA46"], "whe": [25963, "FE3C4A16"]}
+      ]
+    },
+    {
+      "id": "tyranids_trygon",
+      "aliases": ["trygon"],
+      "entity": "attrib/ebps/races/tyranids/troops/tyranids_trygon.lua",
+      "animator": "art/ebps/races/tyranids/troops/trygon",
+      "pairs": [
+        {"mod": "Tyranids_Art", "whm": [1211681, "F96BB93D"], "whe": [18262, "DFCCED88"]}
+      ]
+    },
+    {
+      "id": "tyranids_carnifex_tervigon",
+      "aliases": ["tervigon", "tyranids_tervigon"],
+      "entity": "attrib/ebps/races/tyranids/troops/tyranids_carnifex_tervigon.lua",
+      "animator": "art/ebps/races/tyranids/troops/carnifex_uber",
+      "shared_animator": "Also used by the Uber. Do not merge entities or copy gameplay.",
+      "pairs": [
+        {"mod": "UltimateApocalypse_18955a_hotfix2", "whm": [3586975, "52FBD126"], "whe": [20385, "F8F17CB7"]},
+        {"mod": "Tyranids_Art", "whm": [975409, "FF91FA2B"], "whe": [21643, "0A23E0DA"]}
+      ]
+    }
+  ]
+}

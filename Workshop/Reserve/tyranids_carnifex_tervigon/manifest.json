@@ -1,0 +1,259 @@
+{
+  "schema": "aia.converted.1",
+  "entity": "tyranids_carnifex_tervigon",
+  "animator": "art/ebps/races/tyranids/troops/carnifex_uber",
+  "module": "UltimateApocalypse_18955a_hotfix2",
+  "sourceAssignment": "direct Lua assignment matched",
+  "exportField": "Warsmith",
+  "credit": "../Notices/CREDITS.md",
+  "logicalSources": {
+    "art/ebps/races/race_tyranid/texture_share/barb_strangler_dif.rsh": {
+      "bytes": 570265,
+      "sha256": "840d4a3a3fff9cf7e1877d0c7960ec4f8b0068a36c3fdbf3928893c1438e8288",
+      "crc32": "6B5929EE",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/barb_strangler_dif_default.wtp": {
+      "bytes": 1835372,
+      "sha256": "0dd709581fb5ceb2587967cf4e3f0a64708054dba1cf481ff4b26073a51c49c1",
+      "crc32": "3F5A4011",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/carnifex_armour_common_body_dif.rsh": {
+      "bytes": 1443898,
+      "sha256": "5ef77a29dac3ccc87bef04585880002c61d89c8f2aad43d130203a1c1217b7a7",
+      "crc32": "7402F1AA",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/carnifex_armour_common_body_dif_default.wtp": {
+      "bytes": 9437630,
+      "sha256": "4f62cf6b848e3f99a41e8379354e450463d24c97613cf771d9dfe169e623f3b1",
+      "crc32": "A7C93FB0",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/carnifex_armour_common_crushing_claws_dif.rsh": {
+      "bytes": 395382,
+      "sha256": "2bc655f3f75af9173424de353a5cff084d4369876de3b06f405dc3fb5e748861",
+      "crc32": "5AC924D1",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/carnifex_armour_common_crushing_claws_dif_default.wtp": {
+      "bytes": 2359752,
+      "sha256": "d3ec7e7f53f60f7a4a1820c04ce79f7b3f2c00466b62e42620f3742d3f8f3d1c",
+      "crc32": "6B238525",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/carnifex_armour_common_head_dif.rsh": {
+      "bytes": 308241,
+      "sha256": "f3ea81deabb3a57789c8efd57587a037c14d34f8647e038823b17c5fcfc14307",
+      "crc32": "60D237EE",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/carnifex_armour_common_head_dif_default.wtp": {
+      "bytes": 1180094,
+      "sha256": "58161bd5d0d02531e0436743738f943a38cf319c6194a842145fd740ac6ee3b8",
+      "crc32": "7A21E34A",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/carnifex_upper_scything_claws_dif.rsh": {
+      "bytes": 744870,
+      "sha256": "bd205738101d46c0c51599d7b7d9ffa8a9bdb69bf227bc09f1f8f96f954466df",
+      "crc32": "3B3907AA",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/carnifex_upper_scything_claws_dif_default.wtp": {
+      "bytes": 4719040,
+      "sha256": "63e0265dba77e51a4cb18827a53cdb9f632ea015ffb0295e42e809bdb4849491",
+      "crc32": "49F4C0AB",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/hive_tyrant_adrenal_gland_dif.rsh": {
+      "bytes": 122021,
+      "sha256": "8c8bd899369aff678be926ea935e7d0d636a5261c5cd5dc67dba0225fff73e02",
+      "crc32": "2333EC44",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/hive_tyrant_adrenal_gland_dif_default.wtp": {
+      "bytes": 524713,
+      "sha256": "5d7c95a354cdc293709ef397a4e76a8a62d81f81683a46ca20142b6122de4459",
+      "crc32": "AFA60D59",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/termagaunt_devourer_dif.rsh": {
+      "bytes": 220524,
+      "sha256": "eaefece2a0820db3015e06ccd04f2d33a280dfb241ce040de54c67b96041ebae",
+      "crc32": "EE3945DE",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/termagaunt_devourer_dif_default.wtp": {
+      "bytes": 1048986,
+      "sha256": "e1a8f54716b273334717cf8e7a2cdfa53a6e54d2e04d8f5aaacc64695443b161",
+      "crc32": "3FD4D84A",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/venomcannon_dif.rsh": {
+      "bytes": 351064,
+      "sha256": "e42362c34bc013cb52e1685f7f34fdc4d4764b89af8c1b8227d6420010c04158",
+      "crc32": "60E4558F",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/race_tyranid/texture_share/venomcannon_dif_default.wtp": {
+      "bytes": 1835366,
+      "sha256": "af8d06f5a4894cc40f30bb76a4608636e207d876bb8ed2140fd89399f86aa774",
+      "crc32": "C1889938",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/tyranids/troops/carnifex_uber.whe": {
+      "bytes": 20385,
+      "sha256": "caa946546439c18d81e15277967b2d78eb3734755329ef54a0e099874c924369",
+      "crc32": "F8F17CB7",
+      "roles": [
+        "whe"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "art/ebps/races/tyranids/troops/carnifex_uber.whm": {
+      "bytes": 3586975,
+      "sha256": "be8f8fbdf4358d49d74250ec4b5705c9db76cf1b4a7b78c62c1234208d756f2a",
+      "crc32": "52FBD126",
+      "roles": [
+        "whm"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    },
+    "attrib/ebps/races/tyranids/troops/tyranids_carnifex_tervigon.lua": {
+      "bytes": 289389,
+      "sha256": "027ae31b4c3fc01b41a0114ed4c9ab85338fd21f3ca6be1a140dfe05f6dc0e4f",
+      "crc32": "7CB1919E",
+      "roles": [
+        "entity"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    }
+  },
+  "files": {
+    "model.json": "0fc4e5919824fd892f66cf7c263ead07c3dbc8995862402e3cacb8a113d44e9b",
+    "audit.json": "51bd5b046dd218dec4bff4ae71f42994278a64c59065fead53d4df7ce3ef9998",
+    "tyranids_carnifex_tervigon.glb": "90207e0b19422f11d8bdf43c905fadbc93e4e4dc72da1e00087c7f1eb4fe1d41",
+    "textures/000_albedo.png": "f22a990a79216106a7a006c3bf83f1335d83af6b019e2684ddfa7e1d94d52bff",
+    "textures/000_dirt.png": "d801fc49a45ae53ab5b064d536235acae1d38963d37a67131052e793cd2de224",
+    "textures/000_layer_0.png": "18fb50e8eb2ae9cb7b09faa02f246230e6b382e6358c6f9e3e1ba847179750dd",
+    "textures/000_layer_1.png": "a6e64322745e0b77f0501dbdfe3ec133040de2a3cb04fe09cf24f139f7bcf37e",
+    "textures/000_layer_2.png": "8216de7f0c2d380a886b7ea2c71d49063a0ea4b986882385688b6fa59c2906e3",
+    "textures/000_layer_3.png": "47e9c1508f8244e3cd50fe3aac5e50d829c9e4e2f6984d7dcac3958e170f3b85",
+    "textures/000_layer_5.png": "a21c2e400aafda0769cd78124a19db3ef3fccc931e1611db4702a489faaf89ab",
+    "textures/001_albedo.png": "750a52b71d3ff46efaa0f68db6d3cac6808d4d57c6cdf278955bdb5d7997fd2d",
+    "textures/001_dirt.png": "ca38f20cc7fe127af92468ba90d8a0090c0f30b5320b45a037360f27468f4dff",
+    "textures/001_layer_0.png": "92256937fb14606b9d465815d4fccd8b033bba8ba8c68d12c54780eadaad7619",
+    "textures/001_layer_1.png": "cbdbaabb26aa3418a8012038c0b17e72d1f1cea784f6821b86a6d2ec7a44a959",
+    "textures/001_layer_3.png": "d0fae285fb8201b6c40b9c1c507a818e7b516788f1f7de5158cbf982ce208ae4",
+    "textures/001_layer_4.png": "9cb91cc1cfe1bfe57ee1aefa23661894303fe77b1b427dc0360826cba04c7cd8",
+    "textures/001_layer_5.png": "6284c1a00c123113cb3c171d337cef68113c47677219c2708f8209e5a53b98cb",
+    "textures/002_albedo.png": "1703c419fc510673f6a05704fe30c72c75085ab23bedfb277fd9a52e0ae346c1",
+    "textures/002_dirt.png": "2c2bdd77eb3429b371c631db6b67f0ecc7a2e7e47d1bf0589eb99596fc6066b3",
+    "textures/002_layer_0.png": "fbc71fa855d64c6f91d5d7ddb721bddfc9dfbaa9b6912d0d58c28ad654757784",
+    "textures/002_layer_1.png": "0632ebdbcf185e668535e33731881bab61d19285038b68c05ded5c14dbe2edde",
+    "textures/002_layer_2.png": "96788626593539031d18dcb129012d5f99ac14ae8b5ed57b40764d26bd7a1490",
+    "textures/002_layer_3.png": "152dabfc8048bb2476d89d16f1c97977cbeed89ac23bbd9dd0ca546f0487f385",
+    "textures/002_layer_5.png": "22e78562cdc5e0b2c2828829e39b358658bc2357c8106219d9d4decb874dff42",
+    "textures/003_albedo.png": "5f689ac6ed94cf6a6b98d04a67883b92358998d8159b3a33175dc9e902f974d0",
+    "textures/003_dirt.png": "dac10633378069f7a07f8298407e453ef4079b81cd58c01369cf9c3cb299b037",
+    "textures/003_layer_0.png": "aa1b63920f8084add5deb90001cab37031a3cd4c2160084c44344c9e8f096353",
+    "textures/003_layer_1.png": "0c40cf4b2eb303d8d46786b9d1d1710246ef40f02a7a3ddaa840dafb3643bf28",
+    "textures/003_layer_2.png": "439eeb9d2e1f2580e2a729bce5e3152435c29bf61669c79a519fa68d840586c5",
+    "textures/003_layer_3.png": "a63ac240d5c05e2788d6296f0e20b393efb711e76d9bef0235451eaafb789cf3",
+    "textures/003_layer_5.png": "2294efaa66a1165c81ec0724b0a2afa98ec6fae9a46994f39e75cf6cc95f3702",
+    "textures/004_albedo.png": "34ad746b00648288a4661b1737aa1a6394f85db6cdd33eb0aae3c8fdd42d2557",
+    "textures/004_dirt.png": "7b81f1b0fe929145d173f4b598957e0315bfff1d34017fe85800061073b66280",
+    "textures/004_layer_0.png": "a82d78c0cee6ce8dacf11f858b129a5fbcd3ca6cba9452ea2e0c041d949f0665",
+    "textures/004_layer_2.png": "57b2dd54808d61de3773e322a965d82b31f2eb8cd5519c938e093bc3656486d5",
+    "textures/004_layer_5.png": "9083e45eb20ddc7888307249b7c7476ffd0dad2799d3f4d134764571c3249283",
+    "textures/005_albedo.png": "95875e2a822ccc9afe5a2c3c6e1aa0818103e90df25605c148c8efecd378aa19",
+    "textures/005_dirt.png": "b77a73e5920556990fe3b7a42daf4603b65273b78b68d7a1f780ac8ddf9b3fde",
+    "textures/005_layer_0.png": "1538578e8a803dcc8305cc72d1378f62c34512e74f06dec8be138abe81f2100b",
+    "textures/005_layer_1.png": "69146b12f8d5c1323c41bd865ac4a2056eddee45afc8394fcbf13c1a1900e94e",
+    "textures/005_layer_5.png": "65795a5b91030a2a433dae510d1edf494082a9cfa1153cd94f3797759f68f257",
+    "textures/006_albedo.png": "9cb5c042b77a7322b464a52186e44915cba82baf42481a923f824f1ee0850118",
+    "textures/006_dirt.png": "ea932002a5e1bf5b43af08ae58182cc8a87c8ddf0c96b4614377224840d5fcfb",
+    "textures/006_layer_0.png": "5b41029bb9f33f5522edb08a39b4b11019ec4288d7fdd9372a3a4fa1fac30aa0",
+    "textures/006_layer_1.png": "3bad2c3a98a6a6a0f720db3cef952ae1cc7383ecaeecc31c0b890aec05a28a04",
+    "textures/006_layer_2.png": "4c2fbdc2e0d58b0aeadf044d5fad299a34999f24f3d99880b9a4c0fe0bae1b9e",
+    "textures/006_layer_5.png": "e06b2120bf7ccbb9d3528cd0e5f0746e859a1a98ca77acfceaea48a19a9b23c7",
+    "textures/007_albedo.png": "b3bee7f4c678d1721daa86f879b5b7ba486a9c8765489f22ccbfbb25fe3f4dba",
+    "textures/007_dirt.png": "ed232b72ecdead945b21561dacd598270ecc410b34a2863063515d084eae23d1",
+    "textures/007_layer_1.png": "df7311ac3e9b6bbe4e508d4ef5ccdbdedaa0b139fe966bc3c88f0ea8411d0565",
+    "textures/007_layer_2.png": "a6bfddd725653025ebffebcb34189ddc471b605483a94f103d9460f562ed54e8",
+    "textures/007_layer_4.png": "405b034af66b731ba7b1f6e966b42771199f39cafc2fae19319517ff769cc40e",
+    "textures/007_layer_5.png": "084332bd4a6972a4c2606068cacc3c31d83d9a07f806f6286a0182d02c419b7e"
+  },
+  "scope": "Converted delivery. Source paths record provenance only.",
+  "liveCheck": false,
+  "limits": "This Tervigon uses the Carnifex skeleton from Ultimate Apocalypse. Its unit record is separate. Try the different claw and gun sets."
+}

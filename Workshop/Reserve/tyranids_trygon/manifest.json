@@ -1,0 +1,77 @@
+{
+  "schema": "aia.converted.1",
+  "entity": "tyranids_trygon",
+  "animator": "art/ebps/races/tyranids/troops/trygon",
+  "module": "Tyranids_Art",
+  "sourceAssignment": "direct Lua assignment matched",
+  "exportField": "Marcos2_Admin",
+  "credit": "../Notices/CREDITS.md",
+  "logicalSources": {
+    "art/ebps/races/tyranids/texture_share/trygon.rsh": {
+      "bytes": 1399588,
+      "sha256": "63a910ad52f6dafb31404c7b8f6b1ffc4a06c448eb9e1462605804adc8121d9d",
+      "crc32": "D8EA1012",
+      "roles": [
+        "albedo"
+      ],
+      "layer": "tyranids",
+      "mod_root": "Tyranids_Art"
+    },
+    "art/ebps/races/tyranids/texture_share/trygon_default.wtp": {
+      "bytes": 10486202,
+      "sha256": "924bcec8a32ab25fb9a1ef731fb1f7279fc08c8ecd973b4460e29876ebf04f4e",
+      "crc32": "E27307DB",
+      "roles": [
+        "team_colour"
+      ],
+      "layer": "tyranids",
+      "mod_root": "Tyranids_Art"
+    },
+    "art/ebps/races/tyranids/troops/trygon.whe": {
+      "bytes": 18262,
+      "sha256": "a471d2c8e8b4c1f37cde2a3d306bf456198da030291d43906187b11b95f00063",
+      "crc32": "DFCCED88",
+      "roles": [
+        "whe"
+      ],
+      "layer": "tyranids",
+      "mod_root": "Tyranids_Art"
+    },
+    "art/ebps/races/tyranids/troops/trygon.whm": {
+      "bytes": 1211681,
+      "sha256": "8941dc16b308f4326a54e973bf154da1461c63a83b58c05219884e3901b480ae",
+      "crc32": "F96BB93D",
+      "roles": [
+        "whm"
+      ],
+      "layer": "tyranids",
+      "mod_root": "Tyranids_Art"
+    },
+    "attrib/ebps/races/tyranids/troops/tyranids_trygon.lua": {
+      "bytes": 174005,
+      "sha256": "0fcba7a40aae5b4d6b6390eb307884b5e7389c7cd99e941efb849a9f38d190cc",
+      "crc32": "FA63B375",
+      "roles": [
+        "entity"
+      ],
+      "layer": "ua",
+      "mod_root": "UltimateApocalypse_18955a_hotfix2"
+    }
+  },
+  "files": {
+    "model.json": "861c89939e51204cd0909617fea0e5801647d76dfc687b5f01709f7014b5f3d5",
+    "audit.json": "ff46f3dc7df741df41e9e0723172f5cff065fe52adb269892c5d11e8b2591339",
+    "tyranids_trygon.glb": "f9c0aa329da3ee474722b23a15468a2aec912924ff90845e7858e7bdc1a9f645",
+    "textures/000_albedo.png": "4817321f7923b9500b9e4610beeeac4528a3626dead830acc3e47f6a122d9015",
+    "textures/000_dirt.png": "eadf06f66d37e477cd8bda013504212adfa965e9c29589516dfaaca81dc23d66",
+    "textures/000_layer_0.png": "200a659cdec7f88e97cf57d9e104bdd5512a74310f2b610309a428f5c3cf44a0",
+    "textures/000_layer_1.png": "7d2e928a3e85d03df31b9ad64a372e5c6acaff2172883c933f62e2f75c78b681",
+    "textures/000_layer_2.png": "95bfa293225c6224abb895eee90056283b82990bd2288d3bc107f55ff9298078",
+    "textures/000_layer_3.png": "013929bb267268c3fdd1c037f7fa5d66021563d3c7db5a41998a0d0c8c082245",
+    "textures/000_layer_4.png": "680b77c54c3716c4673aa9bc1143ecd595b5ef3f3ff3640096304463cb2710d6",
+    "textures/000_layer_5.png": "d619575957f74f5e99da343523b49fe6bd1a104c428038d570b8b574b341bf6b"
+  },
+  "scope": "Converted delivery. Source paths record provenance only.",
+  "liveCheck": false,
+  "limits": "The head control follows the neck joint. Its box stays in the model data so you can inspect the visible skin on its own."
+}

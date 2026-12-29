@@ -1,0 +1,313 @@
+{
+  "scope": "Local offline WebGL 2. Desktop read each clip at start, middle and end. Other widths check display, playback and controls.",
+  "results": [
+    {
+      "width": 1440,
+      "models": [
+        {
+          "actor": "Vyper",
+          "w": 1026,
+          "h": 530,
+          "overflow": 0,
+          "count": 60428,
+          "occupancy": 11.1,
+          "bounds": [
+            278,
+            99,
+            752,
+            434
+          ],
+          "light": 117,
+          "color": 75,
+          "gl": 0
+        },
+        {
+          "actor": "Fire Prism",
+          "w": 1026,
+          "h": 530,
+          "overflow": 0,
+          "count": 83331,
+          "occupancy": 15.3,
+          "bounds": [
+            258,
+            94,
+            757,
+            437
+          ],
+          "light": 133,
+          "color": 73,
+          "gl": 0
+        },
+        {
+          "actor": "Trygon",
+          "w": 1026,
+          "h": 510,
+          "overflow": 0,
+          "count": 37860,
+          "occupancy": 7.2,
+          "bounds": [
+            348,
+            81,
+            667,
+            441
+          ],
+          "light": 100,
+          "color": 88,
+          "gl": 0
+        },
+        {
+          "actor": "Tervigon",
+          "w": 1026,
+          "h": 530,
+          "overflow": 0,
+          "count": 57495,
+          "occupancy": 10.6,
+          "bounds": [
+            282,
+            116,
+            708,
+            457
+          ],
+          "light": 93,
+          "color": 87,
+          "gl": 0
+        }
+      ],
+      "reads": 366,
+      "layouts": 16,
+      "errors": [],
+      "net": []
+    },
+    {
+      "width": 820,
+      "models": [
+        {
+          "actor": "Vyper",
+          "w": 493,
+          "h": 531,
+          "overflow": 0,
+          "count": 34198,
+          "occupancy": 13.1,
+          "bounds": [
+            70,
+            141,
+            426,
+            392
+          ],
+          "light": 117,
+          "color": 75,
+          "gl": 0
+        },
+        {
+          "actor": "Fire Prism",
+          "w": 493,
+          "h": 510,
+          "overflow": 0,
+          "count": 41668,
+          "occupancy": 16.6,
+          "bounds": [
+            66,
+            135,
+            418,
+            377
+          ],
+          "light": 133,
+          "color": 74,
+          "gl": 0
+        },
+        {
+          "actor": "Trygon",
+          "w": 493,
+          "h": 510,
+          "overflow": 0,
+          "count": 37866,
+          "occupancy": 15.1,
+          "bounds": [
+            82,
+            81,
+            401,
+            441
+          ],
+          "light": 100,
+          "color": 88,
+          "gl": 0
+        },
+        {
+          "actor": "Tervigon",
+          "w": 493,
+          "h": 531,
+          "overflow": 0,
+          "count": 35254,
+          "occupancy": 13.5,
+          "bounds": [
+            66,
+            150,
+            399,
+            416
+          ],
+          "light": 92,
+          "color": 86,
+          "gl": 0
+        }
+      ],
+      "reads": 0,
+      "layouts": 0,
+      "errors": [],
+      "net": []
+    },
+    {
+      "width": 390,
+      "models": [
+        {
+          "actor": "Vyper",
+          "w": 362,
+          "h": 425,
+          "overflow": 0,
+          "count": 18575,
+          "occupancy": 12.1,
+          "bounds": [
+            52,
+            121,
+            312,
+            306
+          ],
+          "light": 116,
+          "color": 74,
+          "gl": 0
+        },
+        {
+          "actor": "Fire Prism",
+          "w": 362,
+          "h": 425,
+          "overflow": 0,
+          "count": 22601,
+          "occupancy": 14.7,
+          "bounds": [
+            49,
+            124,
+            307,
+            302
+          ],
+          "light": 132,
+          "color": 74,
+          "gl": 0
+        },
+        {
+          "actor": "Trygon",
+          "w": 362,
+          "h": 425,
+          "overflow": 0,
+          "count": 24319,
+          "occupancy": 15.8,
+          "bounds": [
+            49,
+            74,
+            304,
+            361
+          ],
+          "light": 99,
+          "color": 88,
+          "gl": 0
+        },
+        {
+          "actor": "Tervigon",
+          "w": 362,
+          "h": 425,
+          "overflow": 0,
+          "count": 19223,
+          "occupancy": 12.5,
+          "bounds": [
+            49,
+            128,
+            293,
+            323
+          ],
+          "light": 91,
+          "color": 86,
+          "gl": 0
+        }
+      ],
+      "reads": 0,
+      "layouts": 0,
+      "errors": [],
+      "net": []
+    },
+    {
+      "width": 360,
+      "models": [
+        {
+          "actor": "Vyper",
+          "w": 332,
+          "h": 425,
+          "overflow": 0,
+          "count": 15639,
+          "occupancy": 11.1,
+          "bounds": [
+            47,
+            129,
+            287,
+            298
+          ],
+          "light": 116,
+          "color": 74,
+          "gl": 0
+        },
+        {
+          "actor": "Fire Prism",
+          "w": 332,
+          "h": 425,
+          "overflow": 0,
+          "count": 19013,
+          "occupancy": 13.5,
+          "bounds": [
+            45,
+            132,
+            281,
+            294
+          ],
+          "light": 132,
+          "color": 74,
+          "gl": 0
+        },
+        {
+          "actor": "Trygon",
+          "w": 332,
+          "h": 425,
+          "overflow": 0,
+          "count": 20509,
+          "occupancy": 14.5,
+          "bounds": [
+            45,
+            85,
+            279,
+            349
+          ],
+          "light": 99,
+          "color": 87,
+          "gl": 0
+        },
+        {
+          "actor": "Tervigon",
+          "w": 332,
+          "h": 425,
+          "overflow": 0,
+          "count": 16220,
+          "occupancy": 11.5,
+          "bounds": [
+            44,
+            135,
+            268,
+            313
+          ],
+          "light": 91,
+          "color": 85,
+          "gl": 0
+        }
+      ],
+      "reads": 0,
+      "layouts": 0,
+      "errors": [],
+      "net": []
+    }
+  ]
+}

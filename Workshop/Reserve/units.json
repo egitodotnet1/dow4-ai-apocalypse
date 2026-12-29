@@ -1,0 +1,90 @@
+[
+  {
+    "id": "eldar_vypers",
+    "name": "Vyper",
+    "faction": "Eldar",
+    "clip": "idle_1_hull",
+    "counts": [
+      13,
+      11,
+      953,
+      5715141,
+      33
+    ],
+    "author": "Marco Melo",
+    "note": "Choose a turret weapon below. The Falcon supplied two motions. Five tracks with no matching joint stay in the data file.",
+    "yaw": 0.99,
+    "pitch": 0.31,
+    "skeleton": 17,
+    "markers": 41,
+    "triangles": 5981,
+    "err": 5.347186871063059e-07,
+    "receipt": "01a579149535f0808ec67fdf12efed193a5312f0801cfa1b25a835981e54184c"
+  },
+  {
+    "id": "eldar_fire_prism",
+    "name": "Fire Prism",
+    "faction": "Eldar",
+    "clip": "idle_1_hull",
+    "counts": [
+      14,
+      4,
+      611,
+      3639116,
+      32
+    ],
+    "author": "Luis Melo",
+    "note": "Ten motions use the Falcon rig. Two tracks have no matching joint. Team colours leave the shield untouched.",
+    "yaw": 0.92,
+    "pitch": 0.47,
+    "skeleton": 16,
+    "markers": 56,
+    "triangles": 5503,
+    "err": 3.710504119514013e-07,
+    "receipt": "48d6a4533916dae14a1f381fa525ee2ca564d68ec02192867d23f1aade1adaec"
+  },
+  {
+    "id": "tyranids_trygon",
+    "name": "Trygon",
+    "faction": "Tyranids",
+    "clip": "idle_1",
+    "counts": [
+      33,
+      0,
+      3083,
+      11360855,
+      8
+    ],
+    "author": "Marcos2_Admin",
+    "note": "The head control follows the neck joint. Its box stays in the model data so you can inspect the visible skin on its own.",
+    "yaw": 0.94,
+    "pitch": 0.11,
+    "skeleton": 56,
+    "markers": 17,
+    "triangles": 6088,
+    "err": 1.6714573733978e-06,
+    "receipt": "289028b863fd62e5d1e3c509f7cec4cb06e57f5dff3709362b87eb7d13743a24"
+  },
+  {
+    "id": "tyranids_carnifex_tervigon",
+    "name": "Tervigon",
+    "faction": "Tyranids",
+    "clip": "fb_idle_stand_01",
+    "counts": [
+      62,
+      8,
+      5968,
+      79923456,
+      50
+    ],
+    "author": "Warsmith",
+    "note": "This Tervigon uses the Carnifex skeleton from Ultimate Apocalypse. Its unit record is separate. Try the different claw and gun sets.",
+    "yaw": 1.12,
+    "pitch": 0.18,
+    "skeleton": 70,
+    "markers": 36,
+    "triangles": 10717,
+    "err": 1.4033413848757448e-06,
+    "receipt": "5c533842fc6b1594dedba077657309f41468f031dc933e15e71db023917c2b06"
+  }
+]
