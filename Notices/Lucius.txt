@@ -1,0 +1,25 @@
+AI APOCALYPSE   /   Lucius-Pattern Warlord Titan
+Demeisen, 2026
+
+Demeisen developed the unit conversion, gameplay integration and presentation for this release. AI tools assisted with code, rig and mesh processing, animation, visual effects, testing and documentation. The studio images are 3D renders of the converted model. They illustrate the artwork under studio lighting.
+
+Adeptus Titanicus: Dominus by Membraine Studios supplied the converted Titan model and materials and informed the motion work.
+
+Four twin mounts fire the Warlord carapace beams from God Machines. Blue-white sparks run down each beam. A narrow column of plasma rises from the hit and rolls outward into a cap of gold fire and violet arcs. Lucius draws its own violet beam if the game cannot render the original trail shaders. Steam trails behind the moving barrels as they cool. The helmet tracks at rest and settles on each stride.
+
+The Ultimate Apocalypse team and contributors supplied the source effect textures through Ultimate Apocalypse (18955a Hotfix 2) for Dawn of War – Soulstorm. AI Apocalypse uses its own effect timing, particle motion and light response based on Demeisen’s Castigator work. Original contributors retain their rights to the source effects.
+
+Source effect textures in this download
+a_lightning_01.tga, chaos_big_flash_ring_no_color.tga, chaos_tracer.dds, env_flash_big_1.tga, fireball_hires_bright.tga, generic_smoke_1.dds, smoke_cloud_01.dds
+
+Demeisen adapted the motion and effects to the original rig. The converted model, underlying textures and animation sources retain their original attribution.
+
+Warhammer 40,000 and the associated designs and names belong to Games Workshop and their respective rights holders. Dawn of War IV by KING Art Games supplies the game systems, donor behavior and native effects at runtime. This is an unofficial fan project.
+
+External projects used by this release
+
+BepInEx Pack for Dawn of War IV by ToasterOven0714   https://www.nexusmods.com/warhammer40000dawnofwariv/mods/2
+DoW4 ModKit 0.5.0 by ToasterOven0714   https://www.nexusmods.com/warhammer40000dawnofwariv/mods/12
+God Machines by ItsMeLJC   https://www.nexusmods.com/warhammer40000dawnofwariv/mods/63
+
+The external mods and game executables are separate downloads. No endorsement by their creators is implied. Keep the project license and notices with copies of the original AI Apocalypse contributions. The project license does not give permission to redistribute converted third-party artwork or dependencies. Ask the applicable rights holders before reusing those materials.

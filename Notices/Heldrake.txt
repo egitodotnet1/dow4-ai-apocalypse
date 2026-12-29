@@ -1,0 +1,25 @@
+AI APOCALYPSE   /   Heldrake
+Demeisen, 2026
+
+Demeisen developed the unit conversion, gameplay integration and presentation for this release. AI tools assisted with code, rig and mesh processing, animation, visual effects, testing and documentation. The studio images are 3D renders of the converted model. They illustrate the artwork under studio lighting.
+
+Warhammer 40,000: Space Marine 2 by Saber Interactive and Focus Entertainment supplied the converted creature model, textures, rig and animation material.
+
+Each wing folds beneath the shoulder armour and ends in a small hooked claw. The Heldrake has no walking legs. A jet of fire follows the open jaws through a turn, leaving smoke and embers behind. The fire is a visual effect. The rockets still determine damage.
+
+The Ultimate Apocalypse team and contributors supplied the source effect textures through Ultimate Apocalypse (18955a Hotfix 2) for Dawn of War – Soulstorm. AI Apocalypse uses its own effect timing, particle motion and light response based on Demeisen’s Castigator work. Original contributors retain their rights to the source effects.
+
+Source effect textures in this download
+chaos_big_flash_ring_no_color.tga, chaos_fire_puff4.dds, chaos_fire_puff5b.dds, chaos_tracer.dds, env_flash_big_1.tga, fireball_hires_bright.tga, generic_smoke_1.dds, muzzle_flame.dds, smoke_cloud_01.dds
+
+Demeisen adapted the motion and effects to the original rig. The converted model, underlying textures and animation sources retain their original attribution.
+
+Warhammer 40,000 and the associated designs and names belong to Games Workshop and their respective rights holders. Dawn of War IV by KING Art Games supplies the game systems, donor behavior and native effects at runtime. This is an unofficial fan project.
+
+External projects used by this release
+
+BepInEx Pack for Dawn of War IV by ToasterOven0714   https://www.nexusmods.com/warhammer40000dawnofwariv/mods/2
+DoW4 ModKit 0.5.0 by ToasterOven0714   https://www.nexusmods.com/warhammer40000dawnofwariv/mods/12
+Chaos Rises standalone 1.1.1 by zorelmo   https://www.nexusmods.com/warhammer40000dawnofwariv/mods/126
+
+The external mods and game executables are separate downloads. No endorsement by their creators is implied. Keep the project license and notices with copies of the original AI Apocalypse contributions. The project license does not give permission to redistribute converted third-party artwork or dependencies. Ask the applicable rights holders before reusing those materials.

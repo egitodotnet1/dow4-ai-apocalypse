@@ -1,0 +1,152 @@
+{
+  "gunships": [
+    {
+      "edition": 0,
+      "profile": "blacklegion",
+      "pixels": 1048576,
+      "changed": 509808,
+      "opaqueChanged": 509808,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 0,
+      "profile": "alphalegion",
+      "pixels": 1048576,
+      "changed": 623444,
+      "opaqueChanged": 623444,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 0,
+      "profile": "deathguard",
+      "pixels": 1048576,
+      "changed": 623444,
+      "opaqueChanged": 623444,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 0,
+      "profile": "emperorschildren",
+      "pixels": 1048576,
+      "changed": 623444,
+      "opaqueChanged": 623444,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 0,
+      "profile": "ironwarriors",
+      "pixels": 1048576,
+      "changed": 623444,
+      "opaqueChanged": 623444,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 0,
+      "profile": "nightlords",
+      "pixels": 1048576,
+      "changed": 623444,
+      "opaqueChanged": 623444,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 0,
+      "profile": "thousandsons",
+      "pixels": 1048576,
+      "changed": 623444,
+      "opaqueChanged": 623444,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 0,
+      "profile": "wordbearers",
+      "pixels": 1048576,
+      "changed": 623444,
+      "opaqueChanged": 623444,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 0,
+      "profile": "worldeaters",
+      "pixels": 1048576,
+      "changed": 623444,
+      "opaqueChanged": 623444,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 1,
+      "profile": "blacklegion",
+      "pixels": 1048576,
+      "changed": 491334,
+      "opaqueChanged": 491334,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 1,
+      "profile": "alphalegion",
+      "pixels": 1048576,
+      "changed": 494764,
+      "opaqueChanged": 494764,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 1,
+      "profile": "deathguard",
+      "pixels": 1048576,
+      "changed": 494764,
+      "opaqueChanged": 494764,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 1,
+      "profile": "emperorschildren",
+      "pixels": 1048576,
+      "changed": 494764,
+      "opaqueChanged": 494764,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 1,
+      "profile": "ironwarriors",
+      "pixels": 1048576,
+      "changed": 494764,
+      "opaqueChanged": 494764,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 1,
+      "profile": "nightlords",
+      "pixels": 1048576,
+      "changed": 494764,
+      "opaqueChanged": 494764,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 1,
+      "profile": "thousandsons",
+      "pixels": 1048576,
+      "changed": 494764,
+      "opaqueChanged": 494764,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 1,
+      "profile": "wordbearers",
+      "pixels": 1048576,
+      "changed": 494764,
+      "opaqueChanged": 494764,
+      "alphaChanged": 0
+    },
+    {
+      "edition": 1,
+      "profile": "worldeaters",
+      "pixels": 1048576,
+      "changed": 494764,
+      "opaqueChanged": 494764,
+      "alphaChanged": 0
+    }
+  ],
+  "checks": 423,
+  "palettes": 9,
+  "route": "offline policy with synthetic painter, slot and service doubles",
+  "gameLoaded": false
+}

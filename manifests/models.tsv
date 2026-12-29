@@ -1,0 +1,259 @@
+Collection	Archive	Path	Bytes	Meshes	Skins	Clips	State
+Castigator	AIA-Models-Castigator-01.zip	AIA/AIA-Sessions/Demeisen/Castigator/Views/Control05/F30-Pilot.glb	1305252	0	0	3	workshop
+Castigator	AIA-Models-Castigator-01.zip	AIA/AIA-Sessions/Demeisen/Castigator/Views/Frame01/F30-Frame.glb	11355536	0	0	3	workshop
+Castigator	AIA-Models-Castigator-01.zip	AIA/AIA-Sessions/Demeisen/Castigator/Views/PilotMap01/F30-Pilot.glb	1321232	0	0	1	workshop
+Castigator	AIA-Models-Castigator-01.zip	AIA/AIA-Sessions/Demeisen/Castigator/Views/PilotMap02/F30-Pilot.glb	1726540	0	0	1	workshop
+Castigator	AIA-Models-Castigator-01.zip	AIA/AIA-Sessions/Demeisen/Castigator/Views/PilotMap03/F30-Pilot.glb	1726540	0	0	1	workshop
+Castigator	AIA-Models-Castigator-01.zip	AIA/AIA-Sessions/Demeisen/Castigator/Views/Shell01/ImperialCastigator-LOD2.glb	300727084	1	1	3	workshop
+Castigator	AIA-Models-Castigator-01.zip	AIA/AIA-Sessions/Demeisen/Castigator/Views/Shell02/ImperialCastigator-LOD0.glb	475970376	1	1	3	workshop
+Castigator	AIA-Models-Castigator-01.zip	AIA/AIA-Sessions/Demeisen/Castigator/Views/Shell03/ImperialCastigator-LOD1.glb	383670804	1	1	3	workshop
+Castigator	AIA-Models-Castigator-02.zip	AIA/AIA-Sessions/Demeisen/Castigator/Views/SleeveFar01/ImperialCastigator-LOD2.glb	306368860	1	1	3	workshop
+Castigator	AIA-Models-Castigator-02.zip	AIA/AIA-Sessions/Demeisen/Castigator/Views/SleeveMedium01/ImperialCastigator-LOD1.glb	384840040	1	1	3	workshop
+Castigator	AIA-Models-Castigator-02.zip	AIA/AIA-Sessions/Demeisen/Castigator/Views/SupplyHull01/ImperialCastigator-LOD2.glb	305751684	1	1	3	workshop
+Castigator	AIA-Models-Castigator-03.zip	AIA/AIA-Sessions/Demeisen/Castigator/Views/SupplyHull02/ImperialCastigator-LOD1.glb	384211344	1	1	3	workshop
+Castigator	AIA-Models-Castigator-03.zip	AIA/AIA-Sessions/Demeisen/Castigator/Views/SupplyHull03/ImperialCastigator-LOD0.glb	476870604	1	1	3	workshop
+Castigator	AIA-Models-Castigator-03.zip	AIA/AIA-Sessions/Demeisen/Castigator/Views/SupplyRig01/F30-Frame.glb	11355576	0	0	3	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Fit/Controls/Dies-left-drive.glb	2381360	57	0	0	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Fit/Dies-left-drive.glb	2741284	57	0	0	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Fit/Gearbox-cover.glb	446216	39	0	0	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Fit/Service-drive.glb	624260	57	0	0	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Fleet/Models/Dies-Cant01.glb	204865828	109	0	7	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Fleet/Models/Dies-Temple01.glb	80816172	1	0	0	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Fleet/Models/Dies-VL01.glb	12338496	11	1	3	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Fleet/Models/Dies-VL02.glb	13464560	13	1	3	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Fleet/Models/Dies-Waist00.glb	3395420	4	1	4	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Fleet/Models/Dies-Waist01.glb	3395420	4	1	4	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Horns/Bite/PreDental/Dies-voice.glb	145635236	72	0	6	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Horns/Dies-voice.glb	153565248	72	0	6	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Jaw/Dies-articulated.glb	203720884	108	0	6	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Jaw/Dies-bellow.glb	204059736	108	0	7	workshop
+Dies-Irae	AIA-Models-Dies-Irae-01.zip	AIA/AIA-Sessions/Lead2/Neck/Dies-mounted.glb	191203936	108	0	6	workshop
+Dies-Irae	AIA-Models-Dies-Irae-02.zip	AIA/TitanRestoration/DiesIrae01/03_work/di_source_import.blend	414001495				workshop
+Dies-Irae	AIA-Models-Dies-Irae-03.zip	AIA/TitanRestoration/DiesIrae01/03_work/lead/ctx9.blend	1179837627				workshop
+Dies-Irae	AIA-Models-Dies-Irae-04.zip	AIA/TitanRestoration/DiesIrae01/03_work/lead/tg.blend	473280284				workshop
+Dies-Irae	AIA-Models-Dies-Irae-04.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/00split.blend	220986677				workshop
+Dies-Irae	AIA-Models-Dies-Irae-04.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/armVL_front.blend	120230791				workshop
+Dies-Irae	AIA-Models-Dies-Irae-04.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/armVR.blend	117159385				workshop
+Dies-Irae	AIA-Models-Dies-Irae-04.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/cathVL.blend	213801213				workshop
+Dies-Irae	AIA-Models-Dies-Irae-05.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/cathVR.blend	220978359				workshop
+Dies-Irae	AIA-Models-Dies-Irae-05.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/feet.blend	122918466				workshop
+Dies-Irae	AIA-Models-Dies-Irae-05.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/greaveVR.blend	249539301				workshop
+Dies-Irae	AIA-Models-Dies-Irae-05.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/head.blend	164508642				workshop
+Dies-Irae	AIA-Models-Dies-Irae-05.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/legVL.blend	26470933				workshop
+Dies-Irae	AIA-Models-Dies-Irae-05.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/legVR.blend	162879273				workshop
+Dies-Irae	AIA-Models-Dies-Irae-05.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/pelvis.blend	93162622				workshop
+Dies-Irae	AIA-Models-Dies-Irae-05.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/rear.blend	95793168				workshop
+Dies-Irae	AIA-Models-Dies-Irae-05.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/rearTurrets.blend	4547483				workshop
+Dies-Irae	AIA-Models-Dies-Irae-06.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/receiverVL.blend	121738792				workshop
+Dies-Irae	AIA-Models-Dies-Irae-06.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/receiverVR.blend	115735601				workshop
+Dies-Irae	AIA-Models-Dies-Irae-06.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/torso_front.blend	111796196				workshop
+Dies-Irae	AIA-Models-Dies-Irae-06.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/zz_armVL_p2.blend	82267637				workshop
+Dies-Irae	AIA-Models-Dies-Irae-06.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/zz_flanks.blend	7146958				workshop
+Dies-Irae	AIA-Models-Dies-Irae-06.zip	AIA/TitanRestoration/DiesIrae01/03_work/parts/zz_integration.blend	215637865				workshop
+Fittings	AIA-Models-Fittings-01.zip	AIA/AIA-Sessions/Lead2/Princeps/Eudoxia/Fittings.glb	1177276	90	0	0	workshop
+Fittings	AIA-Models-Fittings-01.zip	AIA/AIA-Sessions/Lead2/Princeps/Vance/Fittings.glb	531484	61	0	0	workshop
+Fittings	AIA-Models-Fittings-01.zip	AIA/AIA-Sessions/Lead2/Psi/Psi-quad-grouped.glb	4059416	5	0	0	workshop
+Fittings	AIA-Models-Fittings-01.zip	AIA/AIA-Sessions/Lead2/Psi/Psi-quad.glb	4632592	178	0	0	workshop
+Fittings	AIA-Models-Fittings-01.zip	AIA/AIA-Sessions/PrincepsInterior/Work/ExitusFit/Exitus-fit.glb	1980496	5	0	0	workshop
+Fleet	AIA-Models-Fleet-01.zip	F16/Apse07/Bellum-Apse07.blend	189370921				workshop
+Fleet	AIA-Models-Fleet-01.zip	Fleet/CrownedKeeper/Repair01/Crowned-Keeper-Repair01.glb	116457784	6	0	0	workshop
+Fleet	AIA-Models-Fleet-01.zip	Fleet/CrownedKeeper/Rig01/Crowned-Keeper-Rig01.glb	141935172	6	1	1	workshop
+Fleet	AIA-Models-Fleet-02.zip	Fleet/DiesIrae/Cowl01/Dies-Irae-Cowl01.blend	988340613				workshop
+Fleet	AIA-Models-Fleet-02.zip	Fleet/Fulgrim/Actor04/Fulgrim-Actor.glb	222208364	11	1	1	workshop
+Fleet	AIA-Models-Fleet-03.zip	Fleet/Fulgrim/Spread05/Fulgrim-Spread05.blend	229533464				workshop
+Fleet	AIA-Models-Fleet-03.zip	Fleet/Fulgrim/Talons04/Fulgrim-Talons.glb	1564988	1	1	1	workshop
+Fleet	AIA-Models-Fleet-03.zip	Fleet/KeeperOfSecrets/Repair01/Keeper-of-Secrets-Rig01-light.glb	92223728	1	1	1	workshop
+Fleet	AIA-Models-Fleet-03.zip	Fleet/KeeperOfSecrets/Repair01/Keeper-of-Secrets-Rig01.glb	175824984	1	1	2	workshop
+Fleet	AIA-Models-Fleet-03.zip	Fleet/Myrmidon/Repair01/Myrmidon-Repair01-March.glb	283022016	113	0	1	workshop
+Fleet	AIA-Models-Fleet-03.zip	Fleet/Myrmidon/Repair01/Myrmidon-Repair01.glb	282441696	113	0	0	workshop
+Fleet	AIA-Models-Fleet-03.zip	Fleet/Oracle/Iris02/Oracle-LOD1.blend	34745065				workshop
+Fleet	AIA-Models-Fleet-03.zip	Fleet/Oracle/Iris02/Oracle-LOD1.glb	21666708	169	0	7	workshop
+Fleet	AIA-Models-Fleet-03.zip	Fleet/Oracle/Iris02/Oracle-LOD2.blend	29372269				workshop
+Fleet	AIA-Models-Fleet-03.zip	Fleet/Oracle/Iris02/Oracle-LOD2.glb	14427672	157	0	7	workshop
+Fleet	AIA-Models-Fleet-03.zip	Fleet/Oracle/Talons03/Oracle-LOD1.blend	31529080				workshop
+Fleet	AIA-Models-Fleet-03.zip	Fleet/Oracle/Talons03/Oracle-LOD1.glb	19889380	122	0	7	workshop
+Fleet	AIA-Models-Fleet-03.zip	Fleet/Oracle/Talons03/Oracle-LOD2.blend	26931557				workshop
+Fleet	AIA-Models-Fleet-03.zip	Fleet/Oracle/Talons03/Oracle-LOD2.glb	13237200	110	0	7	workshop
+Fleet	AIA-Models-Fleet-04.zip	Fleet/Oracle/Talons03/Oracle-of-Ruin.blend	126382691				workshop
+Fleet	AIA-Models-Fleet-04.zip	Fleet/Oracle/Talons03/Oracle-of-Ruin.glb	116606584	169	0	8	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/Guard/models/am_ac_vulture_gunship.glb	551316	1	1	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/Guard/models/am_marauder.glb	907484	1	1	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/Guard/models/am_marauder_bomber.glb	907504	1	1	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/Guard/models/am_marauder_vigilant.glb	881336	1	1	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/Guard/models/am_thunderbolt.glb	1545088	3	1	5	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/Guard/models/am_valkyrie_extraction.glb	610404	1	1	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/Guard/models/am_valkyrie_transport.glb	525760	1	1	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/Guard/models/am_vulture.glb	661388	1	1	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/TitanMotion/variants/Dominus/models/MP_Banelord.glb	53206520	28	7	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/TitanMotion/variants/Dominus/models/MP_Reaver.glb	11606896	14	3	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/TitanMotion/variants/Dominus/models/MP_Reaver2.glb	31917932	59	8	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/TitanMotion/variants/Dominus/models/MP_Warhound.glb	10551648	10	2	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/TitanMotion/variants/Dominus/models/MP_Warhound_2.glb	18862856	43	2	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/TitanMotion/variants/Dominus/models/MP_Warlord.glb	51426920	18	5	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Builds/AtlasExpansion/TitanMotion/variants/Dominus/models/MP_Warlord2.glb	38813284	46	7	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/Breakthrough/Astraeus/Models/Perdition.glb	45588268	6	1	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/Breakthrough/Astraeus/Models/Solstice.glb	45958060	6	1	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/Breakthrough/Astraeus/Models/Vigil.glb	45094036	6	1	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/Gemini-TitanLab/05-Corrections/banelord-hip-skinning/Banelord-Hip-Inspection.blend	10604141				workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/Gemini-TitanLab/05-Corrections/hektor-advance-morphs/Movario-Morph-Inspection.blend	44712643				workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/Gemini-TitanLab/05-Corrections/titania-advance-morphs/Titania-Morph-Inspection.blend	41842131				workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/Gemini-TitanLab/05-Corrections/warmaster-ground-seating/Warmaster-Seating-Inspection.blend	17676096				workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/banelord.glb	40217940	11	0	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/bellum.glb	78523324	16	0	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/lucius.glb	65406312	6	0	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/movario.glb	77759340	14	0	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/reaver.glb	16757880	8	0	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/sinister.glb	67921412	17	0	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/titania.glb	75559304	14	0	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/warhound.glb	24659836	8	0	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/warlord.glb	25789920	8	0	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/warmaster.glb	87290244	17	0	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/QA/TitanReview/Motion/Hektor4/Hektor-04-fixed.blend	97621169				workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/QA/TitanReview/Motion/Titania7/Titania-07-fixed.blend	94045949				workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/Motion/movario/Hektor-motion.blend	97624458				workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/Motion/movario/local.blend	3056630				workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/Motion/titania/Titania-motion.blend	94040654				workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/Motion/titania/local.blend	8892754				workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/Motion/warhound/Warhound-motion.blend	7919572				workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/Motion/warhound/local.blend	5591604				workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/banelord/banelord.glb	5983636	10	0	0	workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/bellum/bellum.glb	70311160	16	0	0	workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/movario/movario.glb	70541636	14	0	0	workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/reaver/reaver.glb	5673788	8	0	0	workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/sinister/sinister.glb	51672536	17	0	0	workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/titania/titania.glb	68129316	14	0	0	workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/warhound/warhound.glb	3800352	8	0	0	workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/warlord/warlord.glb	6218520	8	0	0	workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/warmaster/warmaster.glb	61240036	17	0	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Blades/bale_sword_common.glb	156392	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Blades/plague_knife_common.glb	4307404	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Blades/plague_sword_short_common.glb	4308024	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/angron.glb	5102636	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/bike.glb	2005200	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/fiend_horror_black_green.glb	216148	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/fiend_horror_black_purple.glb	216152	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/fiend_horror_black_red.glb	216140	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/fiend_horror_black_yellow.glb	216152	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/fiend_shadow_fiend.glb	478144	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/fiend_shadow_fiend_stature.glb	478168	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/grinder.glb	2109808	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/maggot.glb	425000	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/maggot_vis_a.glb	454012	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/maggot_vis_a_head_2.glb	473380	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/servo.glb	309936	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/skull.glb	52724	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Chaos/AssetBuild/Recovered/wheel.glb	1501964	1	1	0	workshop
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Chitin01.glb	145460560	1	0	0	reference
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Chitin02.glb	145924784	1	0	0	reference
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Chitin03-K68.glb	145924796	1	0	0	reference
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Chitin03.glb	175213360	1	1	1	reference
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Chitin04-K68.glb	145924800	1	0	0	reference
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Chitin04.glb	175213360	1	1	1	reference
+Legion	AIA-Models-Legion-01.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Chitin05-K68.glb	145924800	1	0	0	reference
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Chitin05.glb	175213360	1	1	1	reference
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Chitin06-K68.glb	145924800	1	0	0	reference
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Chitin06.glb	175213360	1	1	1	reference
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Chitin07-K68.glb	145924800	1	0	0	reference
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Chitin07.glb	175213360	1	1	1	reference
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Crown01.glb	121513644	6	0	0	workshop
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Crown02.glb	121513644	6	0	0	workshop
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Crown03.glb	121513644	6	0	0	workshop
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Crown04-Cast-Curl01.glb	1446592	9	1	1	workshop
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Crown04-Spear-Flex02.glb	1888388	10	1	1	workshop
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Crown04-Spear-Sample.glb	1888532	10	1	1	workshop
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Crown04-Sword-Flex02.glb	1899396	9	1	1	workshop
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Crown04-Sword-Sample.glb	1820620	9	1	1	workshop
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Crown04-Whip-Flex01.glb	2177588	11	1	1	workshop
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Crown04-Whip-Flex02.glb	2386628	11	1	1	workshop
+Legion	AIA-Models-Legion-02.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Crown04-Whip-Sample.glb	2177732	11	1	1	workshop
+Legion	AIA-Models-Legion-03.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Crown04.glb	121513644	6	0	0	workshop
+Legion	AIA-Models-Legion-03.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Crown06-Cast-Five01.glb	789840	1	1	1	workshop
+Legion	AIA-Models-Legion-03.zip	AIA/AIA-Sessions/Lead2/Meshy/Candidates/Fulgrim-Roots01.glb	1148156	4	1	1	workshop
+Lucius	AIA-Models-Lucius-01.zip	AIA/AIA-Builds/Lucius/Review/Lucius08/Lucius.blend	34362930				workshop
+Lucius	AIA-Models-Lucius-01.zip	AIA/AIA-Builds/Lucius/Review/Lucius09/Lucius.blend	70440202				workshop
+Lucius	AIA-Models-Lucius-01.zip	AIA/AIA-Builds/Lucius/Review/Lucius12/Lucius-Studio.blend	191664944				workshop
+Lucius	AIA-Models-Lucius-01.zip	AIA/AIA-Builds/Lucius/Review/Lucius12/Lucius.blend	184224124				workshop
+Lucius	AIA-Models-Lucius-01.zip	AIA/AIA-Builds/Lucius/Review/Lucius21/Lucius.blend	57918553				workshop
+Lucius	AIA-Models-Lucius-01.zip	AIA/AIA-Builds/Lucius/Review/Lucius21/Lucius.glb	75040708	1	1	2	workshop
+Lucius	AIA-Models-Lucius-01.zip	AIA/AIA-Builds/Lucius/Review/Lucius22/Lucius-Patina.glb	101158812	1	1	6	workshop
+Lucius	AIA-Models-Lucius-01.zip	AIA/AIA-Builds/Lucius/Review/Lucius22/Lucius-Studio.blend	82417939				workshop
+Lucius	AIA-Models-Lucius-01.zip	AIA/AIA-Builds/Lucius/Review/Lucius22/Lucius-Turns.glb	87980304	1	1	6	workshop
+Lucius	AIA-Models-Lucius-01.zip	AIA/AIA-Builds/Lucius/Review/Lucius23/Lucius-Bearings-Patina.glb	101404416	1	1	6	workshop
+Lucius	AIA-Models-Lucius-01.zip	AIA/AIA-Builds/Lucius/Review/Lucius23/Lucius-Bearings.blend	82067313				workshop
+Lucius	AIA-Models-Lucius-01.zip	AIA/AIA-Builds/Lucius/Review/Lucius23/Lucius-Bearings.glb	88225908	1	1	6	workshop
+Lucius	AIA-Models-Lucius-01.zip	AIA/AIA-Builds/Lucius/Review/Lucius23/Lucius-Stride.blend	83261726				workshop
+Lucius	AIA-Models-Lucius-02.zip	AIA/AIA-Builds/Lucius/Review/Lucius23/Lucius-Stride.glb	88262264	1	1	7	workshop
+Lucius	AIA-Models-Lucius-02.zip	AIA/AIA-Builds/Lucius/Review/Lucius24/Lucius-Lances.blend	83262498				workshop
+Lucius	AIA-Models-Lucius-02.zip	AIA/AIA-Builds/Lucius/Review/Lucius24/Lucius-Lances.glb	88262264	1	1	7	workshop
+Lucius	AIA-Models-Lucius-02.zip	AIA/AIA-Builds/Lucius/Review/Lucius25/Lucius-Fitted.blend	97040448				workshop
+Lucius	AIA-Models-Lucius-02.zip	AIA/AIA-Builds/Lucius/Review/Lucius25/Lucius-Fitted.glb	104797928	1	1	13	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Demeisen/Oracle04/Candidate/Oracle-LOD2.glb	9469492	110	0	7	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Planning-20261223/FleetMotion/OracleTransfer/Oracle-LOD1.glb	15702888	122	0	7	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Planning-20261223/FleetMotion/OracleTransfer/Oracle-LOD2.glb	9469492	110	0	7	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Blackwing01/Blackwing-Wings01.glb	2016564	76	0	1	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Blackwing01/Blackwing01.glb	30665016	111	1	1	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Blackwing02/Blackwing02.glb	39023424	115	1	2	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Blackwing03/Blackwing03-LOD1.glb	10348828	133	1	4	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Blackwing03/Blackwing03-LOD2.glb	4866356	133	1	4	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Blackwing03/Blackwing03.glb	46852328	133	1	4	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Blackwing04/Blackwing04-LOD1.glb	10630172	141	1	4	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Blackwing04/Blackwing04-LOD2.glb	5077596	141	1	4	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Blackwing04/Blackwing04.glb	47929432	141	1	4	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/ChaosReaver-Meshy/Oracle/Oracle-Pulse.glb	83748196	88	0	1	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/ChaosReaver-Meshy/Source/Reaver.glb	234150516	1	0	0	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Oracle01/Oracle-of-Ruin.blend	96365357				workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Oracle01/Oracle-of-Ruin.glb	93752284	89	0	3	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Oracle02/Oracle-of-Ruin.blend	110670641				workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Oracle02/Oracle-of-Ruin.glb	102739652	159	0	3	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Oracle03/Oracle-LOD1.glb	13283476	122	0	7	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Oracle03/Oracle-LOD2.glb	7056600	110	0	7	workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Oracle03/Oracle-of-Ruin.blend	120773396				workshop
+Oracle	AIA-Models-Oracle-01.zip	AIA/AIA-Sessions/Titans/Oracle03/Oracle-of-Ruin.glb	111559224	169	0	8	workshop
+Originals	AIA-Models-Originals-01.zip	AIA/Meshy/Armored-Mech.glb	232843168	1	0	0	workshop
+Originals	AIA-Models-Originals-01.zip	AIA/Meshy/Blackwing/Blackwing.blend	352740235				workshop
+Originals	AIA-Models-Originals-01.zip	AIA/Meshy/Blackwing/Blackwing.glb	295363752	111	0	1	workshop
+Originals	AIA-Models-Originals-01.zip	AIA/Meshy/Castigator.glb	220223196	12	0	0	workshop
+Originals	AIA-Models-Originals-02.zip	AIA/Meshy/Chaos-Daemon-Titan.glb	216738292	1	0	0	workshop
+Originals	AIA-Models-Originals-02.zip	AIA/Meshy/Chaos-Reaver.glb	83633496	88	0	0	workshop
+Originals	AIA-Models-Originals-02.zip	AIA/Meshy/Companion/Dies-Irae-Low-Poly.glb	12705064	1	0	0	workshop
+Originals	AIA-Models-Originals-02.zip	AIA/Meshy/Crowned-Keeper.glb	121513680	6	0	0	workshop
+Originals	AIA-Models-Originals-02.zip	AIA/Meshy/Daemon-Engine.glb	276045460	1	0	0	workshop
+Originals	AIA-Models-Originals-03.zip	AIA/Meshy/Dies-Irae.blend	829402855				workshop
+Originals	AIA-Models-Originals-03.zip	AIA/Meshy/Dies-Irae.glb	305066684	57	0	0	workshop
+Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Fulgrim-Ascended-v2.glb	181291424	11	0	0	workshop
+Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Fulgrim-Ascended.glb	180586584	9	0	0	workshop
+Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Horned-Walker-Ultra.glb	186213652	1	0	0	workshop
+Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Imperator-Titan.glb	182173256	7	0	0	workshop
+Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Keeper-of-Secrets.glb	135200440	1	0	0	workshop
+Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Krork-Commando.glb	75402112	15	0	0	workshop
+Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Krork-Marine.glb	162183112	1	0	0	workshop
+Originals	AIA-Models-Originals-05.zip	AIA/Meshy/Krork-Warlord.glb	158473140	48	0	0	workshop
+Originals	AIA-Models-Originals-05.zip	AIA/Meshy/Looted-Ork-Knight.glb	274019808	15	0	0	workshop
+Originals	AIA-Models-Originals-05.zip	AIA/Meshy/Nurgle-Warlord-Titan.glb	293011620	1	0	0	workshop
+Originals	AIA-Models-Originals-05.zip	AIA/Meshy/Ordo-Sinister/Psi-Titan-low-poly.glb	9477832	1	0	0	workshop
+Originals	AIA-Models-Originals-05.zip	AIA/Meshy/Ordo-Sinister/Psi-Titan.blend	453079471				workshop
+Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Ordo-Sinister/Psi-Titan.glb	284099844	89	0	0	workshop
+Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Primork.glb	157649192	12	0	0	workshop
+Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Red-Gobbo.glb	229628028	8	0	0	workshop
+Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Slaaneshi-Centaur-Lancer.glb	277647896	28	0	0	workshop
+Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Titan.glb	244768916	1	0	0	workshop
+Orks	AIA-Models-Orks-01.zip	Orks/Krork-Commando/Neutral02/Krork-Commando-Neutral02.blend	76372478				workshop
+Orks	AIA-Models-Orks-01.zip	Orks/Krork-Marine/Edge04/Krork-Marine-Edge04.blend	250466251				workshop
+Orks	AIA-Models-Orks-01.zip	Orks/Krork-Marine/MarchFar06/Krork-Marine-MarchFar06.blend	83760509				workshop
+Orks	AIA-Models-Orks-01.zip	Orks/Krork-Marine/MarchMid04/Krork-Marine-MarchMid04.blend	106325889				workshop
+Orks	AIA-Models-Orks-01.zip	Orks/Krork-Marine/Rake06/Krork-Marine-Rake06.blend	250690332				workshop
+Orks	AIA-Models-Orks-01.zip	Orks/Krork-Warlord/Neutral02/Krork-Warlord-Neutral02.blend	194305236				workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Builds/Caldera80-Bastion/pair/stage-qa.blend	7869252				workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Builds/Caldera80-Bastion/stage-qa.blend	7819179				workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Builds/Caldera80-Obsidian/stage-qa.blend	9666218				workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Builds/Caldera80-Seated/stage-qa.blend	2117816				workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/Map-Unreal/North-Vandea/Survey/North-Vandea.glb	119274384	118	0	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/Map-Unreal/North-Vandea/Survey/Review/Original-3353/North-Vandea.glb	72809752	116	0	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/Map-Unreal/North-Vandea/Survey/Review/Ridge-1211/North-Vandea.glb	73488976	116	0	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/VandeaFront/North-Vandea/Survey/North-Vandea.glb	119274384	118	0	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/VandeaFront/North-Vandea/Survey/Review/Original-3353/North-Vandea.glb	72809752	116	0	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/VandeaFront/North-Vandea/Survey/Review/Ridge-1211/North-Vandea.glb	73488976	116	0	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/DoW4-UA-Port/staging/ua8_objects/glb/spd_04_psychertower_01.glb	1500788	1	1	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/DoW4-UA-Port/staging/ua8_objects/glb/spd_04_psychertower_arch_01.glb	947192	1	1	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/DoW4-UA-Port/staging/ua8_objects/glb/spd_04_trenchbridge_01.glb	611984	1	1	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/DoW4-UA-Port/staging/ua8_objects/glb/titan_cannon_main.glb	1284956	1	1	0	workshop
