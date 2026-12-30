@@ -16,9 +16,9 @@ Forge	AIA/GameAssets/Foundry/Sleeper_Service.trim	AIA-Units-Forge-01.zip	3206772
 Forge	AIA/GameAssets/Foundry/So_Much_For_Subtlety.trim	AIA-Units-Forge-01.zip	297408	0ea044480989c352f9f4525d2b1a49d5fb252a587bff799ab3f4658b813ad70e
 Forge	AIA/GameAssets/Foundry/Use_Psychology.rig	AIA-Units-Forge-01.zip	21381740	14a335a95a7e7bd73bc4049c73565173eb855ead6f1c8d06ced585ae2c9ca9a9
 Forge	AIA/GameAssets/Foundry/Zero_Gravitas.rig	AIA-Units-Forge-01.zip	4300300	25f3410ead164c8e5113f03b58e967c0e8788623f2bf2e84da59ad872d86d31c
-Atlas	AIA/GameAssets/aiamap/atlas/CalderaDuel/layout.json	AIA-Units-Atlas-01.zip	81656	e8744720640dae56594f57b8349149f4ea36d02b56886f2a23ac8abb5b2fb1e2
-Atlas	AIA/GameAssets/aiamap/atlas/CalderaSiege/layout.json	AIA-Units-Atlas-01.zip	91564	171e2e0b10d747428cf95a3300ea18dad8de7c1949080f746d159a0e8c239cca
-Atlas	AIA/GameAssets/aiamap/atlas/CalderaTwins/layout.json	AIA-Units-Atlas-01.zip	72716	27e970f0369919f9935e49ded25cbd859aff327ce6d3c7c05716bbb52f2e988f
+Atlas	AIA/GameAssets/aiamap/atlas/CalderaDuel/layout.json	AIA-Units-Atlas-01.zip	81647	62209e51263b260f55f5a6a7e8b91919b7d903c51c4dc00904de0a5c38ece52f
+Atlas	AIA/GameAssets/aiamap/atlas/CalderaSiege/layout.json	AIA-Units-Atlas-01.zip	91555	1b7fd93abf1f36b3905d31418e143701f5b3c98cdc7f7904a776b15a98df6ae0
+Atlas	AIA/GameAssets/aiamap/atlas/CalderaTwins/layout.json	AIA-Units-Atlas-01.zip	72707	a5f092b566ce7e25faaa52415c7ff44d2d07ae855144b79e551992fe431d6d12
 Atlas	AIA/GameAssets/aiamap/atlas/CalderaTwins/ua8_ground.bin	AIA-Units-Atlas-01.zip	1258908	43045c3da0c7c2eedb8345e8a666e99e986d832321ca7e393116833c09e3d127
 Atlas	AIA/GameAssets/aiamap/atlas/CalderaTwins/ua8_ground.dxt	AIA-Units-Atlas-01.zip	44739264	48cfe63188c015e6c0c83613805c55736ad45f04d8312aeed36f2272fc7af639
 Atlas	AIA/GameAssets/aiamap/atlas/CalderaTwins/ua8_minimap.png	AIA-Units-Atlas-01.zip	873785	3686d036b819e52e49cbe1ff2e87dfd8d2dd7a1c118c4da2b3992e4007746f20
@@ -38,7 +38,7 @@ Atlas	AIA/GameAssets/aiamap/atlas/NorthVandea/Detail/Wind-snow.rgba	AIA-Units-At
 Atlas	AIA/GameAssets/aiamap/atlas/NorthVandea/Detail/Winter.bin	AIA-Units-Atlas-01.zip	81791066	b028a1dea4dc78160785bd51f70519eeb44b0e9055c42c46eff2f8c192d43f08
 Atlas	AIA/GameAssets/aiamap/atlas/NorthVandea/Detail/Yards.json	AIA-Units-Atlas-01.zip	5277	03c9b852913cdf42a7180d7662183cb96cbca99aca6c1b4d93dd3103d8306fb7
 Atlas	AIA/GameAssets/aiamap/atlas/NorthVandea/Detail/surface.json	AIA-Units-Atlas-01.zip	3265	38a05e7d345f3568cb2f3910654a15587d4ebbfaf92d69c138de946be812f3d0
-Atlas	AIA/GameAssets/aiamap/atlas/NorthVandea/layout.json	AIA-Units-Atlas-01.zip	330679	4394bfd26e448517118785eba4047f965a674e31e6fe167b17760be0a3087ccc
+Atlas	AIA/GameAssets/aiamap/atlas/NorthVandea/layout.json	AIA-Units-Atlas-01.zip	330670	35640df87eebb0090990d2d989fd123f9fcaae49a16e49566d575debd83856b2
 Atlas	AIA/GameAssets/aiamap/atlas/NorthVandea/movement.json	AIA-Units-Atlas-01.zip	165042	eb25fc06035eb2dba7155d9046450ec156c1f27cab4b977c813d98f3eb23faac
 Atlas	AIA/GameAssets/aiamap/atlas/NorthVandea/obj_nv_abbey.jpg	AIA-Units-Atlas-01.zip	2117383	5e8188ab08336e1ea789a17c83e51b3e9e7415cf44ffcb770c89e5b417be20d9
 Atlas	AIA/GameAssets/aiamap/atlas/NorthVandea/obj_nv_carrier.jpg	AIA-Units-Atlas-01.zip	452517	16553f19c876330682c4060c564c07fcafc7687fcf8589a07c7b23e5b83585c7
@@ -105,7 +105,7 @@ Atlas	AIA/GameAssets/aiamap/ua8_ground.bin	AIA-Units-Atlas-01.zip	1258908	0c8989
 Atlas	AIA/GameAssets/aiamap/ua8_ground.dxt	AIA-Units-Atlas-01.zip	44739264	15e9a0af9619fc3c338ea47b0127dea9dfedd49990b007aa01fb14ccd087c9a1
 Atlas	AIA/GameAssets/aiamap/ua8_minimap.png	AIA-Units-Atlas-01.zip	1141357	d56cb3bcf77bdbd8ef5ecbe1f44cd577575687b41d81c532c6792d49e1c99a4e
 Atlas	AIA/GameAssets/aiamap/ua8_objects.bin	AIA-Units-Atlas-01.zip	21374376	c1f392c28595f1413b241e7ab4ae6bf4c05d24b0dc327135cd00a04e2a33a4fd
-Atlas	AIA/GameAssets/aiamap/ua8_prism6p.json	AIA-Units-Atlas-01.zip	88610	faba5bbdcdf8dbea07b1813964125c1af17715673cf776e77eb0daae5dc1cd6b
+Atlas	AIA/GameAssets/aiamap/ua8_prism6p.json	AIA-Units-Atlas-01.zip	88601	fba391dc8ab8d290ac3e295dbc6dcb6130b6a7ca61081aa902ba0392c64dfb50
 Atlas	AIA/GameAssets/aiamap/wind.rgba	AIA-Units-Atlas-01.zip	4194304	9bc911a11df2e113232c67768536e2cdd1943d9f60b9c7964c513584cfcb2248
 Legion	AIA/GameAssets/plugins/AIA.Chaos/Arms/Armory.json	AIA-Units-Legion-01.zip	488239	e8d55b1074aaeaa8a34c5736c49cbc53c61b2cf8736642f9566ffa96d685edd9
 Legion	AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/angron-44507f63c9ecb125bb.cut	AIA-Units-Legion-01.zip	28	44507f63c9ecb125bb11b3004d55693b8ef7d7b0d40c71feceae508c8eabcc42

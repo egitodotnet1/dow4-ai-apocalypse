@@ -7,838 +7,838 @@
       "name": "AIA-Workshop-Developer-01.zip",
       "description": "Developer source, 15 profiles, converters, editor tools, offline indexes, motion controls and Reserve GLBs.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Workshop-Developer-01.zip",
-      "bytes": 142125295,
-      "sha256": "bfd95ae4c0657f35628316ed9c562f4b60d5d3b8d5b4ca4e434025444697e70f",
-      "members": 1724,
-      "unpackedBytes": 167976488
+      "bytes": 141929312,
+      "sha256": "25176ee902ce62ca884a09a0ddf56040c7f1bcc3210bea5fc3bfcd9d27590aa8",
+      "members": 1721,
+      "unpackedBytes": 167935046
     },
     {
       "name": "AIA-Workshop-Artwork-01.zip",
       "description": "Model studio · full-resolution artwork, project views and offline comparison gallery",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Workshop-Artwork-01.zip",
-      "bytes": 443058673,
-      "sha256": "1ccf20bd776a3093743009e4443ae829e79e337186870eb955c5b4d18b8d0cfc",
-      "members": 249,
-      "unpackedBytes": 443160728
+      "bytes": 443053490,
+      "sha256": "016a3fd11c86e4a81027b59e2cd349f802a78adfe0e58dd778e1f44fefee2731",
+      "members": 248,
+      "unpackedBytes": 443149884
     },
     {
       "name": "AIA-Workshop-Reserve-01.zip",
       "description": "Eldar and Tyranid reserve. Four converted GLBs, 122 clips, team masks, offline viewer, converter, tests and credits.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Workshop-Reserve-01.zip",
-      "bytes": 38695751,
-      "sha256": "cb016311b2c945ba0874b8245092c117dde15a20d67c7eb451e5953489cbab4f",
-      "members": 216,
-      "unpackedBytes": 51089348
+      "bytes": 38286215,
+      "sha256": "edf33ea2803c071c2622d580353c5bfd437804a02d425e5650dc01ea62121920",
+      "members": 213,
+      "unpackedBytes": 51051468
     },
     {
       "name": "AIA-Workshop-Gunship-01.zip",
       "description": "Chaos gunship paint comparison with the nine legion palettes, two source skins, two texture versions, offline viewer, C# source and independent browser checks.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Workshop-Gunship-01.zip",
-      "bytes": 7774498,
-      "sha256": "0ecaea20cae069faa10cc128a57507583a39d6148c49d5a0e58b5d4384b48407",
-      "members": 41,
-      "unpackedBytes": 10878764
+      "bytes": 7674100,
+      "sha256": "47bd1482a8aafd2cce199b3721a714169291c7d542ac747f7a0787152a7b7a2e",
+      "members": 40,
+      "unpackedBytes": 10867794
     },
     {
       "name": "AIA-Workshop-Keeper-01.zip",
       "description": "Crowned Keeper · portable masters, Crown05 and historical Chitin08 source views",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Workshop-Keeper-01.zip",
-      "bytes": 600740870,
-      "sha256": "87a7855296e0f0aa10350d9608bd6d4b72fdedc1207684964d55e006c12a68a9",
-      "members": 35,
-      "unpackedBytes": 786357281
+      "bytes": 600735687,
+      "sha256": "a646be4edb9a8dd535dd2c7afbe1605d7cf6dcae16231d7c2aa9b61e74c5807c",
+      "members": 34,
+      "unpackedBytes": 786346437
     },
     {
       "name": "AIA-Workshop-Sunreach-01.zip",
       "description": "Sunreach Conquest and F30 Castigator. Complete development snapshot with two rebuilt mechanical banks, 458 C# inputs, 135 runtime files and offline checks.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Workshop-Sunreach-01.zip",
-      "bytes": 837210818,
-      "sha256": "bac3fc4f834fc6aa4e782eeb86feac19be8c6cf06e074970c0bde205b6e8be81",
-      "members": 622,
-      "unpackedBytes": 1637269284
+      "bytes": 837194170,
+      "sha256": "c34dec3a10b3525d1726676522ce14813e5da3bf3b80d92f0cab5df84d81267b",
+      "members": 621,
+      "unpackedBytes": 1637257759
     },
     {
       "name": "AIA-Chaos-Thunderhawk-0.8.104.2-0.8.105.2.zip",
       "description": "Chaos Thunderhawk paint helper, two alternative builds with C# source and offline tests.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Chaos-Thunderhawk-0.8.104.2-0.8.105.2.zip",
-      "bytes": 2695296,
-      "sha256": "b87d441fa644d86ad349cd7fa61d12a3b3fff80734f586a5a9b03bafc00cec25",
-      "members": 33,
-      "unpackedBytes": 3971457
+      "bytes": 2657462,
+      "sha256": "982649ef411926bf570efab0026fa469741e6dc062d2374ec44e3a2916b378cb",
+      "members": 32,
+      "unpackedBytes": 3960514
     },
     {
       "name": "AIA-Units-Atlas-01.zip",
       "description": "Map workshop · 1/1",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Units-Atlas-01.zip",
-      "bytes": 400316110,
-      "sha256": "4b3c5f148cd163e4109407f3734dd17f8c2873593839d9d5c4b2591bed1e103d",
-      "members": 104,
-      "unpackedBytes": 664036431
+      "bytes": 400287522,
+      "sha256": "5f3a715dd90e243db996fca3d9faddbed14cac8e84a60e86abbcc66b75a8d58c",
+      "members": 103,
+      "unpackedBytes": 664025542
     },
     {
       "name": "AIA-Units-Chaos-01.zip",
       "description": "Chaos Undivided · 1/2",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Units-Chaos-01.zip",
-      "bytes": 1134673144,
-      "sha256": "9d905b8a4ff57fa6f848e565f3b1a1307d8a1d72e7823f2d9fea8e40be4755aa",
-      "members": 989,
-      "unpackedBytes": 1258530552
+      "bytes": 1134667961,
+      "sha256": "ce7d0dbb607cff1565c5e0290951dd9c62c3f09a638a6b795c8b3315ed2d52fb",
+      "members": 988,
+      "unpackedBytes": 1258519708
     },
     {
       "name": "AIA-Units-Chaos-02.zip",
       "description": "Chaos Undivided · 2/2",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Units-Chaos-02.zip",
-      "bytes": 117332064,
-      "sha256": "f07e0e3b41d313c84d7c69df0523f15649e03944f58f70ed0407b3a22cb033f4",
-      "members": 320,
-      "unpackedBytes": 132459595
+      "bytes": 117326881,
+      "sha256": "dbe6c38a0acd2480fa96d1efe55b1f25ca4bd1e2cf4dc3cb1f5ce6452fe9f734",
+      "members": 319,
+      "unpackedBytes": 132448751
     },
     {
       "name": "AIA-Units-Forge-01.zip",
       "description": "Titan foundry · 1/1",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Units-Forge-01.zip",
-      "bytes": 44335130,
-      "sha256": "ffc22b8e330171bf903c2091623e4dbe159cf420182276d2de7a2b6c73dba704",
-      "members": 36,
-      "unpackedBytes": 206193889
+      "bytes": 44329947,
+      "sha256": "ca1eda37cfab3aaced4c5c2b0dfcfbc0e4c7e836b9596c37d48ace8aaf0cd4c0",
+      "members": 35,
+      "unpackedBytes": 206183045
     },
     {
       "name": "AIA-Units-Four-01.zip",
       "description": "Four individual projects · 1/1",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Units-Four-01.zip",
-      "bytes": 400072013,
-      "sha256": "7f86aacffb9c1c63f8d6e95d222cd7a6ead21f2ca7dbd46780466eea65a1f087",
-      "members": 140,
-      "unpackedBytes": 529714469
+      "bytes": 400066830,
+      "sha256": "e01ff181331a0c648110ce24ffb4ee9033a6366dc29b2a489d0cd0a78fd1008d",
+      "members": 139,
+      "unpackedBytes": 529703625
     },
     {
       "name": "AIA-Units-Guard-01.zip",
       "description": "Imperial Guard · 1/3",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Units-Guard-01.zip",
-      "bytes": 1143538332,
-      "sha256": "bfdfdad3092e2218d09de7bae96c5c47e22b0ef6f5ea48d2d2989cff18e09015",
-      "members": 369,
-      "unpackedBytes": 1236017558
+      "bytes": 1143533149,
+      "sha256": "3b9f9a84e348ffcb1399eb58307ccc9bd7c6a5fafb5b1bcb1a1cf6a70b197f52",
+      "members": 368,
+      "unpackedBytes": 1236006714
     },
     {
       "name": "AIA-Units-Guard-02.zip",
       "description": "Imperial Guard · 2/3",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Units-Guard-02.zip",
-      "bytes": 1225168471,
-      "sha256": "50c3d0a97bc9c2c5d11a23c114e5874b00af535a2bba1afc0c53ffa23ec8ec7f",
-      "members": 537,
-      "unpackedBytes": 1256793450
+      "bytes": 1225163288,
+      "sha256": "53f35a5a3d42dc11c0b7dc47958947da9de40a7d5c033809669f6cf0396dd772",
+      "members": 536,
+      "unpackedBytes": 1256782606
     },
     {
       "name": "AIA-Units-Guard-03.zip",
       "description": "Imperial Guard · 3/3",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Units-Guard-03.zip",
-      "bytes": 426093811,
-      "sha256": "a924dd91ad84f5b2294e41a25a8f3001f8acef35bb6af28172d0134b97307fea",
-      "members": 263,
-      "unpackedBytes": 458192373
+      "bytes": 426088628,
+      "sha256": "5f451e3587aff99a8542bb35cacec638b3a7ce271933836be67e6edf2981e0c4",
+      "members": 262,
+      "unpackedBytes": 458181529
     },
     {
       "name": "AIA-Units-Legion-01.zip",
       "description": "Legion workshop · 1/1",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Units-Legion-01.zip",
-      "bytes": 230448196,
-      "sha256": "78c3eb82c0cc2c290741cbe6cb04e381403370e52aa791bfddc54104804795d5",
-      "members": 515,
-      "unpackedBytes": 561120932
+      "bytes": 230443013,
+      "sha256": "6a0f037f2343c4c3ad9f23810090cd1f9a687ae354ab87b738dc673c407239a6",
+      "members": 514,
+      "unpackedBytes": 561110088
     },
     {
       "name": "AIA-Audio-Chaos-01.zip",
       "description": "Chaos · converted unit voices and effects",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Audio-Chaos-01.zip",
-      "bytes": 803191988,
-      "sha256": "f8599d669e8560f25d35ee01afb31b6d36c19cb6a126e442c01b092f40fdfcd9",
-      "members": 19,
-      "unpackedBytes": 1042659967
+      "bytes": 803186697,
+      "sha256": "c15db65a30ad67cef199c229ac22255d8d839a3293ab47a485255161fa0a65e1",
+      "members": 18,
+      "unpackedBytes": 1042649114
     },
     {
       "name": "AIA-Audio-Guard-01.zip",
       "description": "Guard · converted unit voices and effects",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Audio-Guard-01.zip",
-      "bytes": 302532046,
-      "sha256": "c5422c96c93fc52c2bcbe4d5bf0bae1d61fcf31e53c91259706efd1b4e7fad60",
-      "members": 19,
-      "unpackedBytes": 361989082
+      "bytes": 302526755,
+      "sha256": "55537c8bf0c2984873f89b892b34fca23a7dc5cee38aa25b7b582f5ef4cf202c",
+      "members": 18,
+      "unpackedBytes": 361978229
     },
     {
       "name": "AIA-Audio-Legion-01.zip",
       "description": "Legion · converted unit voices",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Audio-Legion-01.zip",
-      "bytes": 110407178,
-      "sha256": "8967d9fa464cf0a27e12a39822dd62ada34b09fb5bf699aed7ceb335538a41db",
-      "members": 20,
-      "unpackedBytes": 119171776
+      "bytes": 110401887,
+      "sha256": "4169b43435129570a6d275ad2418abd8f2287f264a46685c7b74130e80f77eeb",
+      "members": 19,
+      "unpackedBytes": 119160923
     },
     {
       "name": "AIA-Models-Castigator-01.zip",
       "description": "Castigator · 1/3",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Castigator-01.zip",
-      "bytes": 478914519,
-      "sha256": "ea506bbb3cb046c398835d635cf90e0faf47b95a7240f4f3db2e023a33aead7b",
-      "members": 21,
-      "unpackedBytes": 1177848048
+      "bytes": 478909336,
+      "sha256": "b0778edc960f47f6c1df6aa62dcdc0673f58cd9b15b7f7b318e4a2e6941083ce",
+      "members": 20,
+      "unpackedBytes": 1177837204
     },
     {
       "name": "AIA-Models-Castigator-02.zip",
       "description": "Castigator · 2/3",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Castigator-02.zip",
-      "bytes": 435654649,
-      "sha256": "b67e63d527a9141ca2ab47abb8f68f27be56501581d55641a866b3efb2922b62",
-      "members": 16,
-      "unpackedBytes": 997005268
+      "bytes": 435649466,
+      "sha256": "87d9824b5edf866f367bf9a0aca952e0ebcff793b24492139e119898a52783f8",
+      "members": 15,
+      "unpackedBytes": 996994424
     },
     {
       "name": "AIA-Models-Castigator-03.zip",
       "description": "Castigator · 3/3",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Castigator-03.zip",
-      "bytes": 334159278,
-      "sha256": "ee87c9633924707d20b9277e8d60e6b837fb6ec41599d0c901fc359e4d480a1a",
-      "members": 16,
-      "unpackedBytes": 872482208
+      "bytes": 334154095,
+      "sha256": "667d245cf23257a98707da057dff2a0b70b75658508316cc67cc3f9f13698f49",
+      "members": 15,
+      "unpackedBytes": 872471364
     },
     {
       "name": "AIA-Models-Dies-Irae-01.zip",
       "description": "Dies Irae · 1/6",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Dies-Irae-01.zip",
-      "bytes": 1124335666,
-      "sha256": "b4041252eefc0c6623216024a031d10410c42c44f8cfcbab2e0f3277c835a937",
-      "members": 28,
-      "unpackedBytes": 1222698686
+      "bytes": 1124330483,
+      "sha256": "113436321c9e9aec022dbf9f57ae208f48125f08836e504d821cd33be672a94d",
+      "members": 27,
+      "unpackedBytes": 1222687842
     },
     {
       "name": "AIA-Models-Dies-Irae-02.zip",
       "description": "Dies Irae · 2/6",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Dies-Irae-02.zip",
-      "bytes": 414024267,
-      "sha256": "036672759e2ea286ee52fc2b0a28f14016f5af9b421b0d8990b599d8254e1b4f",
-      "members": 14,
-      "unpackedBytes": 414046125
+      "bytes": 414019084,
+      "sha256": "ee42c933477897f02337e911a1222206807037df32adb99a1f3f3afa311de026",
+      "members": 13,
+      "unpackedBytes": 414035281
     },
     {
       "name": "AIA-Models-Dies-Irae-03.zip",
       "description": "Dies Irae · 3/6",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Dies-Irae-03.zip",
-      "bytes": 1179860385,
-      "sha256": "6dd16bd02d74ee6724aa2c17eca899eece731a1912b3590d644846273ab3f7b7",
-      "members": 14,
-      "unpackedBytes": 1179882257
+      "bytes": 1179855202,
+      "sha256": "d133568a4edd943b0128cbc8ca26a3ef70ec08a0720cabe1f8c2891e2500dc9b",
+      "members": 13,
+      "unpackedBytes": 1179871413
     },
     {
       "name": "AIA-Models-Dies-Irae-04.zip",
       "description": "Dies Irae · 4/6",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Dies-Irae-04.zip",
-      "bytes": 1145481882,
-      "sha256": "0acf364670cc3a6ebd6ed74c13e2db13203c38b3c161062062f2cef988eed997",
-      "members": 18,
-      "unpackedBytes": 1145502980
+      "bytes": 1145476699,
+      "sha256": "e076a2a5edb3acb92f2608840d9f65dc9373dc57ecf5d91418d4246b8c74f3d9",
+      "members": 17,
+      "unpackedBytes": 1145492136
     },
     {
       "name": "AIA-Models-Dies-Irae-05.zip",
       "description": "Dies Irae · 5/6",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Dies-Irae-05.zip",
-      "bytes": 1140822545,
-      "sha256": "2cd79cee380a5bec2b20fb5f831416e242706a306f51582a2e6e4446bbd1daa7",
-      "members": 22,
-      "unpackedBytes": 1140842877
+      "bytes": 1140817362,
+      "sha256": "82e0dd2b33ca05b8bad5731cd627ee6934d6ced55b0c62ee7cb3aabb6bd9c083",
+      "members": 21,
+      "unpackedBytes": 1140832033
     },
     {
       "name": "AIA-Models-Dies-Irae-06.zip",
       "description": "Dies Irae · 6/6",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Dies-Irae-06.zip",
-      "bytes": 654346832,
-      "sha256": "7265b981f9285c329a21fdfb88c5a114671702a0c138fd59c6c63a0e0b85b4c6",
-      "members": 19,
-      "unpackedBytes": 654367679
+      "bytes": 654341649,
+      "sha256": "37b69388b4d825590627cbdd03fa2aef8d7bbe28df3d0d9f15ea4a772bca566d",
+      "members": 18,
+      "unpackedBytes": 654356835
     },
     {
       "name": "AIA-Models-Fittings-01.zip",
       "description": "Fittings and workshop studies · 1/1",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Fittings-01.zip",
-      "bytes": 5228743,
-      "sha256": "73c86554228d5f14326287d82a36a72f6ff1e95cbc30528e5cc2d0b6003c6f19",
-      "members": 18,
-      "unpackedBytes": 12425909
+      "bytes": 5223560,
+      "sha256": "9cb3b96f3dfc6187d32b8d594dd31de04c1f24afcfb4377291b9f4d532b33781",
+      "members": 17,
+      "unpackedBytes": 12415065
     },
     {
       "name": "AIA-Models-Fleet-01.zip",
       "description": "Fleet workshop · 1/4",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Fleet-01.zip",
-      "bytes": 382404820,
-      "sha256": "445f748a3dec8e9dc4973609e855877140d0772c1c648f8548f40e9009733902",
-      "members": 16,
-      "unpackedBytes": 447808508
+      "bytes": 382399637,
+      "sha256": "7d76b10983e6d92324167d561405b311aad7f0c05db34675fdd477353d8ceedc",
+      "members": 15,
+      "unpackedBytes": 447797664
     },
     {
       "name": "AIA-Models-Fleet-02.zip",
       "description": "Fleet workshop · 2/4",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Fleet-02.zip",
-      "bytes": 1129930368,
-      "sha256": "8adf31d537c63ba7a120e72accdaeee4512d274f1533288f0ceccb440514915f",
-      "members": 15,
-      "unpackedBytes": 1210593608
+      "bytes": 1129925185,
+      "sha256": "424d113280c53f7ec3702f04ad459dd523705c2bcbd329eb71e0bbe126dd3b3d",
+      "members": 14,
+      "unpackedBytes": 1210582764
     },
     {
       "name": "AIA-Models-Fleet-03.zip",
       "description": "Fleet workshop · 3/4",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Fleet-03.zip",
-      "bytes": 1003242459,
-      "sha256": "68e05fabc9384f11e2f5822f0fd5a220e69adc6a8eb93578cf23f25c3c4cfa30",
-      "members": 27,
-      "unpackedBytes": 1256454438
+      "bytes": 1003237276,
+      "sha256": "0456ffdacabbb9b4224f817430ec51cd19d4791772f63514aacab4cb68859ab4",
+      "members": 26,
+      "unpackedBytes": 1256443594
     },
     {
       "name": "AIA-Models-Fleet-04.zip",
       "description": "Fleet workshop · 4/4",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Fleet-04.zip",
-      "bytes": 223163243,
-      "sha256": "0d1fe943981f48d3bbab9b486c4a6a4161ab2e781fdd338dc8f776dc50e4f18a",
-      "members": 15,
-      "unpackedBytes": 243033906
+      "bytes": 223158060,
+      "sha256": "329e70ba08d6e1bf740ed6ca0d6b56f9d1f6071ea68d928e6a59d7a9e3d35c6f",
+      "members": 14,
+      "unpackedBytes": 243023062
     },
     {
       "name": "AIA-Models-Imperial-01.zip",
       "description": "Imperial Titans and aircraft · 1/2",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Imperial-01.zip",
-      "bytes": 976517306,
-      "sha256": "506d3e4331aae4a57ae0d2765752d774b3311d453521e484c8d1918b67d4517d",
-      "members": 47,
-      "unpackedBytes": 1226049012
+      "bytes": 976512123,
+      "sha256": "a8335ea7930a887f99c1e81885daaebb1e529358c6bc936d0533d470bbd42ef6",
+      "members": 46,
+      "unpackedBytes": 1226038168
     },
     {
       "name": "AIA-Models-Imperial-02.zip",
       "description": "Imperial Titans and aircraft · 2/2",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Imperial-02.zip",
-      "bytes": 426280592,
-      "sha256": "11f653c3750ca3fc924889e0ceb549b4bd175d4f1c946d863b895f8ec9cd2c96",
-      "members": 28,
-      "unpackedBytes": 560741323
+      "bytes": 426275409,
+      "sha256": "2eda602f424ffc8ffdf016080f8e882cd9a8bfdf2ec46c9057ca936cdeaebd84",
+      "members": 27,
+      "unpackedBytes": 560730479
     },
     {
       "name": "AIA-Models-Legion-01.zip",
       "description": "Chaos Legion and Keepers · 1/3",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Legion-01.zip",
-      "bytes": 800245002,
-      "sha256": "8932fd2e5cd9d33d7123d3ec9171d333cb687fe99449c97e64da8b5701714f32",
-      "members": 38,
-      "unpackedBytes": 1102658503
+      "bytes": 800239819,
+      "sha256": "5b0d5118907dc00850871dd50cc26219bab9208d9da8ad77a506fb92627f9fcc",
+      "members": 37,
+      "unpackedBytes": 1102647659
     },
     {
       "name": "AIA-Models-Legion-02.zip",
       "description": "Chaos Legion and Keepers · 2/3",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Legion-02.zip",
-      "bytes": 860108561,
-      "sha256": "c0595b8517db1250b8275080bb92d459b3f493e7035c5147952f57071661fd66",
-      "members": 29,
-      "unpackedBytes": 1197760747
+      "bytes": 860103378,
+      "sha256": "9ad425fb1a67dfb208a42e6413b32583c2cc77386f8ec7d5913594bb10f96fd0",
+      "members": 28,
+      "unpackedBytes": 1197749903
     },
     {
       "name": "AIA-Models-Legion-03.zip",
       "description": "Chaos Legion and Keepers · 3/3",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Legion-03.zip",
-      "bytes": 97714893,
-      "sha256": "79c87886822216bb173dc55fc599482da141cc8638259965a72a14d4930be552",
-      "members": 16,
-      "unpackedBytes": 123496299
+      "bytes": 97709710,
+      "sha256": "10446c9392f3e45cd6d6686c5a879edcc3665cb36666695459dc56aa1b4dc4f5",
+      "members": 15,
+      "unpackedBytes": 123485455
     },
     {
       "name": "AIA-Models-Lucius-01.zip",
       "description": "Lucius Warlord · 1/2",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Lucius-01.zip",
-      "bytes": 1008000220,
-      "sha256": "e8833181ea18822835bd26ac630f97a7003cddf437345f9f33fe3fd7ec3d01e4",
-      "members": 26,
-      "unpackedBytes": 1240212515
+      "bytes": 1007995037,
+      "sha256": "315735dbbd2f41f5a948d1eb748b7793884aa721e7ccb608a0210cc1c5f238bb",
+      "members": 25,
+      "unpackedBytes": 1240201671
     },
     {
       "name": "AIA-Models-Lucius-02.zip",
       "description": "Lucius Warlord · 2/2",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Lucius-02.zip",
-      "bytes": 315168993,
-      "sha256": "e187a067c59acfd4b8e2b5179cbcd490f884f17e2d33a43baa090a64f37027c4",
-      "members": 18,
-      "unpackedBytes": 461670038
+      "bytes": 315163810,
+      "sha256": "94b18e022739dea4076f93eee82eea7faeeaccf8c87792633367caf6f3efbabf",
+      "members": 17,
+      "unpackedBytes": 461659194
     },
     {
       "name": "AIA-Models-Oracle-01.zip",
       "description": "Oracle and Blackwing · 1/1",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Oracle-01.zip",
-      "bytes": 1007840987,
-      "sha256": "69bb67d8c09740c302876b5bccf34a9cd8b516fb82d8d3ac803e1de051538f14",
-      "members": 35,
-      "unpackedBytes": 1206195527
+      "bytes": 1007835804,
+      "sha256": "5effc6e46f76849b5ce476ddd5030cb83a6262429d15455a32cf113174bdac96",
+      "members": 34,
+      "unpackedBytes": 1206184683
     },
     {
       "name": "AIA-Models-Originals-01.zip",
       "description": "Original model library · 1/6",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Originals-01.zip",
-      "bytes": 879892215,
-      "sha256": "f52a88439a7c9d11ff76a3f91f5480f4f9c793f00b656984e179771eb7a89d94",
-      "members": 17,
-      "unpackedBytes": 1101215030
+      "bytes": 879887032,
+      "sha256": "70b04b206a07c2f69428eff3093e8ef16e6d786eb140cefb6fd2bbb8e4210dc7",
+      "members": 16,
+      "unpackedBytes": 1101204186
     },
     {
       "name": "AIA-Models-Originals-02.zip",
       "description": "Original model library · 2/6",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Originals-02.zip",
-      "bytes": 542100323,
-      "sha256": "bdf9a0f3925a9f1a1c8150dca86a916f29715097f7188f2652bad63e6b851d9e",
-      "members": 18,
-      "unpackedBytes": 710680671
+      "bytes": 542095140,
+      "sha256": "cc64ce2a5ffb5bee2ea5ced8803648915487b95c2a70f80fe57bc6e415401fae",
+      "members": 17,
+      "unpackedBytes": 710669827
     },
     {
       "name": "AIA-Models-Originals-03.zip",
       "description": "Original model library · 3/6",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Originals-03.zip",
-      "bytes": 1049865988,
-      "sha256": "9d37de6468fabb5129e60505114c654ffb70f853e766aa40706c0fd6beaddb61",
-      "members": 15,
-      "unpackedBytes": 1134514218
+      "bytes": 1049860805,
+      "sha256": "68695a8c52ef5ea8c438080b2c8b1dacf96b61053c56fa931f2fdf2e455eb22e",
+      "members": 14,
+      "unpackedBytes": 1134503374
     },
     {
       "name": "AIA-Models-Originals-04.zip",
       "description": "Original model library · 4/6",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Originals-04.zip",
-      "bytes": 850117236,
-      "sha256": "a591ae3b24628adc7cf7e3a8d23fdd6aa5cab566f0272ceb682b2802b9afb64e",
-      "members": 20,
-      "unpackedBytes": 1103095259
+      "bytes": 850112053,
+      "sha256": "42a5a38bd7f6f6decc91bd5aaa5d3393b1ac9df490d2e342e71454296d433dfa",
+      "members": 19,
+      "unpackedBytes": 1103084415
     },
     {
       "name": "AIA-Models-Originals-05.zip",
       "description": "Original model library · 5/6",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Originals-05.zip",
-      "bytes": 993190309,
-      "sha256": "b8b3856e2936997ea294fa6bec850e5053a7d36c07e6e985e6bde45805980b06",
-      "members": 18,
-      "unpackedBytes": 1188106550
+      "bytes": 993185126,
+      "sha256": "387145e0111b65261b7dd7082f25293fe2bcf6226fcb3937ce10de5932929dea",
+      "members": 17,
+      "unpackedBytes": 1188095706
     },
     {
       "name": "AIA-Models-Originals-06.zip",
       "description": "Original model library · 6/6",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Originals-06.zip",
-      "bytes": 1044308179,
-      "sha256": "a4ab2e08f37fbae1c9645001c8e49ebc2f8a456d1a02db4dae2832c7f3bb197f",
-      "members": 58,
-      "unpackedBytes": 1338475839
+      "bytes": 1044302996,
+      "sha256": "fa6ffe07f4995fb91ef081388391e3137c4df179243b91fa675252f12b057164",
+      "members": 57,
+      "unpackedBytes": 1338464995
     },
     {
       "name": "AIA-Models-Orks-01.zip",
       "description": "Orks and Krork · 1/1",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Orks-01.zip",
-      "bytes": 967740705,
-      "sha256": "5fe5c800ff4f02fff7fef2e3115c26230e5ef2af8655a8946102b8754f9436d2",
-      "members": 35,
-      "unpackedBytes": 967761497
+      "bytes": 967735522,
+      "sha256": "bb29dd90625a7e500e7fbcdbcd93af0dc04f9cccd419d79bbe0ddbb223da3b2b",
+      "members": 34,
+      "unpackedBytes": 967750653
     },
     {
       "name": "AIA-Models-Terrain-01.zip",
       "description": "North Vandea and terrain · 1/1",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Models-Terrain-01.zip",
-      "bytes": 193196885,
-      "sha256": "d257508b9743e75fe38bb1ab3aa7d562ece92fb1765965438a03061332738267",
-      "members": 27,
-      "unpackedBytes": 563008949
+      "bytes": 193191702,
+      "sha256": "e2bc9458fc1da89de559fa5b3cb43b57835c3e91dcb529f9646399e13cefd79a",
+      "members": 26,
+      "unpackedBytes": 562998105
     },
     {
       "name": "AIA-Materials-Bind-01.zip",
       "description": "Infantry binding studies and converted materials. Volume 1 of 1. Restore with tools/materials.py.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Materials-Bind-01.zip",
-      "bytes": 461850022,
-      "sha256": "13e7f23dccfc5a4b394005000b1f43d43db85869f5209d12ed9ea13032a596ae",
-      "members": 389,
-      "unpackedBytes": 548401659
+      "bytes": 461844736,
+      "sha256": "2eef9b4c9e1309f393b2f9d011af9e80c21fdac877b3b2b679d28f7dea7741e3",
+      "members": 388,
+      "unpackedBytes": 548390806
     },
     {
       "name": "AIA-Materials-Castigator-01.zip",
       "description": "Five Castigator hull assemblies with three distance levels each. Volume 1 of 2. Restore with tools/materials.py.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Materials-Castigator-01.zip",
-      "bytes": 443070113,
-      "sha256": "43ab2fbd45f439ec27ab21620211401cbc2cad9ae9a3629aa039d9171d01d579",
-      "members": 83,
-      "unpackedBytes": 1564512345
+      "bytes": 443064827,
+      "sha256": "8edd7e995cb1d47db2074ffc119eca58e1a5bb7e1cca4e06cf58525c1a5ceb58",
+      "members": 82,
+      "unpackedBytes": 1564501492
     },
     {
       "name": "AIA-Materials-Castigator-02.zip",
       "description": "Five Castigator hull assemblies with three distance levels each. Volume 2 of 2. Restore with tools/materials.py.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Materials-Castigator-02.zip",
-      "bytes": 332301042,
-      "sha256": "5c358e1e6bbf437212b94c221a753171d568addd02a52e030932db18dd8d8450",
-      "members": 49,
-      "unpackedBytes": 1372980289
+      "bytes": 332295756,
+      "sha256": "e066909a9876bf25c44e6e5cef40bdef421d45e145d0b8ec10b33fa2f894e1f6",
+      "members": 48,
+      "unpackedBytes": 1372969436
     },
     {
       "name": "AIA-Materials-Dies-Irae-01.zip",
       "description": "Original PBR maps, repaired sheets and part layers. Volume 1 of 3. Restore with tools/materials.py.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Materials-Dies-Irae-01.zip",
-      "bytes": 1593663451,
-      "sha256": "bc43d57677f76c731b5c1f251244fa36ac621b9e07b6ca05ac8d272eab4e303b",
-      "members": 95,
-      "unpackedBytes": 1593720824
+      "bytes": 1593658165,
+      "sha256": "020aff03ca8d793658b86b60ee7f082fbbb52de15066096b049c3b96c0658684",
+      "members": 94,
+      "unpackedBytes": 1593709971
     },
     {
       "name": "AIA-Materials-Dies-Irae-02.zip",
       "description": "Original PBR maps, repaired sheets and part layers. Volume 2 of 3. Restore with tools/materials.py.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Materials-Dies-Irae-02.zip",
-      "bytes": 1584537500,
-      "sha256": "198e866582708ab8c75d050e0cda1b70f7a2c191e77896fe5afd0864c3349d9e",
-      "members": 133,
-      "unpackedBytes": 1584586285
+      "bytes": 1584532214,
+      "sha256": "e5dafcc604e731ae7952c738e7181498002caef5ceac210490a483fa009b655e",
+      "members": 132,
+      "unpackedBytes": 1584575432
     },
     {
       "name": "AIA-Materials-Dies-Irae-03.zip",
       "description": "Original PBR maps, repaired sheets and part layers. Volume 3 of 3. Restore with tools/materials.py.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Materials-Dies-Irae-03.zip",
-      "bytes": 679497299,
-      "sha256": "6409afffbf1b4ebe40b1f58d99d7b5aa4ca8afb3828a89bc6007763e4c59c466",
-      "members": 63,
-      "unpackedBytes": 679560980
+      "bytes": 679492013,
+      "sha256": "2c00492b145b61a6f72ba92d84519d5a2883aa995efc001dc274df603dac92e0",
+      "members": 62,
+      "unpackedBytes": 679550127
     },
     {
       "name": "AIA-Materials-Imperial-01.zip",
       "description": "Imperial Titans, Lucius rig data and motion studies. Volume 1 of 1. Restore with tools/materials.py.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Materials-Imperial-01.zip",
-      "bytes": 689855411,
-      "sha256": "46db85a5ef8fe783a4568a82e20d7bf47a470c21a4c7ade82e196b92b334ba26",
-      "members": 218,
-      "unpackedBytes": 1240674048
+      "bytes": 689850125,
+      "sha256": "da21d33cf254b1ff1b38706f72c0bc0d356a126006521899a361f11bbebaf031",
+      "members": 217,
+      "unpackedBytes": 1240663195
     },
     {
       "name": "AIA-Materials-Pilot-01.zip",
       "description": "Chaos pilot build, unit meshes, sheets and portraits. Volume 1 of 1. Restore with tools/materials.py.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Materials-Pilot-01.zip",
-      "bytes": 497570214,
-      "sha256": "735a5bb08f80b48d78862b8656c322fc665dbd17a51a7e3ca6615f39378e684b",
-      "members": 582,
-      "unpackedBytes": 588198553
+      "bytes": 497564928,
+      "sha256": "aac6ac9282f0bbb8f00b97f0f6a52d68d9618ee8c3cea4e1ca6bf8fcf131dc12",
+      "members": 581,
+      "unpackedBytes": 588187700
     },
     {
       "name": "AIA-Materials-Restoration-01.zip",
       "description": "Converted Chaos surface and wing studies. Volume 1 of 1. Restore with tools/materials.py.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Materials-Restoration-01.zip",
-      "bytes": 161964201,
-      "sha256": "492300f29b961a0ab7ef929e460f94361f09f05d1a06bdb5955e9d1427191a0d",
-      "members": 59,
-      "unpackedBytes": 219572857
+      "bytes": 161958915,
+      "sha256": "d32b454fe936c1e0c8d3fa9625c924dce3403ffeab131536b95ef205492ac155",
+      "members": 58,
+      "unpackedBytes": 219562004
     },
     {
       "name": "AIA-Materials-Upscales-01.zip",
       "description": "Original and processed surface comparisons. Volume 1 of 1. Restore with tools/materials.py.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Materials-Upscales-01.zip",
-      "bytes": 682404472,
-      "sha256": "48ec961e56a837ccab2072bebfd55a2f4da7bac45efe658294c352c4bbcb9b5f",
-      "members": 528,
-      "unpackedBytes": 682499692
+      "bytes": 682399186,
+      "sha256": "3dd446c9a5e2f870290901696c6adc821de407ed50562dadad867b4db2fa3835",
+      "members": 527,
+      "unpackedBytes": 682488839
     },
     {
       "name": "AIA-Materials-Vandea-01.zip",
       "description": "Large terrain tiles and four textured prop models. Volume 1 of 1. Restore with tools/materials.py.",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Materials-Vandea-01.zip",
-      "bytes": 1125353453,
-      "sha256": "77a58f3d4f24c78e123a414f620e2cc0bcef4a697f4a6c0141f1f939b55c62e8",
-      "members": 38,
-      "unpackedBytes": 1126702581
+      "bytes": 1125348167,
+      "sha256": "29bd4cea00ca61feda2998d0f001c4155081851d3d7a7fa43be66e55d78b0d24",
+      "members": 37,
+      "unpackedBytes": 1126691728
     },
     {
       "name": "AIA-Studio-Armored-Mech.zip",
       "description": "Armored Mech · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Armored-Mech.zip",
-      "bytes": 159323794,
-      "sha256": "a0984ee3c684e23a119dc4f48ad9df3ebd55de5d3b09d86a535bcfc5e5ce8d9d",
-      "members": 20,
-      "unpackedBytes": 233820940
+      "bytes": 159318611,
+      "sha256": "de3378d2310a3613751811030ebed99c8ada1341278fad568f46baa504a81c78",
+      "members": 19,
+      "unpackedBytes": 233810096
     },
     {
       "name": "AIA-Studio-banelord.zip",
       "description": "Adrammelech · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-banelord.zip",
-      "bytes": 37259209,
-      "sha256": "e0cab9385991117aa2481e9027abf190bbc71c3291d14ab7e3a265887397b4a5",
-      "members": 20,
-      "unpackedBytes": 40978167
+      "bytes": 37254026,
+      "sha256": "e05a3f0e63eaea306374641f82f19480c9d9db1cd51ed1cb6234004d64e9bed3",
+      "members": 19,
+      "unpackedBytes": 40967323
     },
     {
       "name": "AIA-Studio-bellum.zip",
       "description": "Bellum Virgo · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-bellum.zip",
-      "bytes": 49272291,
-      "sha256": "47fff2dd812c45a45f3918c8dc8cfd3b81ec0fb24ee27ddc914bcd2e6dfba395",
-      "members": 20,
-      "unpackedBytes": 79706795
+      "bytes": 49267108,
+      "sha256": "8de8429808a6a1a881a881f584e68a368a8016408a49354ea578786d390f2993",
+      "members": 19,
+      "unpackedBytes": 79695951
     },
     {
       "name": "AIA-Studio-Blackwing.zip",
       "description": "Blackwing · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Blackwing.zip",
-      "bytes": 274509780,
-      "sha256": "cad54bca2d0a4a236e9549766ac96c9a763bcbe42a7c1d07ab3c8a3349c5e993",
-      "members": 34,
-      "unpackedBytes": 380891522
+      "bytes": 274504597,
+      "sha256": "5b989be4fe640ed14ad4e6eb04d822fe1ad0a8ebf9de90fc3b6c017cd5e6f820",
+      "members": 33,
+      "unpackedBytes": 380880678
     },
     {
       "name": "AIA-Studio-Castigator.zip",
       "description": "Castigator · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Castigator.zip",
-      "bytes": 165992577,
-      "sha256": "92e48442c3c479995ad62d9f5c589a36526164ad680c3ef97c271df423963a14",
-      "members": 22,
-      "unpackedBytes": 222796658
+      "bytes": 165987394,
+      "sha256": "a1471f3b6008053075d7c8bdd88f04a689c242f60637521bba5227a39c79fbd6",
+      "members": 21,
+      "unpackedBytes": 222785814
     },
     {
       "name": "AIA-Studio-Chaos-Daemon-Titan.zip",
       "description": "Chaos Daemon Titan · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Chaos-Daemon-Titan.zip",
-      "bytes": 158781288,
-      "sha256": "82107109de1ab6c5cb55f3961e1e42fdfa7323d8b888f8eb8588516dc86c4cb3",
-      "members": 21,
-      "unpackedBytes": 218830083
+      "bytes": 158776105,
+      "sha256": "51975c3ba1470f5e7e931f4a1f68066b04f7889acf6f24d3e5d4643c71daee72",
+      "members": 20,
+      "unpackedBytes": 218819239
     },
     {
       "name": "AIA-Studio-Chaos-Reaver.zip",
       "description": "Chaos Reaver · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Chaos-Reaver.zip",
-      "bytes": 399925075,
-      "sha256": "60d48956ea7ba8ffa98c5e3dc943af7b530641ddf7f9c3dd17ccfe6a8ab4084a",
-      "members": 40,
-      "unpackedBytes": 482564957
+      "bytes": 399919892,
+      "sha256": "b2b66b0c9426da4357e529c5e386ecbc37e3a66349710398ee4d575cef1e9205",
+      "members": 39,
+      "unpackedBytes": 482554113
     },
     {
       "name": "AIA-Studio-Crowned-Keeper.zip",
       "description": "Crowned Keeper · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Crowned-Keeper.zip",
-      "bytes": 195124451,
-      "sha256": "bda6622171a2fde2dfab44bafdb8b6d2e1c6801ce470ac7ffb9e159e848b96f3",
-      "members": 22,
-      "unpackedBytes": 244726010
+      "bytes": 195119268,
+      "sha256": "87b2b13a00ae72f5a2efceba54f4ff69fd751a21adcdec391c5357af569768a9",
+      "members": 21,
+      "unpackedBytes": 244715166
     },
     {
       "name": "AIA-Studio-Daemon-Engine.zip",
       "description": "Four-legged Daemon Engine · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Daemon-Engine.zip",
-      "bytes": 200062143,
-      "sha256": "2c5dbe221d739dbbab482f331642b03ca0533e6ead3d19a22e9b879f4948a55e",
-      "members": 21,
-      "unpackedBytes": 278522003
+      "bytes": 200056960,
+      "sha256": "e5f304b4d615438bc935120c02b3bf1a42f84cbebb211644d40b512993ebeb85",
+      "members": 20,
+      "unpackedBytes": 278511159
     },
     {
       "name": "AIA-Studio-Dies-Irae.zip",
       "description": "Dies Irae · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Dies-Irae.zip",
-      "bytes": 348422539,
-      "sha256": "c2ee993ada87828518f0e0c900e23643aa9a710de1dff56b9298882dd4dc1c3f",
-      "members": 49,
-      "unpackedBytes": 434867267
+      "bytes": 348417356,
+      "sha256": "ab5d74ca0305ae66d35c8822881ae99825895cff0d8362d07b81f399c0f0910c",
+      "members": 48,
+      "unpackedBytes": 434856423
     },
     {
       "name": "AIA-Studio-Fulgrim-Ascended-v2.zip",
       "description": "Fulgrim Ascended II · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Fulgrim-Ascended-v2.zip",
-      "bytes": 142247646,
-      "sha256": "ef167a1e3f3f5dde321d34c58fdd094f6fd44383cbe5989620a8246cffce4eb9",
-      "members": 21,
-      "unpackedBytes": 183255747
+      "bytes": 142242463,
+      "sha256": "f3c4369e64c332b5a2cae4d3073d416f96c7a5a8df976bba152bd26b8fcd82b0",
+      "members": 20,
+      "unpackedBytes": 183244903
     },
     {
       "name": "AIA-Studio-Fulgrim-Ascended.zip",
       "description": "Fulgrim Ascended I · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Fulgrim-Ascended.zip",
-      "bytes": 141680060,
-      "sha256": "10b756e3a1c3cf1bfbf589d83736d52d2ceb103a1f4ef23f9c0cef2862185af9",
-      "members": 21,
-      "unpackedBytes": 182550791
+      "bytes": 141674877,
+      "sha256": "87cb42c2573b9920e93628317b2caefb5e635772b67aa32df3e357b90734de91",
+      "members": 20,
+      "unpackedBytes": 182539947
     },
     {
       "name": "AIA-Studio-Horned-Walker-Ultra.zip",
       "description": "Horned Walker · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Horned-Walker-Ultra.zip",
-      "bytes": 174717846,
-      "sha256": "8f6185ced9bf048aa9bbd5422bd837aa9a07e4858ea3ce6aebd155958528cc99",
-      "members": 22,
-      "unpackedBytes": 223293118
+      "bytes": 174712663,
+      "sha256": "75ab0e23dca3e78ad2871fdb1447cc225786dfb16e86e77ed7eec7ae9fc4eac2",
+      "members": 21,
+      "unpackedBytes": 223282274
     },
     {
       "name": "AIA-Studio-Imperator-Titan.zip",
       "description": "Slaaneshi Imperator · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Imperator-Titan.zip",
-      "bytes": 139656997,
-      "sha256": "8ae82b57e2ed07a291eaa0b212dc8f5f1fefd9573cdb01d73d272266f0ae49bf",
-      "members": 21,
-      "unpackedBytes": 184498494
+      "bytes": 139651814,
+      "sha256": "c3d4768142155632964aecbfb8c55d141b5dbf4c62d7a5e8b02f338664e06144",
+      "members": 20,
+      "unpackedBytes": 184487650
     },
     {
       "name": "AIA-Studio-Keeper-of-Secrets.zip",
       "description": "Chitin Keeper · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Keeper-of-Secrets.zip",
-      "bytes": 102602424,
-      "sha256": "5b93a997ef45aa15f7edbec596550fe0db8ad72b3140cb3c20a48ac5bab0cddd",
-      "members": 21,
-      "unpackedBytes": 136757473
+      "bytes": 102597241,
+      "sha256": "571d6e61dda81c7ad2898ad970bbaa6e7efce8c6c2f6a3a8d48e5ce0825c12eb",
+      "members": 20,
+      "unpackedBytes": 136746629
     },
     {
       "name": "AIA-Studio-Krork-Commando.zip",
       "description": "Krork Commando · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Krork-Commando.zip",
-      "bytes": 75944937,
-      "sha256": "6397989fd7fb9340a779c0cde23ef2021236baa98967e400b60a562fe76a6ecf",
-      "members": 21,
-      "unpackedBytes": 77757230
+      "bytes": 75939754,
+      "sha256": "5f3fef15e12610f2819855c4016884cd4404ba293b8a25182a82a78c77edb3eb",
+      "members": 20,
+      "unpackedBytes": 77746386
     },
     {
       "name": "AIA-Studio-Krork-Marine.zip",
       "description": "Krork Marine · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Krork-Marine.zip",
-      "bytes": 122021733,
-      "sha256": "470f099fed438fe06d0c8ae0b39813a94b2dca7109fa8095a2d68dc3acbe2f60",
-      "members": 21,
-      "unpackedBytes": 163872520
+      "bytes": 122016550,
+      "sha256": "c16506c8eee27f3dee59f456be77ae56248a19fab6560ceb3aaa0841631fb9ea",
+      "members": 20,
+      "unpackedBytes": 163861676
     },
     {
       "name": "AIA-Studio-Krork-Warlord.zip",
       "description": "Krork Warlord · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Krork-Warlord.zip",
-      "bytes": 125202388,
-      "sha256": "7ef3d361d296077d08db0174823dd2df233df0a21f3cb273ce115518f2aca9bb",
-      "members": 21,
-      "unpackedBytes": 160363363
+      "bytes": 125197205,
+      "sha256": "018bb294b1f5afaa88def212f2c3b0b00adaaf2ee988312e364f76afeaa367dc",
+      "members": 20,
+      "unpackedBytes": 160352519
     },
     {
       "name": "AIA-Studio-Looted-Ork-Knight.zip",
       "description": "Looted Ork Knight · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Looted-Ork-Knight.zip",
-      "bytes": 201367628,
-      "sha256": "1114d4a9ac472961c7f8bf4f98bbd84ce3b6283050943068a32b6c5a28a7ee19",
-      "members": 21,
-      "unpackedBytes": 276471544
+      "bytes": 201362445,
+      "sha256": "d1b8dea6a07545db94f541d4c7bd2e147b8acb3b0715d524b84cba11c914077c",
+      "members": 20,
+      "unpackedBytes": 276460700
     },
     {
       "name": "AIA-Studio-lucius.zip",
       "description": "Lucius Warlord · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-lucius.zip",
-      "bytes": 39957146,
-      "sha256": "1494589beff230e66071e7c4e7f7d2b7180bc0a8ce5dfadf6aa3b06841843f5d",
-      "members": 20,
-      "unpackedBytes": 66644615
+      "bytes": 39951963,
+      "sha256": "f2b9c3733510ec3c7748f523c32507ca4da2492b189c3257d80587782b204129",
+      "members": 19,
+      "unpackedBytes": 66633771
     },
     {
       "name": "AIA-Studio-movario.zip",
       "description": "Hektor · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-movario.zip",
-      "bytes": 50045044,
-      "sha256": "ed5c885115222adbf60182b29c9f13d2ba9cfb7c180b7cd9f5c39eb51df8c88e",
-      "members": 20,
-      "unpackedBytes": 78639948
+      "bytes": 50039861,
+      "sha256": "1166a8e23d063ecef9428874d92aeda6b1f1b6f4559c20036a200f7f1aaf68e6",
+      "members": 19,
+      "unpackedBytes": 78629104
     },
     {
       "name": "AIA-Studio-Nurgle-Warlord-Titan.zip",
       "description": "Nurgle Warlord · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Nurgle-Warlord-Titan.zip",
-      "bytes": 222963454,
-      "sha256": "08198fa37e73ed6e95130102943e3be48677a23699ba07d267807c148c3cfe5b",
-      "members": 23,
-      "unpackedBytes": 306837768
+      "bytes": 222958271,
+      "sha256": "8b3d33eb9dc49b66f98a26660349f974da2f06742e35bd52ddc1184678e2763a",
+      "members": 22,
+      "unpackedBytes": 306826924
     },
     {
       "name": "AIA-Studio-Primork.zip",
       "description": "Primork · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Primork.zip",
-      "bytes": 125520827,
-      "sha256": "c7a02e9fd4437fce6a1db70f865aec536ae2a4982ee2cd8b009c54236fc8c60b",
-      "members": 21,
-      "unpackedBytes": 159797828
+      "bytes": 125515644,
+      "sha256": "05fea679397fdc3d8fdc73b30a73bb3726a72a9d7820eb91aab4ab9b97f5f737",
+      "members": 20,
+      "unpackedBytes": 159786984
     },
     {
       "name": "AIA-Studio-Psi-Titan.zip",
       "description": "Psi-Warmaster · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Psi-Titan.zip",
-      "bytes": 362729194,
-      "sha256": "712d3abcd62531d20d163507e52064d8f73fd0da442d68fda617fdd48e55c848",
-      "members": 30,
-      "unpackedBytes": 415126715
+      "bytes": 362724011,
+      "sha256": "b2f4c0be3dd33ff78da7a73b07c4ed755fbf9cd4740ab9e708593404c2968efb",
+      "members": 29,
+      "unpackedBytes": 415115871
     },
     {
       "name": "AIA-Studio-reaver.zip",
       "description": "Praedo · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-reaver.zip",
-      "bytes": 14932855,
-      "sha256": "665cecb53fb560ff1e9332ea41c4803ab15f3e25d41ff9493b411e5581fdc1c2",
-      "members": 20,
-      "unpackedBytes": 17720136
+      "bytes": 14927672,
+      "sha256": "6517b20b0aaec0b6744a7805838444ad259e06ee02dd29f87f0e53cabf7fd406",
+      "members": 19,
+      "unpackedBytes": 17709292
     },
     {
       "name": "AIA-Studio-Red-Gobbo.zip",
       "description": "Red Gobbo · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Red-Gobbo.zip",
-      "bytes": 169954710,
-      "sha256": "370df9829d677b7827797115ad2526bb3cb800c2bdc04e448f22b7cc49c736d7",
-      "members": 21,
-      "unpackedBytes": 231955832
+      "bytes": 169949527,
+      "sha256": "3c909e73f4a0deca207dd1979ed8de50cf266507aba4671bc365444b26e6bd89",
+      "members": 20,
+      "unpackedBytes": 231944988
     },
     {
       "name": "AIA-Studio-sinister.zip",
       "description": "Clamor Silens · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-sinister.zip",
-      "bytes": 48299099,
-      "sha256": "56c84d35b7e4e7ea346ff2aea884f6e47a57ffa779cf73f77818146608b8da26",
-      "members": 20,
-      "unpackedBytes": 69051639
+      "bytes": 48293916,
+      "sha256": "fcf50bfc35a79907d186789a043586e75d9f84b8292f45e6a2e7325d2f4b1296",
+      "members": 19,
+      "unpackedBytes": 69040795
     },
     {
       "name": "AIA-Studio-Slaaneshi-Centaur-Lancer.zip",
       "description": "Slaaneshi Centaur Lancer · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Slaaneshi-Centaur-Lancer.zip",
-      "bytes": 217700627,
-      "sha256": "95c3a307ac649f6dbbea5ea3f15c0f235d3f9edd13bbaeed5d9f6c69791172bf",
-      "members": 30,
-      "unpackedBytes": 295965892
+      "bytes": 217695444,
+      "sha256": "1bf553eb39667b59e330c0d2bfc1a044b0c4aa6478238d46b95aa8f4c66f994e",
+      "members": 29,
+      "unpackedBytes": 295955048
     },
     {
       "name": "AIA-Studio-Titan.zip",
       "description": "Khorne Titan · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-Titan.zip",
-      "bytes": 178873693,
-      "sha256": "cba8b1f357e82847d788b32bec9ef05f13c4c5122abcb9a0899ef13897460801",
-      "members": 21,
-      "unpackedBytes": 247015410
+      "bytes": 178868510,
+      "sha256": "a340506dadbdea97632b0e53b75d7c1dd0f8de3c63eae76958515250b8be9d0f",
+      "members": 20,
+      "unpackedBytes": 247004566
     },
     {
       "name": "AIA-Studio-titania.zip",
       "description": "Titania · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-titania.zip",
-      "bytes": 48749653,
-      "sha256": "a76a71ee720c1bb546e0b443ffd169cc1fd86dfee78b3e08030c41e0aaabaa1b",
-      "members": 20,
-      "unpackedBytes": 76295560
+      "bytes": 48744470,
+      "sha256": "f680f48eb52e7fe2e4dd987e115403333d1179194a7d7ee8fd912784d88de632",
+      "members": 19,
+      "unpackedBytes": 76284716
     },
     {
       "name": "AIA-Studio-warhound.zip",
       "description": "Canis Rex · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-warhound.zip",
-      "bytes": 23464663,
-      "sha256": "7f32ec82402e17931c0d580dbfc4844a94fe7aafdd893e52b049940edbddf1e9",
-      "members": 20,
-      "unpackedBytes": 25916541
+      "bytes": 23459480,
+      "sha256": "2a502b8ccaab5a5026ac50f684ace28fd1c3f8d270536387d50fccbe0e7cf8b2",
+      "members": 19,
+      "unpackedBytes": 25905697
     },
     {
       "name": "AIA-Studio-warlord.zip",
       "description": "Mars Warlord · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-warlord.zip",
-      "bytes": 23228698,
-      "sha256": "a65d4719e4aacba1a0d77bd519ee5c08e0ef49ba3c67135cccdeadce05303b57",
-      "members": 20,
-      "unpackedBytes": 26929235
+      "bytes": 23223515,
+      "sha256": "bebd87ced5747a15f83785e4af6c22be3416c509b9a978a86303bfb430ab1b2a",
+      "members": 19,
+      "unpackedBytes": 26918391
     },
     {
       "name": "AIA-Studio-warmaster.zip",
       "description": "Imperator Immortalis · model and full-resolution images",
       "url": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Studio-warmaster.zip",
-      "bytes": 62563983,
-      "sha256": "670596df42e24d7fdecb38fdae7755e601b747f8adb3ef1d5d3f16df3a4dc5d0",
-      "members": 20,
-      "unpackedBytes": 88417299
+      "bytes": 62558800,
+      "sha256": "e0156dfc755702885e9b23f88671613869e156e382f7d9ee875084fe7630e7fa",
+      "members": 19,
+      "unpackedBytes": 88406455
     }
   ]
 }
