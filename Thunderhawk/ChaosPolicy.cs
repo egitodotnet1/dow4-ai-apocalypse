@@ -1,4 +1,4 @@
-// Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Values in ChapterColours.cs are attributed to narfman0 in the accompanying MIT notice.
 using System;
 using System.Collections.Generic;

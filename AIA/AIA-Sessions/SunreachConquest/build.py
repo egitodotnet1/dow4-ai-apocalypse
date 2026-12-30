@@ -10,7 +10,7 @@ HOME = Path(__file__).resolve().parent
 ROOT = HOME.parents[2]
 CORE = ('BepInEx.Core', 'BepInEx.Unity.IL2CPP', '0Harmony',
         'Il2CppInterop.Runtime', 'Il2CppInterop.Common')
-LICENSE_SHA = '13ea460006efab0d5532174656d767152799e50fbfa9109c57349553ffcab764'
+LICENSE_SHA = '6b18a3832aed269811d4fdd1932a4f3edf35f33a56830df894ea79f3d1b15362'
 
 
 def require(test, message):

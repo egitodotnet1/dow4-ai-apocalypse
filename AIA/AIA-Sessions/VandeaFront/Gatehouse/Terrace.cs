@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Hidden sampling tiles only. The visible rampart and its steel walk already exist.
 // Do not flatten the road below or move the neighbouring gun emplacements.
 using System;

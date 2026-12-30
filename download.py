@@ -1,4 +1,4 @@
-# Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+# Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 """List, download or verify a published AIA asset. No game, GitHub CLI or account required."""
 import argparse
 import os

@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Display-only contact for the supplied animation modules on one authenticated local winter map.
 using System;
 using System.IO;

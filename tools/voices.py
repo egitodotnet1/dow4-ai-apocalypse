@@ -1,4 +1,4 @@
-# Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+# Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 """Verify a converted unit bank, search its events or export one selected response. Python 3.10+."""
 import argparse
 import csv

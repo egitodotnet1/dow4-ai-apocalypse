@@ -1,5 +1,5 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 namespace Demeisen.Chaos;
 internal sealed partial class Bearing {
     static System.Collections.Generic.Dictionary<string,Bearing> Load()=>new(System.StringComparer.Ordinal){

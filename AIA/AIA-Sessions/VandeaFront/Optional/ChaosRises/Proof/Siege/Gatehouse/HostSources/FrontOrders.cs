@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Private, single-player North Vandea only. One campaign drive for a real helper AI.
 // The stock control system still resolves attacks, capturability, movement and sight.
 using System;

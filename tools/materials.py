@@ -1,4 +1,4 @@
-# Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+# Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 """Rebuild one material project from adjacent ZIPs, with no network access."""
 import argparse
 import csv

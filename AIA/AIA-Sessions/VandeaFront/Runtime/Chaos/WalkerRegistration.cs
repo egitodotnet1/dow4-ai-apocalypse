@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Only alter newly owned data inside the pack's undo scope. Native weapon
 // registration, targeting, ability spending, damage and hit events remain in DW4.
 using System;

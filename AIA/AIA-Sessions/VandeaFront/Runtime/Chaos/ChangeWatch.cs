@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Keep targeting and damage on Battle.ComputeTick. Only an approved contact
 // enters the short per-round bridge to the Unity presentation callback.
 using System;

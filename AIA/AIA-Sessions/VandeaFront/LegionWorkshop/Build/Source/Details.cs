@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Public landmarks only. Send a living squad that is already in the ordinary
 // planner's command set. Keep a heavy weapon near each closed approach.
 using System;
@@ -112,7 +112,7 @@ internal sealed class Relief {
     }
 }
 
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Include in the private comparison only, in the NorthVandea namespace.
 // Candidate screening does not grant fire permission or take control of a weapon.
 internal sealed partial class RidgeBattle {

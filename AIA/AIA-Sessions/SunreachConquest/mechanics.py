@@ -1,4 +1,4 @@
-# Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+# Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 """Rebuild the two mechanical banks from the eleven credited effects listed in Effects.tsv."""
 import argparse
 import csv

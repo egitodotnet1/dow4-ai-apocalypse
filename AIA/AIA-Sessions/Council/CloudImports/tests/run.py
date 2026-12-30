@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 """Run the generated-fixture suite from a checkout or standalone source bundle."""
 import argparse
 from pathlib import Path

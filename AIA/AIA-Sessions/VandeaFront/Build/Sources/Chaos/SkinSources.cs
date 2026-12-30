@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Share immutable, identical source buffers only. Separate rules, paint, bones,
 // muzzle bindings, material references and per-renderer Unity meshes stay local.
 using System;

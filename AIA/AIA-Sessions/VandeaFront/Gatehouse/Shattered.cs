@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Only switches and cosmetic gate fragments are children of the renderer.
 // Nothing in this file authorizes damage, changes fog, or writes to navigation.
 using System;

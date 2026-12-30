@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Adapted within AIA from GuardPlayback/Sound.cs (69574920f0db).
 // AIA Chaos. Reuse the game's chosen voice playback, mixer, position and pause policy.
 using System;

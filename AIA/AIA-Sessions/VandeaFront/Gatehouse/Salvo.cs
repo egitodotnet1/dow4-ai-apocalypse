@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Fire support is a request for one of the unit's real point-capable weapons.
 // No TriggerWeapon, injected projectile, damage to an entity, ammunition or
 // cooldown edit. Requests confer no damage. The physics callback below is

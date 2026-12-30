@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Support fitted against the actual North Vandea render triangles. Local to the
 // leased skinned model. No orders, target, damage, navigation or collider writes.
 using System;

@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Some computer opponents can set aside their ordinary Daemon relic trickle
 // for one expensive recruit. PackAI still has to offer it and fund it.
 using System;

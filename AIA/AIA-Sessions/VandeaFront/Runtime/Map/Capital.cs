@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Suggest an available native option on the same producer to PackAI.Produce.
 // No spawn, selection, debit, timer, population, research or ownership mutation.
 using System;

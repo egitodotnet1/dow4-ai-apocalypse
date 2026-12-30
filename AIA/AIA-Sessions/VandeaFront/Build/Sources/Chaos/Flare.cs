@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // The effect renderer shares one atlas. Each active colour uses one dynamic draw batch.
 // Tone is baked into the UV bands so this also works with HDRP/Unlit without vertex colours.
 using System;

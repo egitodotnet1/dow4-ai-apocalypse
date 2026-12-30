@@ -1,6 +1,6 @@
 // Original AI Apocalypse contributions (c) 2026 Demeisen
-// SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
-// No Claude-assisted work. See LICENSE section 2(e). Third-party terms remain in force.
+// SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// See LICENSE. Third-party terms remain in force.
 using System;
 using System.IO;
 using System.Linq;

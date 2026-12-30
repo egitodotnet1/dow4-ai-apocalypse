@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Local skirmish only. Order filters are before production and all payment hooks.
 // No production completion, queue cancellation, refunds, spawns or save edits.
 using System;

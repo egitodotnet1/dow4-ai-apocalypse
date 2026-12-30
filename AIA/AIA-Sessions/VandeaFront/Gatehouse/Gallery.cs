@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Shared coordinates. Battle +Z is south. Unity and the terrain reader use -Z.
 // Only layer zero can reach the handle. Both supports are sampled after native terrain sync.
 using System;

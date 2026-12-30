@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 // Optional Undivided computer production. Only redirect an existing ordinary
 // recruitment attempt, on the same factory, after the heavy contracts are paid.
 using System;
