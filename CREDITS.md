@@ -20,7 +20,6 @@ Demeisen created the AIA project and developed its conversion tools, rigs, motio
 - narfman0's [Death Guard](https://github.com/narfman0/dow4-death-guard) and [Thousand Sons](https://github.com/narfman0/dow4-thousand-sons) inspired the organization. The nine stock Chaos palettes come from the [Chaos scheme table](https://github.com/narfman0/dow4-chaos/blob/main/pack/schemes.json) under [MIT](Notices/narfman0-MIT.txt).
 - ToasterOven0714 and the DoW4 ModKit contributors developed [DoW4 ModKit](https://www.nexusmods.com/warhammer40000dawnofwariv/mods/12). Keep [the ModKit MIT notice](Notices/DoW4-ModKit-MIT.txt). BepInEx, Harmony, Il2CppInterop, Unity, Blender, God Machines and Exterminatus remain separate works. AIA uses its own integration code. 星辰StarrySky described the C# animation playback approach.
 - Rudolf Kolbe created the Python bindings for ISPCTextureCompressor. See [ispc_texcomp](https://github.com/K0lb3/ispc_texcomp_py) and [its MIT notice](Notices/ispc_texcomp-MIT.txt). Native extensions must be supplied separately.
-- The AIA terms adapt [The Shop's MITNC 1.0](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE). See the [original text](MITNC-1.0.upstream.txt).
 - Warhammer 40,000, its characters and marks belong to Games Workshop and the relevant rights holders. Dawn of War IV supplies the target runtime. No endorsement is implied.
 
 ## Faction source register
