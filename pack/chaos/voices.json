@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Chaos",
+    "title": "Chaos · converted unit voices and effects",
+    "archive": "AIA-Audio-Chaos-01.zip",
+    "download": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Audio-Chaos-01.zip",
+    "index": {
+      "audio": "AIA/GameAssets/plugins/AIA.Chaos/Audio/chaos.pcm",
+      "bankHash": "46ded6ae8c3e81af70c85a55b35a6c9f17db7ff9bd0196aa3aaa6bb3dab09ec7",
+      "bytes": 1041294336,
+      "route": "AIA/GameAssets/plugins/AIA.Chaos/Audio/events.tsv",
+      "routeHash": "aea2ce0c9d43e88a99661f8aa04a02431ab10d776e9812e18b5496ccc2596215",
+      "clips": "Workshop/Audio/Chaos/Clips.tsv",
+      "clipHash": "dcda23abe3a827970b4964de6021b7c3c99b6b6b90b2c27bb11295accdd8a943",
+      "roles": "Workshop/Audio/Chaos/Events.tsv",
+      "roleHash": "edeea9b10fa1187d6f0455bd013a2ef14ab83c43c00a97fd7dbb33595e75e0df"
+    },
+    "unitIDs": 98,
+    "events": 1360,
+    "assignments": 4862,
+    "samples": 2714,
+    "seconds": 8126.427,
+    "sources": {
+      "DXP2": 135,
+      "DXP2+UA": 36,
+      "DXP2+UA+W40k": 3,
+      "UA": 2069,
+      "UA+W40k": 113,
+      "W40k": 358
+    },
+    "format": "signed 16-bit little-endian PCM",
+    "rate": [
+      44100
+    ],
+    "channels": [
+      1,
+      2
+    ]
+  },
+  {
+    "name": "Legion",
+    "title": "Legion · converted unit voices",
+    "archive": "AIA-Audio-Legion-01.zip",
+    "download": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Audio-Legion-01.zip",
+    "index": {
+      "audio": "AIA/GameAssets/plugins/AIA.Chaos/Legion/Responses.pcm",
+      "bankHash": "5a68757be21d01aea4b996b3e5a95a270ffb998fdc55530ca20a26745344f73d",
+      "bytes": 118315546,
+      "route": "AIA/GameAssets/plugins/AIA.Chaos/Legion/Responses.bin",
+      "routeHash": "8f2048263ad46faf88bca6707724036b855385f4e5778f11be443b4c2768dc3d",
+      "clips": "Workshop/Audio/Legion/Clips.tsv",
+      "clipHash": "e11829ef1b6b75027d6cb159433f8420d8b5227cce1170f14bf769acd874859c",
+      "roles": "Workshop/Audio/Legion/Events.tsv",
+      "roleHash": "38f8fae17df96813dd8ff12e4bf1ad97343596e36858f56419345c3cc4bef7ba"
+    },
+    "unitIDs": 18,
+    "events": 1544,
+    "assignments": 6124,
+    "samples": 1004,
+    "seconds": 2682.892,
+    "sources": {
+      "Chaos Rises": 1004
+    },
+    "format": "signed 16-bit little-endian PCM",
+    "rate": [
+      22050
+    ],
+    "channels": [
+      1
+    ]
+  }
+]

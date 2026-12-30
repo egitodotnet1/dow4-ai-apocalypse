@@ -1,0 +1,1136 @@
+[
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_cha_temple_s1",
+    "template": "bdg_spm_production1_s1",
+    "requirements": "none",
+    "cost": {
+      "Requisition": 65,
+      "Power": 0
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_cha_sacrificial_circle_s1",
+    "template": "bdg_spm_production1_s1",
+    "requirements": "bdg_cha_temple_s1",
+    "cost": {
+      "Requisition": 52.5,
+      "Power": 2.75
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_cha_armoury_s1",
+    "template": "bdg_spm_researchcenter_s1",
+    "requirements": "bdg_cha_temple_s1",
+    "cost": {
+      "Requisition": 58.75,
+      "Power": 2.75
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_cha_machine_pit_s1",
+    "template": "bdg_spm_production2_s1",
+    "requirements": "bdg_cha_temple_s1",
+    "cost": {
+      "Requisition": 85,
+      "Power": 7
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_cha_greater_sacrificial_circle_s1",
+    "template": "bdg_spm_production2_s1",
+    "requirements": "bdg_cha_sacrificial_circle_s1",
+    "cost": {
+      "Requisition": 105,
+      "Power": 5.75
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_cha_warpforge_s1",
+    "template": "bdg_spm_production2_s1",
+    "requirements": "bdg_cha_machine_pit_s1",
+    "cost": {
+      "Requisition": 102.5,
+      "Power": 6.75
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_cha_warpgate_s1",
+    "template": "bdg_spm_production2_s1",
+    "requirements": "bdg_cha_warpforge_s1",
+    "cost": {
+      "Requisition": 261.25,
+      "Power": 21.75
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_cha_turret_bolter_s1",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "requirements": "none",
+    "cost": {
+      "Requisition": 38.75,
+      "Power": 6
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_dae_hq_s1",
+    "template": "bdg_spm_production1_s1",
+    "requirements": "none",
+    "cost": {
+      "Requisition": 91.25,
+      "Power": 0
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_dae_sacrificial_circle_s1",
+    "template": "bdg_spm_production1_s1",
+    "requirements": "bdg_dae_hq_s1",
+    "cost": {
+      "Requisition": 47.5,
+      "Power": 0
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_dae_daemon_pit_s1",
+    "template": "bdg_spm_production2_s1",
+    "requirements": "bdg_dae_sacrificial_circle_s1",
+    "cost": {
+      "Requisition": 83.75,
+      "Power": 0
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_dae_doom_gateway_s1",
+    "template": "bdg_spm_production2_s1",
+    "requirements": "bdg_dae_daemon_pit_s1",
+    "cost": {
+      "Requisition": 235,
+      "Power": 0
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_dae_maledictum_s1",
+    "template": "bdg_spm_production1_s1",
+    "requirements": "bdg_dae_daemon_pit_s1",
+    "cost": {
+      "Requisition": 78.75,
+      "Power": 17
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_dae_gift_circle_s1",
+    "template": "bdg_spm_researchcenter_s1",
+    "requirements": "bdg_dae_hq_s1",
+    "cost": {
+      "Requisition": 58.75,
+      "Power": 0
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_dae_turret_s1",
+    "template": "bdg_spm_turretlarge_base_s1",
+    "requirements": "bdg_dae_hq_s1",
+    "cost": {
+      "Requisition": 52.5,
+      "Power": 6.75
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_dae_warp_portal_s1",
+    "template": "bdg_spm_production1_s1",
+    "requirements": "bdg_dae_hq_s1",
+    "cost": {
+      "Requisition": 52.5,
+      "Power": 11.5
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_cha_shrine_khorne_s1",
+    "template": "bdg_spm_turretlarge_base_s1",
+    "requirements": "bdg_cha_hq_s1",
+    "cost": {
+      "Requisition": 248.75,
+      "Power": 40
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_cha_turret_bolter_cap_s1",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "requirements": "bdg_cha_temple_s1",
+    "cost": {
+      "Requisition": 38.75,
+      "Power": 6
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_dae_turret_cap_s1",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "requirements": "bdg_dae_sacrificial_circle_s1",
+    "cost": {
+      "Requisition": 52.5,
+      "Power": 6.75
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_cha_wall_s1",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "requirements": "bdg_cha_hq_s1",
+    "cost": {
+      "Requisition": 38.75,
+      "Power": 0
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_cha_tanktrap_s1",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "requirements": "none",
+    "cost": {
+      "Requisition": 6.25,
+      "Power": 0
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_cha_mine_field_s1",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "requirements": "none",
+    "cost": {
+      "Requisition": 16.25,
+      "Power": 0.5
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_cha_hq_super_s1",
+    "template": "bdg_spm_production2_s1",
+    "requirements": "bdg_cha_armoury_s1",
+    "cost": {
+      "Requisition": 1046.25,
+      "Power": 114
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_dae_doom_pit_s1",
+    "template": "bdg_spm_production2_s1",
+    "requirements": "bdg_dae_hq_s1",
+    "cost": {
+      "Requisition": 1046.25,
+      "Power": 114
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_dae_icon_s1",
+    "template": "bdg_spm_production1_s1",
+    "requirements": "bdg_dae_hq_s1",
+    "cost": {
+      "Requisition": 38.75,
+      "Power": 0
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_dae_lab_s1",
+    "template": "bdg_spm_researchcenter_s1",
+    "requirements": "bdg_dae_hq_s1",
+    "cost": {
+      "Requisition": 78.75,
+      "Power": 0
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "chaos",
+    "structure": "bdg_dae_eye_of_terror_s1",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "requirements": "none",
+    "cost": {
+      "Requisition": 17.5,
+      "Power": 0
+    }
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_cha_greater_sacrificial_circle_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_cha_lord_of_change",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_mutilator",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_obliterator",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_possessed_marine",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_warp_storm",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_titan_oracle",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_knight_despoiler",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_knight_nurglite",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_primarch_fulgrim",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_cha_hq_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_cha_cultist",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_rise_rifles",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_lord_khorne",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_lord_nurgle",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_lord_slaanesh",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_rise_tzeentch",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_lord_undivided",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_slave",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_possess_bloodthirster",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_possess_guo",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_possess_keeper",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_summon_gate",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_eye_of_warp",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_worship_khorne",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_worship_slaanesh",
+        "template": "unit_imp_guardsman_lasgun_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_cha_hq_super_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_cha_world_end",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_superweapon_storm",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_ritual_sacrifice",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_ritual_sacrifice_prince",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_ritual_confusion_prince",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_ritual_confusion",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_ritual_eye_prince",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_ritual_eye",
+        "template": "unit_imp_guardsman_lasgun_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_cha_machine_pit_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_cha_baneblade",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_brass_scorpion",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_deathwheel",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_defiler",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_dreadnought",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_rise_butcher",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_hell_talon",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_landraider",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_predator",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_rhino",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_thunderhawk",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_vindicator",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_smoke_launchers",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_smoke_launchers_lr",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_titan_banelord",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_knight_myrmidon",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_cha_sacrificial_circle_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_cha_marine_icon_bearer",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_psyker",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_sorcerer",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_ascend_daemon_prince",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_catastrophic_power",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_catastrophic_power_prince",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_doombolt",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_doombolt_prince",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_doombolt_psyker",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_meteors",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_corruption",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_corruption_prince",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_bolt_of_change",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_bolt_of_change_improved",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_bolt_of_change_greater",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_chains_of_torment",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_chains_of_torment_prince",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_commander_bomb",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_summon_shrine",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_summon_shrine_prince",
+        "template": "unit_imp_guardsman_lasgun_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_cha_temple_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_cha_havoc_marine",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_marine_bike",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_marine",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_noise_marine",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_plague_marine",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_rubric_marine",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_khorne_berserker",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_lord",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_lord_terminator",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_raptor",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_renegades",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_terminator_khorne",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_terminator",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_warp_time",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_daemon_strength",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_grand_lord",
+        "template": "unit_imp_guardsman_lasgun_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_cha_warpforge_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_cha_havoc_marine",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_marine_bike",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_rise_blightguard",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_rise_ecstatic_guard",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_rise_coven_guard",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_marine",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_noise_marine",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_plague_marine",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_rubric_marine",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_dreadnought",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_rise_dreadnought",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_khorne_berserker",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_assaultpod",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_cha_rise_leviathan",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_rise_red_leviathan",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_siege_howitzer",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_cha_warpgate_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_cha_heldrake",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_cha_spawn_hell_talon",
+        "template": "unit_imp_guardsman_lasgun_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_dae_daemon_pit_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_dae_blight_drones",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_dae_bloodthirster",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_dae_daemon_prince_khorne",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_daemon_prince_nurgle",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_daemon_prince_slaanesh",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_daemon_prince_tzeentch",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_defiler_khorne",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_dae_defiler_nurgle",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_dae_defiler_slaanesh",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_dae_defiler_tzeentch",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_dae_guo",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_dae_jugg",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_keeper_of_secrets",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_dae_lord_of_change",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_dae_soul_grinder",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_dae_warp_spawn",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_warp_storm_spawn",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_wall_of_fire_tzeentch",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_spawn_nurglings",
+        "template": "unit_imp_guardsman_lasgun_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_dae_doom_gateway_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_dae_greater_brass_scorpion",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_dae_hell_drake",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_dae_primarch_angron",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_dae_spawn_angron_bloodthirster",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_angron_catastrophic_powers",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_angron_daemonic_shroud",
+        "template": "unit_imp_guardsman_lasgun_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_dae_doom_pit_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_dae_exterminator",
+        "template": "unit_imp_guardsman_lasgun_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_dae_hq_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_dae_fury",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_dae_khorne_herald",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_lord",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_lost_soul",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_nurgle_herald",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_slaanesh_herald",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_tzeentch_herald",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_consecrate_khorne",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_consecrate_nurgle",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_consecrate_slaanesh",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_consecrate_tzeentch",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_great_transformation",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_rift_summon",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_rift_lord",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_rift_hellspawn",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_rift_release",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_warp_storm",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_wall_of_fire_lord",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_wall_of_fire_prince",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_hellmouth",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_doom",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_plane_shift",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_gaze_of_murder",
+        "template": "unit_imp_guardsman_lasgun_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_dae_maledictum_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_dae_hell_spawn",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_wall_of_fire",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_doom_blast",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_superweapon_storm",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_spawn_furies",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_maledictum_protection",
+        "template": "unit_imp_guardsman_lasgun_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_dae_sacrificial_circle_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_dae_bloodletters",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_blue_horror",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_daemonettes",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_daemonettes_greater",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_fiends",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_flamers",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_flesh_hound",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_horblu",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_nurgling",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_pink_horror",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_pink_horror_minions",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_plague_bearers",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_screamers",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_dae_warp_portal_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_dae_bloodletters",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_blue_horror",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_daemonettes",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_daemonettes_greater",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_fiends",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_flamers",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_flesh_hound",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_horblu",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_nurgling",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_pink_horror",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_pink_horror_minions",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_plague_bearers",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_dae_screamers",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      }
+    ]
+  }
+]

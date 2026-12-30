@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "astra-field-hq",
+  "name": "Astra Field HQ",
+  "version": "1.8.0",
+  "ops": [
+    {
+      "op": "setText",
+      "texts": {
+        "bdg_astrafieldhq_spm_name": "Astra Field HQ",
+        "bdg_astrafieldhq_spm_description": "Recruits lasgun Guardsmen, Multilaser Sentinels, Rogal Dorn tanks and LT Danks.",
+        "bdg_astrafieldhq_adm_name": "Astra Field HQ",
+        "bdg_astrafieldhq_adm_description": "Recruits lasgun Guardsmen, Multilaser Sentinels, Rogal Dorn tanks and LT Danks.",
+        "bdg_astrafieldhq_spm_role": "Production",
+        "bdg_astrafieldhq_adm_role": "Production"
+      }
+    },
+    {
+      "op": "cloneStructure",
+      "structure": "bdg_astrafieldhq_spm",
+      "template": "bdg_imp_production1_s1",
+      "faction": "SpaceMarine"
+    },
+    {
+      "op": "addConstructionOption",
+      "faction": "SpaceMarine",
+      "structure": "bdg_astrafieldhq_spm",
+      "template": "bdg_spm_production1_s1",
+      "requirements": "None",
+      "cost": {
+        "Requisition": 200,
+        "Power": 0
+      }
+    },
+    {
+      "op": "cloneStructure",
+      "structure": "bdg_astrafieldhq_adm",
+      "template": "bdg_imp_production1_s1",
+      "faction": "AdeptusMechanicus"
+    },
+    {
+      "op": "addConstructionOption",
+      "faction": "AdeptusMechanicus",
+      "structure": "bdg_astrafieldhq_adm",
+      "template": "bdg_spm_production1_s1",
+      "requirements": "None",
+      "cost": {
+        "Requisition": 200,
+        "Power": 0
+      }
+    },
+    {
+      "op": "addConstructionOption",
+      "faction": "SpaceMarine",
+      "structure": "bdg_imp_ordnance_bombast_s1",
+      "template": "bdg_spm_production1_s1",
+      "requirements": "None",
+      "cost": {
+        "Power": 0,
+        "Requisition": 200
+      }
+    },
+    {
+      "op": "addConstructionOption",
+      "faction": "AdeptusMechanicus",
+      "structure": "bdg_imp_ordnance_bombast_s1",
+      "template": "bdg_spm_production1_s1",
+      "requirements": "None",
+      "cost": {
+        "Power": 0,
+        "Requisition": 200
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "aia-chaos",
+  "name": "Chaos Undivided",
+  "revision": "1.0.0-chaos.23-vandea.1.legion.7",
+  "builds": [
+    "7037.119288",
+    "7087.119646",
+    "7153.120364"
+  ],
+  "dependencies": [
+    "addFaction",
+    "aiProfile",
+    "cloneBalance",
+    "cloneResearch",
+    "cloneUnit",
+    "constructionRequirements",
+    "groundExitFrom",
+    "setPointInfrastructure",
+    "setRecruits",
+    "setResearch",
+    "setSquadWargear",
+    "setUnitMesh",
+    "setUnitVisual",
+    "setUnitWeapons",
+    "structureUpgradeSlots",
+    "startingUnits",
+    "setUnitAppearance"
+  ],
+  "ops": 918,
+  "units": 178,
+  "structures": 37,
+  "recruits": 162,
+  "construction": 27,
+  "research": 168,
+  "definition": {
+    "path": "AIA/GameAssets/plugins/DoW4.ModKit.Packs/ChaosDaemonsUA/aia-chaos.modkit.json",
+    "archive": "AIA-Units-Chaos-01.zip",
+    "bytes": 650350,
+    "sha256": "39cb726bb9beab28888ba5faea0671a816f9ea559cc46a0bb2168ff302f4a9e2"
+  },
+  "scope": "ModKit definitions and explicit menu entries. Recruitment prerequisites and runtime helpers still apply.",
+  "modkit": ">=0.5.0",
+  "portraits": 215,
+  "factionId": 6,
+  "schemes": "Chaos chapter selection and custom painter values",
+  "helpers": [
+    "AIA.Chaos",
+    "DoW4UAPort"
+  ],
+  "dataFiles": [
+    "AIA-Units-Chaos-01.zip",
+    "AIA-Units-Chaos-02.zip",
+    "AIA-Units-Legion-01.zip"
+  ]
+}

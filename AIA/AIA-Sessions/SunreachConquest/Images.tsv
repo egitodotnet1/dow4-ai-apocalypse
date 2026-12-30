@@ -1,0 +1,4 @@
+Image	Module	Width	Height	SHA256
+Images/Guard.png	Host/Colours.cs	512	512	9b0b5113f382d189f79e711c4eb0040b1248277b4e224b183beb4c79f5a64d13
+Images/Ork.png	Host/Colours.cs	512	512	522fed234c4ceb279635d05bb4aefc4ab90ca73ae8601882de6370acae847157
+Images/Regalia.png	Infantry/Unity/Regalia.cs	2048	896	e5a18f72ec434ec838390d2f6a1d3e750d8c2d1fbea2ec39aedd1577d3aaab65

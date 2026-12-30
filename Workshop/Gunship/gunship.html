@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@HASH@'; style-src 'unsafe-inline'; img-src data: blob:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Chaos Thunderhawk · AI Apocalypse</title>
+<style>
+:root{color-scheme:dark;--accent:#edc475;--line:#383738;--muted:#b9b8b3;--panel:#1b1c1e}
+*{box-sizing:border-box}body{margin:0;background:#121416;color:#f2efe9;font:15px/1.5 "Segoe UI",Arial,sans-serif}
+header,footer,main{max-width:1600px;margin:auto;padding:0 clamp(14px,3vw,50px)}
+header,.tools,.variants,.line,.bottom,button,.tag,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-block:23px}.brand,.meta,.mode,small,.tag{font:12px/1.4 Consolas,monospace;text-transform:uppercase;letter-spacing:.08em}
+.brand{display:flex;align-items:center;gap:12px;letter-spacing:.14em;color:#e6e1d7;font-weight:700;font-size:14px}
+.brand svg{width:37px;fill:var(--accent)}.meta,small{color:var(--muted)}.mode,.tag{color:var(--accent)}
+h1{margin:0 0 4px;font-weight:590;letter-spacing:-.035em;font-size:clamp(27px,3.8vw,52px);line-height:1.07}
+h2{margin:0;font-size:23px;letter-spacing:-.02em;font-weight:530}
+button,select{font:inherit;cursor:pointer;border:1px solid #474547;border-radius:5px;color:#ede9df;background:#212327;padding:9px 13px}
+button:hover,select:hover{border-color:#88857d}button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:#2b2926}
+button:focus-visible,select:focus-visible,canvas:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 304px;gap:16px}
+.panel,.view{border-radius:7px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.view{display:flex;flex-direction:column}
+#stage{position:relative;isolation:isolate;min-height:clamp(490px,62vh,910px);flex:1;background:radial-gradient(ellipse at 52% 50%,#505457,#343a40 45%,#1b2227 85%)}
+#stage::before{position:absolute;inset:0;content:"";background-size:50px 50px;background-image:linear-gradient(#a7b4c20a 1px,transparent 1px),linear-gradient(90deg,#a7b4c20a 1px,transparent 1px);mask-image:linear-gradient(to top,black 15%,transparent 92%)}
+#stage::after{position:absolute;left:20%;right:20%;bottom:6%;height:12%;content:"";background:radial-gradient(ellipse,#10151bbf,transparent 65%);filter:blur(8px);z-index:-1}
+canvas{display:block;position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}.title,.bottom{position:absolute;pointer-events:none;left:26px;right:26px}.title{top:25px}
+#name{font-weight:450;font-size:21px;color:#ecd6a4;margin-top:5px}
+.bottom{bottom:19px}.bottom button{background:#181c21d9;font-size:13px;pointer-events:auto}
+.tools{border-top:1px solid var(--line);padding:16px 21px}.variants{gap:7px}
+.panel{padding:20px 18px}.panel p,footer p{font-size:14px;color:#bbbdbd;margin:9px 0 15px}
+#choices{display:grid;gap:5px;margin:16px 0 20px}
+#choices button{padding:11px 12px;text-align:left;background:transparent;border-color:transparent;font-size:15px}
+#choices button[aria-pressed=true]{background:#312c24;border:1px solid #ac9058}
+#choices button:hover{background:#2a2d31}
+#choices button[aria-pressed=true]:hover{background:#35312b}
+.chips{display:flex;gap:4px}.chips i{display:inline-block;width:17px;height:17px;background:#fff;border:1px solid #ffffff42;border-radius:3px}
+#proof{border-top:1px solid var(--line);padding-top:15px}
+#proof p{line-height:1.45;padding:0;margin-bottom:0}
+#proof .tag{justify-content:flex-start;color:#94d8b8}
+#proof .tag::before{width:7px;height:7px;border:1px solid currentColor;border-radius:100%;content:""}
+#proof.bad .tag{color:#fa9483}
+#source{white-space:nowrap}#scope{max-width:86ch}footer{align-items:flex-start;padding-block:10px;gap:25px}
+footer p{font-size:13px}footer p:last-child{text-align:right}
+#alert{position:absolute;left:0;right:0;top:45%;padding:12px 20px;background:#201c1b;color:#f5c599;text-align:center}
+[hidden]{display:none!important}
+@media(max-width:995px){main{grid-template-columns:minmax(0,1fr) 258px;gap:9px}#choices button{padding:9px 5px;font-size:14px}.panel{padding:16px 12px}.tools{flex-wrap:wrap;padding:13px}.bottom,.title{left:16px;right:16px}.chips i{height:15px;width:15px}.mode,small{font-size:10px}.variants{flex-wrap:wrap}}
+@media(max-width:750px){header{padding-block:14px}.brand{font-size:11px;gap:8px}.brand svg{width:29px}.meta{font-size:10px}.meta span{display:none}main{display:block}#stage{min-height:clamp(350px,54vh,530px)}.title{top:17px}.panel{margin-top:12px}.tools{gap:10px}.variants button,.tools select,.tools button{font-size:13px;padding:8px 10px}#choices{grid-template-columns:1fr 1fr}.bottom{bottom:13px}#name{font-size:18px}#choices button{flex-direction:column;align-items:flex-start;gap:6px;padding:9px 10px;background:#222529}footer{display:block}footer p:last-child{text-align:left}.bottom small{max-width:45%}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 50 32" aria-hidden="true"><path d="M1 27 14 3h5l-3 6-10 18zm10 0L24 3h3l13 24h-6l-9-17-9 17zm11 0 3-6 3 6zm10-24h5l13 24h-5z"/></svg>AI Apocalypse</div>
+<div class="meta"><span>Workshop &nbsp; / &nbsp; </span>Aircraft paint</div>
+</header>
+<main>
+<section class="view" aria-label="3D gunship">
+<div id="stage">
+<canvas id="craft" tabindex="0" aria-label="Drag to rotate the gunship, scroll to zoom, or use arrow keys"></canvas>
+<div class="title"><div class="mode">Chaos · Machine Pit</div><h1>Thunderhawk</h1><div id="name">Loading model</div></div>
+<div class="bottom"><small id="joints">20,825 triangles</small><div class="variants"><button id="orbit" aria-pressed="false">Orbit</button><button id="reset">Reset</button></div></div>
+<div id="alert" hidden></div>
+</div>
+<div class="tools">
+<div class="variants" aria-label="Texture version"><button id="v104" aria-pressed="false">0.8.104</button><button id="v105" aria-pressed="true">0.8.105</button></div>
+<select id="mesh" aria-label="Mesh variant"><option value="1">Legion rig</option><option value="0">ModKit base</option></select>
+<button id="source" aria-pressed="false">Original texture</button>
+</div>
+</section>
+<aside class="panel">
+<h2>Legion colours</h2>
+<p>Choose a palette. Drag the aircraft to inspect the hull, weapons and trim.</p>
+<div id="choices" aria-label="Choose a legion"></div>
+<div id="proof"><div class="tag" id="status" role="status">Checking paint</div><p id="result"></p></div>
+</aside>
+</main>
+<footer><p id="scope">Offline review of the recruitable gunship. The native HQ delivery uses the game’s army painter and requires a separate match check. The studio lighting and these controls are for review only.</p>
+<p>AI Apocalypse by Demeisen · Gladius by Proxy Studios and Slitherine<br>Palette data by narfman0 · Warhammer 40,000 by Games Workshop</p></footer>
+<script id="metadata" type="application/json">@META@</script>
+@DATA@
+<script>@CODE@</script>
+</body>
+</html>

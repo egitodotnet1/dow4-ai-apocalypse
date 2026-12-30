@@ -1,0 +1,757 @@
+[
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_mx_astartes_annex_s1",
+    "template": "bdg_spm_production2_s1",
+    "requirements": "bdg_am_barracks_s1",
+    "cost": {
+      "Requisition": 350,
+      "Power": 35
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_mx_forge_annex_s1",
+    "template": "bdg_spm_production2_s1",
+    "requirements": "bdg_am_depot_s1",
+    "cost": {
+      "Requisition": 350,
+      "Power": 35
+    }
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_am_hq_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_am_conscripts",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_commissar",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_priest",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_psyker",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_assassin",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_command_squad_colonel",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_commander_squad",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_stormtrooper",
+        "template": "unit_imp_guardsman_shocktroop-lasgun"
+      }
+    ],
+    "showScenarioHidden": true
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_barracks_s1",
+    "template": "bdg_spm_production1_s1",
+    "requirements": "none",
+    "cost": {
+      "Requisition": 150,
+      "Power": 0
+    }
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_am_barracks_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_am_guardsmen",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_guardsmen_specialweapons",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_commissar_cadet",
+        "template": "unit_imp_guardsman_shocktroop-lasgun"
+      },
+      {
+        "unit": "unit_am_heavy_weapons_team_squad",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_commander",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_command_squad_advance_sp",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_heavy_weapons_team_support_squad",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_kasrkin",
+        "template": "unit_imp_guardsman_shocktroop-lasgun"
+      },
+      {
+        "unit": "unit_am_ogryns",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_officer_squad",
+        "template": "unit_imp_guardsman_lasgun_default"
+      },
+      {
+        "unit": "unit_am_officer_support_squad",
+        "template": "unit_imp_guardsman_lasgun_default"
+      }
+    ],
+    "showScenarioHidden": true
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_depot_s1",
+    "template": "bdg_spm_production2_s1",
+    "requirements": "bdg_am_barracks_s1",
+    "cost": {
+      "Requisition": 265,
+      "Power": 25
+    }
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_am_depot_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_am_chimera",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_chimera_kronus",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_hellhound",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_sentinel",
+        "template": "unit_imp_sentinel_multilas_default"
+      },
+      {
+        "unit": "unit_am_griffon_mortar",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_hydra_aa_tank",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_basilisk",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_laser_destroyer",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_lemanruss",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_lemanruss_vanquisher_command",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      }
+    ],
+    "showScenarioHidden": true
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_armored_command_s1",
+    "template": "bdg_spm_production2_s1",
+    "requirements": "bdg_am_relay_s1",
+    "cost": {
+      "Requisition": 340,
+      "Power": 35
+    }
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_am_armored_command_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_am_lemanruss_punisher",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_lemanruss_exterminator",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_lemanruss_conqueror",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_lemanruss_vanquisher",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_lemanruss_eradicator",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_lemanruss_demolisher",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_lemanruss_inferno",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_lemanruss_annihilator",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_lemanruss_executioner",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      }
+    ],
+    "showScenarioHidden": true
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_mars_pattern_s1",
+    "template": "bdg_spm_production2_s1",
+    "requirements": "bdg_am_armored_command_s1",
+    "cost": {
+      "Requisition": 400,
+      "Power": 40
+    }
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_am_mars_pattern_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_am_baneblade",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_stormblade",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_shadowsword",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_stormsword",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_stormhammer",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_stormlord",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_firesword",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_knight_castellan",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_titan_warhound",
+        "template": "unit_imp_rogaldorntank_oppressor_default",
+        "cost": {
+          "Requisition": 2500,
+          "Power": 600
+        },
+        "buildTime": 120
+      },
+      {
+        "unit": "unit_am_titan_reaver",
+        "template": "unit_imp_rogaldorntank_oppressor_default",
+        "cost": {
+          "Requisition": 3600,
+          "Power": 900
+        },
+        "buildTime": 160
+      },
+      {
+        "unit": "unit_am_titan_warlord",
+        "template": "unit_imp_rogaldorntank_oppressor_default",
+        "cost": {
+          "Requisition": 5000,
+          "Power": 1300
+        },
+        "buildTime": 200
+      },
+      {
+        "unit": "unit_am_titan_lucius",
+        "template": "unit_imp_rogaldorntank_oppressor_default",
+        "cost": {
+          "Requisition": 5000,
+          "Power": 1300
+        },
+        "buildTime": 200
+      },
+      {
+        "unit": "unit_am_titan_sinister",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_titan_warmaster",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_titan_bellum",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      }
+    ],
+    "showScenarioHidden": true
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_industry_s1",
+    "template": "bdg_spm_production2_s1",
+    "requirements": "bdg_am_depot_s1",
+    "cost": {
+      "Requisition": 225,
+      "Power": 44
+    }
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_am_industry_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_am_taurox",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      }
+    ],
+    "showScenarioHidden": true
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_armory_s1",
+    "template": "bdg_spm_researchcenter_s1",
+    "requirements": "none",
+    "cost": {
+      "Requisition": 110,
+      "Power": 8
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_relay_s1",
+    "template": "bdg_spm_redeployment_s1",
+    "requirements": "bdg_am_depot_s1",
+    "cost": {
+      "Requisition": 145,
+      "Power": 15
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_turretsmall_s1",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "requirements": "none",
+    "cost": {
+      "Requisition": 230,
+      "Power": 20
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_turretlarge_s1",
+    "template": "bdg_spm_turretlarge_base_s1",
+    "requirements": "none",
+    "cost": {
+      "Requisition": 400,
+      "Power": 40
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_earthshaker_s1",
+    "template": "bdg_spm_turretlarge_base_s1",
+    "requirements": "bdg_am_relay_s1"
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_am_relay_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_am_marauder",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_marauder_vigilant",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_valkyrie_transport",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_vulture",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_thunderbolt",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_valkyrie_gunship",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      }
+    ],
+    "showScenarioHidden": true
+  },
+  {
+    "op": "setConstruction",
+    "structure": "bdg_am_barracks_s1",
+    "marker": {
+      "maxPoints": 4,
+      "autoRate": 1
+    },
+    "site": {
+      "maxPoints": 16.75,
+      "autoRate": 1
+    }
+  },
+  {
+    "op": "setConstruction",
+    "structure": "bdg_am_depot_s1",
+    "marker": {
+      "maxPoints": 4,
+      "autoRate": 1
+    },
+    "site": {
+      "maxPoints": 21.0,
+      "autoRate": 1
+    }
+  },
+  {
+    "op": "setConstruction",
+    "structure": "bdg_am_armored_command_s1",
+    "marker": {
+      "maxPoints": 4,
+      "autoRate": 1
+    },
+    "site": {
+      "maxPoints": 21.0,
+      "autoRate": 1
+    }
+  },
+  {
+    "op": "setConstruction",
+    "structure": "bdg_am_mx_astartes_annex_s1",
+    "marker": {
+      "maxPoints": 4,
+      "autoRate": 1
+    },
+    "site": {
+      "maxPoints": 21.0,
+      "autoRate": 1
+    }
+  },
+  {
+    "op": "setConstruction",
+    "structure": "bdg_am_mx_forge_annex_s1",
+    "marker": {
+      "maxPoints": 4,
+      "autoRate": 1
+    },
+    "site": {
+      "maxPoints": 21.0,
+      "autoRate": 1
+    }
+  },
+  {
+    "op": "setConstruction",
+    "structure": "bdg_am_mars_pattern_s1",
+    "marker": {
+      "maxPoints": 4,
+      "autoRate": 1
+    },
+    "site": {
+      "maxPoints": 23.5,
+      "autoRate": 1
+    }
+  },
+  {
+    "op": "setConstruction",
+    "structure": "bdg_am_industry_s1",
+    "marker": {
+      "maxPoints": 4,
+      "autoRate": 1
+    },
+    "site": {
+      "maxPoints": 23.5,
+      "autoRate": 1
+    }
+  },
+  {
+    "op": "setConstruction",
+    "structure": "bdg_am_armory_s1",
+    "marker": {
+      "maxPoints": 4,
+      "autoRate": 1
+    },
+    "site": {
+      "maxPoints": 18.5,
+      "autoRate": 1
+    }
+  },
+  {
+    "op": "setConstruction",
+    "structure": "bdg_am_relay_s1",
+    "marker": {
+      "maxPoints": 4,
+      "autoRate": 1
+    },
+    "site": {
+      "maxPoints": 17.25,
+      "autoRate": 1
+    }
+  },
+  {
+    "op": "setConstruction",
+    "structure": "bdg_am_turretsmall_s1",
+    "marker": {
+      "maxPoints": 2,
+      "autoRate": 1
+    },
+    "site": {
+      "maxPoints": 14.25,
+      "autoRate": 1
+    }
+  },
+  {
+    "op": "setConstruction",
+    "structure": "bdg_am_turretlarge_s1",
+    "marker": {
+      "maxPoints": 2,
+      "autoRate": 1
+    },
+    "site": {
+      "maxPoints": 16.75,
+      "autoRate": 1
+    }
+  },
+  {
+    "op": "setConstruction",
+    "structure": "bdg_am_earthshaker_s1",
+    "marker": {
+      "maxPoints": 2,
+      "autoRate": 1
+    },
+    "site": {
+      "maxPoints": 19.0,
+      "autoRate": 1
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_basilisk_magnus_s1",
+    "template": "bdg_spm_turretlarge_base_s1",
+    "requirements": "bdg_am_mars_pattern_s1",
+    "cost": {
+      "Requisition": 1200,
+      "Power": 600
+    }
+  },
+  {
+    "op": "setConstruction",
+    "structure": "bdg_am_basilisk_magnus_s1",
+    "marker": {
+      "maxPoints": 2,
+      "autoRate": 1
+    },
+    "site": {
+      "maxPoints": 60,
+      "autoRate": 1
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_wall_s1",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "requirements": "none",
+    "cost": {
+      "Requisition": 230
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_wall_fortified_s1",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "requirements": "bdg_am_armored_command_s1",
+    "cost": {
+      "Requisition": 480
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_tanktrap_s1",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "requirements": "none",
+    "cost": {
+      "Requisition": 50
+    }
+  },
+  {
+    "op": "addConstructionOption",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_hbturret_s1",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "requirements": "none",
+    "cost": {
+      "Requisition": 90,
+      "Power": 30
+    }
+  },
+  {
+    "op": "setConstruction",
+    "structure": "bdg_am_hbturret_s1",
+    "marker": {
+      "maxPoints": 2,
+      "autoRate": 1
+    },
+    "site": {
+      "maxPoints": 12.0,
+      "autoRate": 1
+    }
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_am_mx_astartes_annex_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_am_mx_intercessors",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_assault_intercessors",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_eliminators",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_bladeguard",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_terminators",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_eradicators",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_redemptor",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_gladiator_reaper",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_repulsor_executioner",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      }
+    ]
+  },
+  {
+    "op": "setRecruits",
+    "structure": "bdg_am_mx_forge_annex_s1",
+    "donor": "bdg_imp_production1_s1",
+    "recruits": [
+      {
+        "unit": "unit_am_mx_skitarii_rangers",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_skitarii_vanguard",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_sicarians",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_ironstrider",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_kataphron_breachers",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_kataphron_destroyers",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_electro_priests",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_kastelan",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_onager_dunecrawler",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      },
+      {
+        "unit": "unit_am_mx_skorpius",
+        "template": "unit_imp_rogaldorntank_oppressor_default"
+      }
+    ],
+    "showScenarioHidden": true
+  }
+]

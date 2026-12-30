@@ -1,0 +1,16 @@
+Profile	Assembly	Sources	Resources	Warnings	SHA256	Origin	SDKProject
+chaos-crown	AIA.Chaos.dll	153	1	0	38efe032c8e61d558d0d17e3064cc3d548b5782142ff809ae504cfaf280c20e5	historical binary match	
+vandea-map	DoW4AIAMap.dll	50	2	0	6c1926ea42c3a405b1fd5c8085f7c5772b6a0e15de60dadb9b86ee292d3b3aa2	historical binary match	
+vandea-terrain	DoW4AIATerrain.dll	31	2	0	f1d108e63ccf916aeb02e06cfd1b3f6847931b4718afff3d99647359e1271c87	historical binary match	
+chaos-undivided	AIA.Chaos.dll	163	1	0	d64a2b3b189179ad8359e54cbd3483cd83bdbc6b6357f73d2f9e1fe459ed8a2d	historical binary match	
+chaos-legion	AIA.Chaos.dll	147	1	0	b0d471de23e6a176e4e67bdd3e8e67bdeab2b1b2283a7e999b1b5ebd2cfbe53c	historical binary match	
+chaos-front	AIA.Chaos.dll	112	1	0	66c17b426648b08d071585d71a40bdf551261a824a4a80dda4168e0bf368f83e	historical binary match	
+front-map	DoW4AIAMap.dll	35	1	0	c6dd0cfddb29afc4b9b63f72d5c60eca6faeacc5488d4e41f83e5cdd20e9fcfd	historical binary match	
+front-terrain	DoW4AIATerrain.dll	29	2	0	63ea53a9ccf44b54ef247ebb0b758b847cf4c4809c630bee30431479ea1be545	historical binary match	
+classic-map	DoW4AIAMap.dll	1	1	2	5ec74deeaa35f25fd53aa78116336287ecfbf2657ce05f672e8b8f34b9be15c1	fresh workshop reference	AIA/DoW4-AIAMap/DoW4AIAMap.csproj
+classic-terrain	DoW4AIATerrain.dll	1	1	1	4affe9a2a0b4841f01aa1353d51ea7e10965c88a5a61eea3a47a43da3532aa33	fresh workshop reference	AIA/DoW4-AIATerrain/DoW4AIATerrain.csproj
+titan-fit	AIATitans.dll	9	1	0	10f49d2c8f6a1d7f312def795270bccb1af0db9d519922b36241ddd2ce61a157	fresh workshop reference	AIA/DoW4-AIATitans-tfx1b/AIATitans.csproj
+titan-colours	DoW4TitanColours.dll	1	1	0	e48a150e99d2b00569afe218b99d201574df203e4c1df1f5027e69e6c4b52b8e	fresh workshop reference	AIA/DoW4-TitanColours/DoW4TitanColours.csproj
+titan-fixes	DoW4TitanFixes.dll	1	1	0	beedcc866e0ab1f288288566a78b9251501e9db734069f39393638feef0cf248	fresh workshop reference	AIA/DoW4-TitanFixes/DoW4TitanFixes.csproj
+titan-walk	DoW4TitanWalk.dll	1	1	0	c9a1628f3608515b46134690ee443ba1771326edb35643697b04f7090fccdcac	fresh workshop reference	AIA/DoW4-TitanWalk/DoW4TitanWalk.csproj
+titan-warm	DoW4TitanWarm.dll	1	1	0	90b1ddfaa41ea70a6a8dcc5fd73fe080e8521bdb9197c69f43c7fa7401922a92	fresh workshop reference	AIA/DoW4-TitanWarm/DoW4TitanWarm.csproj

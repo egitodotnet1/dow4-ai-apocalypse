@@ -1,0 +1,39 @@
+[
+  {
+    "name": "Guard",
+    "title": "Guard · converted unit voices and effects",
+    "archive": "AIA-Audio-Guard-01.zip",
+    "download": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Audio-Guard-01.zip",
+    "index": {
+      "audio": "AIA/GameAssets/aiaguardaudio/guard.pcm",
+      "bankHash": "168c5c04f045aa814c2e659b215f4eb12d22dd585590a3fa6830bf85990ff027",
+      "bytes": 359795488,
+      "route": "AIA/GameAssets/aiaguardaudio/events.tsv",
+      "routeHash": "512cd91318887653592e96c9108accb67e7eb7aa3689a8b9eda0fdfe9ab3da5b",
+      "clips": "Workshop/Audio/Guard/Clips.tsv",
+      "clipHash": "8b2c9966e8f7a5935477a80b0e90a3df4c537ac24269826523eeec46a54c4adf",
+      "roles": "Workshop/Audio/Guard/Events.tsv",
+      "roleHash": "b4c91ea96f23d9cdec5437db1c2f22016a66a0c84e1ac2c38dbca68e305a82d0"
+    },
+    "unitIDs": 82,
+    "events": 1999,
+    "assignments": 8513,
+    "samples": 1467,
+    "seconds": 3360.227,
+    "sources": {
+      "DXP2": 791,
+      "DXP2+UA": 30,
+      "Dominus": 13,
+      "UA": 596,
+      "W40k": 37
+    },
+    "format": "signed 16-bit little-endian PCM",
+    "rate": [
+      44100
+    ],
+    "channels": [
+      1,
+      2
+    ]
+  }
+]

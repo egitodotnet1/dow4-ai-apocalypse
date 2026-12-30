@@ -1,0 +1,297 @@
+{
+  "profiles": [
+    {
+      "name": "Black Legion",
+      "key": "blacklegion",
+      "values": [
+        2763306,
+        2763306,
+        13671237
+      ],
+      "cases": [
+        {
+          "edition": 0,
+          "profile": "blacklegion",
+          "pixels": 1048576,
+          "sha256": "e0882ddcba99b2fc3c0e3edb2624bf5db19b84ac3a08d694b3f326f7348c8f33",
+          "changed": 509808,
+          "opaqueChanged": 509808,
+          "alphaChanged": 0
+        },
+        {
+          "edition": 1,
+          "profile": "blacklegion",
+          "pixels": 1048576,
+          "sha256": "21d2a2344131b1f99aeeb99f5031d8e9c1b5e61aea28ea8afea0d5b8832bf357",
+          "changed": 491334,
+          "opaqueChanged": 491334,
+          "alphaChanged": 0
+        }
+      ]
+    },
+    {
+      "name": "Alpha Legion",
+      "key": "alphalegion",
+      "values": [
+        7982,
+        149108,
+        12434877
+      ],
+      "cases": [
+        {
+          "edition": 0,
+          "profile": "alphalegion",
+          "pixels": 1048576,
+          "sha256": "5f2816a3e26fb6b4fcd83807a7cdcb7e23bb1d05c69b4910db0e95b9277e8c2f",
+          "changed": 623444,
+          "opaqueChanged": 623444,
+          "alphaChanged": 0
+        },
+        {
+          "edition": 1,
+          "profile": "alphalegion",
+          "pixels": 1048576,
+          "sha256": "51640f0d2fe8cea58f2ed7751712527122f8cdbd74b7b7b20c41da3a2518d0ac",
+          "changed": 494764,
+          "opaqueChanged": 494764,
+          "alphaChanged": 0
+        }
+      ]
+    },
+    {
+      "name": "Death Guard",
+      "key": "deathguard",
+      "values": [
+        7898220,
+        7898220,
+        12040119
+      ],
+      "cases": [
+        {
+          "edition": 0,
+          "profile": "deathguard",
+          "pixels": 1048576,
+          "sha256": "78546b7dfb4eec6df957feabdd7d0e06f2c3eca8c14c222bc9d5294c04f0e1e2",
+          "changed": 623444,
+          "opaqueChanged": 623444,
+          "alphaChanged": 0
+        },
+        {
+          "edition": 1,
+          "profile": "deathguard",
+          "pixels": 1048576,
+          "sha256": "d5715f4dcca21e4844964db73830d035f40b02f27d1755ffa1a2444d8f9f2225",
+          "changed": 494764,
+          "opaqueChanged": 494764,
+          "alphaChanged": 0
+        }
+      ]
+    },
+    {
+      "name": "Emperor’s Children",
+      "key": "emperorschildren",
+      "values": [
+        2171169,
+        15956918,
+        4276545
+      ],
+      "cases": [
+        {
+          "edition": 0,
+          "profile": "emperorschildren",
+          "pixels": 1048576,
+          "sha256": "026b0c498a5edeab516c5eb4d30606db2409d3bd169d3e9ed13093daae7f106d",
+          "changed": 623444,
+          "opaqueChanged": 623444,
+          "alphaChanged": 0
+        },
+        {
+          "edition": 1,
+          "profile": "emperorschildren",
+          "pixels": 1048576,
+          "sha256": "a0a965db8814ecc6d94c3c4f1c0f3122da94694475b66ae4a8384eb8acb0447a",
+          "changed": 494764,
+          "opaqueChanged": 494764,
+          "alphaChanged": 0
+        }
+      ]
+    },
+    {
+      "name": "Iron Warriors",
+      "key": "ironwarriors",
+      "values": [
+        9276813,
+        3815994,
+        13279287
+      ],
+      "cases": [
+        {
+          "edition": 0,
+          "profile": "ironwarriors",
+          "pixels": 1048576,
+          "sha256": "800b87b8dd86361603ff0ac320fdb516018d0a5760c147903faaba739f1c81cb",
+          "changed": 623444,
+          "opaqueChanged": 623444,
+          "alphaChanged": 0
+        },
+        {
+          "edition": 1,
+          "profile": "ironwarriors",
+          "pixels": 1048576,
+          "sha256": "52cb2d4ec101cc475ff676e3f2d042c249c8d002d75035ed7e9f5af493ec4c22",
+          "changed": 494764,
+          "opaqueChanged": 494764,
+          "alphaChanged": 0
+        }
+      ]
+    },
+    {
+      "name": "Night Lords",
+      "key": "nightlords",
+      "values": [
+        1579588,
+        1579588,
+        12027695
+      ],
+      "cases": [
+        {
+          "edition": 0,
+          "profile": "nightlords",
+          "pixels": 1048576,
+          "sha256": "0f27131af41f5edab026feabaa554c79dc9d928ec37f28f53b3d25d3025464b5",
+          "changed": 623444,
+          "opaqueChanged": 623444,
+          "alphaChanged": 0
+        },
+        {
+          "edition": 1,
+          "profile": "nightlords",
+          "pixels": 1048576,
+          "sha256": "6b58f97c8414ff58c2373a8c217acc1910ceb0fadcd0cc13cd82fe20e399c19f",
+          "changed": 494764,
+          "opaqueChanged": 494764,
+          "alphaChanged": 0
+        }
+      ]
+    },
+    {
+      "name": "Thousand Sons",
+      "key": "thousandsons",
+      "values": [
+        937594,
+        1337484,
+        14593086
+      ],
+      "cases": [
+        {
+          "edition": 0,
+          "profile": "thousandsons",
+          "pixels": 1048576,
+          "sha256": "a926c04db5e34818e5abd6858b604076b0a8ee7d224ceacb7b6a6980455f55e3",
+          "changed": 623444,
+          "opaqueChanged": 623444,
+          "alphaChanged": 0
+        },
+        {
+          "edition": 1,
+          "profile": "thousandsons",
+          "pixels": 1048576,
+          "sha256": "aef4ede25b1c3f4bb8b1e289a8ed507ce89a651f1ec369780bd3161348a88ccb",
+          "changed": 494764,
+          "opaqueChanged": 494764,
+          "alphaChanged": 0
+        }
+      ]
+    },
+    {
+      "name": "Word Bearers",
+      "key": "wordbearers",
+      "values": [
+        8002076,
+        8002076,
+        13684944
+      ],
+      "cases": [
+        {
+          "edition": 0,
+          "profile": "wordbearers",
+          "pixels": 1048576,
+          "sha256": "6b317593383485110a507eeadd35501f086de794c4a9c6055542db1d69cbb101",
+          "changed": 623444,
+          "opaqueChanged": 623444,
+          "alphaChanged": 0
+        },
+        {
+          "edition": 1,
+          "profile": "wordbearers",
+          "pixels": 1048576,
+          "sha256": "139b734483cf008eb045a197404a396c2caac0cb1ab3f158aa2c9a8cf8daebec",
+          "changed": 494764,
+          "opaqueChanged": 494764,
+          "alphaChanged": 0
+        }
+      ]
+    },
+    {
+      "name": "World Eaters",
+      "key": "worldeaters",
+      "values": [
+        11141130,
+        11141130,
+        13282607
+      ],
+      "cases": [
+        {
+          "edition": 0,
+          "profile": "worldeaters",
+          "pixels": 1048576,
+          "sha256": "dea15d32c2eee7d48246cb6a3433e1000631bccdf4337d852aec1a230d556def",
+          "changed": 623444,
+          "opaqueChanged": 623444,
+          "alphaChanged": 0
+        },
+        {
+          "edition": 1,
+          "profile": "worldeaters",
+          "pixels": 1048576,
+          "sha256": "78fbcd7fa9c774a697928bb3028ab4daf44eed47ccfcb2cbc9d2508aa6af5c9a",
+          "changed": 494764,
+          "opaqueChanged": 494764,
+          "alphaChanged": 0
+        }
+      ]
+    }
+  ],
+  "mesh": {
+    "vertices": 30209,
+    "triangles": 20825,
+    "uvIdentical": true,
+    "indicesIdentical": true,
+    "pivotDelta": [
+      3.6439901036342654e-07,
+      0.7388314056665523,
+      -0.1843418577974083
+    ],
+    "residualMaximum": 0.002198928405869225,
+    "normalMaximum": 5.960464477539063e-08,
+    "variants": [
+      {
+        "name": "cha_thunderhawk.mkskin",
+        "sha256": "0496dbd6ff02d5142f6ace6a8dacd4f79faec2816eef29613fec79bba33aa817",
+        "joints": 1,
+        "surface": "daab0d345323ab280d25f92b617dda9cb11b8bcca63314a8344999d93004a25d"
+      },
+      {
+        "name": "thunderhawk.mkskin",
+        "sha256": "755201a6e015af1a31d90a2b40f4233eb9d7f0ba6fe0c87fa8c94893040da972",
+        "joints": 49,
+        "surface": "26be82f9564c00a5b63a332258d0ac6df6c0f2c1010ed2b64a0045d7aa83e3e6"
+      }
+    ]
+  },
+  "checks": 423,
+  "source": {
+    "104": "c6787e947c1de97f70df155002d09c2d9c350385aaf5a019f869afffeeff00ce",
+    "105": "ce86d3c054ffaa884d885995081109730123391ee5b2ccc803e8803a7c075371"
+  }
+}

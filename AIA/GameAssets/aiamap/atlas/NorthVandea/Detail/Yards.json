@@ -1,0 +1,241 @@
+{
+  "layers": {
+    "Foundry": {
+      "stats": [
+        [
+          0.053,
+          0.1838,
+          0.2963,
+          0.1757
+        ],
+        [
+          0.1593,
+          0.334,
+          0.3773,
+          0.3238
+        ],
+        [
+          0.508,
+          0.5002,
+          0.5113,
+          0.5001
+        ],
+        [
+          0.6746,
+          0.6607,
+          0.6551,
+          0.6722
+        ],
+        [
+          0.823,
+          0.8013,
+          0.7755,
+          0.8177
+        ]
+      ],
+      "mean": 0.5001466274261475,
+      "spread": 0.09154929220676422,
+      "pitch": 0.05859375,
+      "side": 1024,
+      "sha256": "df989c0a46ac9230c15d0885edefbf0c05fbf7664923578b98b88c0d84a2550b",
+      "mips": 11
+    },
+    "Script": {
+      "stats": [
+        [
+          0.053,
+          0.1162,
+          0.3489,
+          0.1124
+        ],
+        [
+          0.2197,
+          0.3628,
+          0.3723,
+          0.3627
+        ],
+        [
+          0.481,
+          0.5,
+          0.4554,
+          0.5
+        ],
+        [
+          0.6478,
+          0.6371,
+          0.6645,
+          0.6373
+        ],
+        [
+          0.9,
+          0.8866,
+          0.78,
+          0.8843
+        ]
+      ],
+      "mean": 0.4741431176662445,
+      "spread": 0.07470224052667618,
+      "pitch": 0.078125,
+      "side": 2048,
+      "sha256": "e0ff4cdac623c9d1f1f62829c2db82ba4e673ebbe7f897cb4b8e94fd22b3737d",
+      "mips": 12,
+      "compact": "4b779a618028d9a43b096c40ef765a7a80fd922326366a32fbed53eeb2f401f0"
+    },
+    "Grout": {
+      "patch": 79755,
+      "source": "1aefc9f59064600b126f217fc481c0776e54385fe76d4f839ab9131578032b39",
+      "triangles": [
+        586728,
+        38564,
+        636,
+        640,
+        632
+      ],
+      "stats": [
+        [
+          0.0,
+          0.3333,
+          0.0,
+          0.1216
+        ],
+        [
+          0.0,
+          0.3569,
+          0.2118,
+          0.1412
+        ],
+        [
+          0.0,
+          0.9451,
+          0.7137,
+          0.1961
+        ],
+        [
+          0.0863,
+          1.0,
+          0.9804,
+          0.3922
+        ],
+        [
+          0.0863,
+          1.0,
+          1.0,
+          0.5647
+        ]
+      ],
+      "side": 1024,
+      "sha256": "44111195f9ac1346c39ab6c6d530591077829f4944d8ba6b7574887994847d86",
+      "mips": 11
+    }
+  },
+  "terrain": "92d876ef15b791991973b6128da106e1cda6b2cedcb82dec85d46a21565be251",
+  "stamp": "3830a7f1b29d133f80085caf1a8ec8a8910277c7a2a547487e9b51082944e352",
+  "donor": {
+    "pad": {
+      "pak": "common/common.pak",
+      "name": "construction/battlesector/main008_floortiles_metal.dds",
+      "size": [
+        512,
+        512
+      ],
+      "crc": 981228573,
+      "sha256": "dae30a17113f798e5cac9e58d11a63f8f61a9136fae00fef60821da3ccd4c040"
+    },
+    "plain": {
+      "pak": "common/common.pak",
+      "name": "construction/battlesector/concrete_d.dds",
+      "size": [
+        512,
+        512
+      ],
+      "crc": 1154834068,
+      "sha256": "eba4b8be19e74ad795bab81847b020eeeecf9fe1afb8dd2ad4da01859f224fce"
+    },
+    "old": {
+      "pak": "land.pak",
+      "name": "land/40k/Ground/metl_hab_tiles_dest_dif.dds",
+      "size": [
+        512,
+        512
+      ],
+      "crc": 3174381180,
+      "sha256": "431500463adcf7b5e7311ef6ff194b767d48619af1137cdb81e447edf0dd5500"
+    },
+    "patina": {
+      "pak": "common/common.pak",
+      "name": "construction/battlesector/detail_concreteormetal_diffuse_d.dds",
+      "size": [
+        256,
+        256
+      ],
+      "crc": 968658492,
+      "sha256": "8631551546281bb4be4e8a55274df17a3afe54ad885b249a899d95e0755a95a2"
+    },
+    "treads": {
+      "pak": "common/common.pak",
+      "name": "construction/imperium/new_floor_1_steel.dds",
+      "size": [
+        1024,
+        1024
+      ],
+      "crc": 463339437,
+      "sha256": "db1962b340641f66aa99e14ad10a00f2be60e4a7777a52a8a9d3609ac00ebfe5"
+    },
+    "temple": {
+      "pak": "common/common.pak",
+      "name": "landscape/decal/town/floor_ornate_1.dds",
+      "size": [
+        1024,
+        1024
+      ],
+      "crc": 679510284,
+      "sha256": "299d361695ce2a5c1fc5e265b8fcd9d35e4d87868ef47e7c4c4ecb8ec7e2743b"
+    },
+    "sidewalk": {
+      "pak": "common/common.pak",
+      "name": "landscape/decal/town/floor_regular_1.dds",
+      "size": [
+        512,
+        512
+      ],
+      "crc": 3815885074,
+      "sha256": "bf9eec222465c7a66c9b6fc8d5508e5cb0bb1f9a72be1d72458a963a27ba7035"
+    },
+    "bare": {
+      "pak": "land.pak",
+      "name": "land/40k/Concrete/asphalt-1.dds",
+      "size": [
+        512,
+        512
+      ],
+      "crc": 3872406527,
+      "sha256": "1e754bd026d9538430e3e2c0568961d609a863ae45249c4e7e33b787c65389dd"
+    }
+  },
+  "shader": "411d459b60467a1a0b6344dbfb11542d8997217d81154735b185cafd0a99f54a",
+  "ground": "f8008c57b58846e071cc6070c4fa06cf0507a431599be85bce6963495c846971",
+  "display": "Second texture coordinates in physical metres",
+  "assign": "3456e20823aefa5f863fcf4edae831f310a6f02b2fcf515975bafcf7b73d8e3b",
+  "placement": [
+    [
+      970.02355,
+      1440.02355,
+      60
+    ],
+    [
+      1016.02355,
+      1748.02355,
+      160
+    ],
+    [
+      -644.97645,
+      1167.02355,
+      160
+    ],
+    [
+      396.02355,
+      387.02355,
+      160
+    ]
+  ]
+}

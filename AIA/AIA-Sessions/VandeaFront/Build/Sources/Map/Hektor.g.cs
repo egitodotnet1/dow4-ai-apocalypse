@@ -1,0 +1,7 @@
+// Derived from the authenticated private Movario skin.
+namespace NorthVandea;
+internal static class ConvoySheet {
+    internal const int Bytes=49569684;
+    internal const string Digest="9712d5125361652f8de7c4fb333516b0050e426d618b087ae305579bb1d817b2";
+    internal static readonly int[] Original={213510,162540,207735,208829,216221,205638,223423,204311,204102,220143,213933,96026,25967},Counts={56663,46580,44749,45429,74595,105640,66263,49379,80203,41971,83841,50032,25967},Lengths={36394,26248,28494,28202,47743,57860,38054,29495,33925,23345,45406,29503,13524};
+}

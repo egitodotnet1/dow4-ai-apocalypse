@@ -1,0 +1,1812 @@
+{
+  "angron": [
+    {
+      "id": "angron.base",
+      "assets": [],
+      "joints": 99,
+      "mounts": 1,
+      "pieces": 0
+    },
+    {
+      "id": "angron.chosen_sword",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/angron-44507f63c9ecb125bb.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_angron_chosen_sword.pose",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/angron_chosen_sword/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/angron_chosen_sword/edge.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/angron_chosen_sword/edge.normal.png"
+      ],
+      "joints": 99,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "angron.doom_sickle",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/angron-44507f63c9ecb125bb.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_angron_doom_sickle.pose",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/angron_doom_sickle/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/angron_doom_sickle/edge.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/angron_doom_sickle/edge.normal.png"
+      ],
+      "joints": 99,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "angron.fire_sword",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/angron-44507f63c9ecb125bb.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_angron_fire_sword.pose",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/angron_fire_sword/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/angron_fire_sword/edge.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/angron_fire_sword/edge.normal.png"
+      ],
+      "joints": 99,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "angron.void_sword",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/angron-44507f63c9ecb125bb.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_angron_void_sword.pose",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/angron_void_sword/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/angron_void_sword/edge.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/angron_void_sword/edge.normal.png"
+      ],
+      "joints": 99,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "baneblade": [
+    {
+      "id": "baneblade.battery",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bane_las/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bane_bolt/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_plate/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_pest/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bane_havoc/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bane_las/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bane_bolt/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_plate/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_pest/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bane_havoc/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bane_las/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bane_las/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bane_bolt/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bane_bolt/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_plate/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_plate/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_pest/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bane_havoc/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bane_havoc/steel0.hdrpmask.png"
+      ],
+      "joints": 141,
+      "mounts": 16,
+      "pieces": 7
+    }
+  ],
+  "bearer": [
+    {
+      "id": "bearer.base",
+      "assets": [],
+      "joints": 42,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "bike": [
+    {
+      "id": "bike.base",
+      "assets": [],
+      "joints": 27,
+      "mounts": 2,
+      "pieces": 0
+    },
+    {
+      "id": "bike.flamer",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/bike-435ce7d291d31aa587.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/relic_flame/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/relic_flame/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/relic_flame/steel0.normal.png"
+      ],
+      "joints": 27,
+      "mounts": 2,
+      "pieces": 2
+    },
+    {
+      "id": "bike.plasma",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/bike-435ce7d291d31aa587.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/relic_plasma/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/relic_plasma/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/relic_plasma/steel0.normal.png"
+      ],
+      "joints": 27,
+      "mounts": 2,
+      "pieces": 2
+    }
+  ],
+  "bloodletter": [
+    {
+      "id": "bloodletter.base",
+      "assets": [],
+      "joints": 40,
+      "mounts": 0,
+      "pieces": 0
+    }
+  ],
+  "blue": [
+    {
+      "id": "blue.base",
+      "assets": [],
+      "joints": 39,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "brute": [
+    {
+      "id": "brute.base",
+      "assets": [],
+      "joints": 445,
+      "mounts": 2,
+      "pieces": 0
+    },
+    {
+      "id": "brute.heavy_bolter",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/brute-fcb7f287c3d1e60f3c.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/dred_bolt/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/dred_bolt/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/dred_bolt/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/dred_bolt/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/dred_bolt/steel1.normal.png"
+      ],
+      "joints": 445,
+      "mounts": 2,
+      "pieces": 1
+    },
+    {
+      "id": "brute.multi_melta",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/brute-fcb7f287c3d1e60f3c.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/dred_melta/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/dred_melta/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/dred_melta/steel0.normal.png"
+      ],
+      "joints": 445,
+      "mounts": 2,
+      "pieces": 1
+    },
+    {
+      "id": "brute.twin_auto",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/brute-fcb7f287c3d1e60f3c.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/dred_auto/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/dred_auto/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/dred_auto/steel0.normal.png"
+      ],
+      "joints": 445,
+      "mounts": 2,
+      "pieces": 1
+    },
+    {
+      "id": "brute.twin_las",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/brute-fcb7f287c3d1e60f3c.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/dred_las/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/dred_las/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/dred_las/steel0.normal.png"
+      ],
+      "joints": 445,
+      "mounts": 2,
+      "pieces": 1
+    }
+  ],
+  "change": [
+    {
+      "id": "change.base",
+      "assets": [],
+      "joints": 304,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "cultist": [
+    {
+      "id": "cultist.base",
+      "assets": [],
+      "joints": 63,
+      "mounts": 1,
+      "pieces": 0
+    },
+    {
+      "id": "cultist.flamer",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cultist-0b714310d35ba4f519.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_flame/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_flame/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_flame/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_flame/steel0.hdrpmask.png"
+      ],
+      "joints": 63,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cultist.grenade",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cultist-0b714310d35ba4f519.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/grenades/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/grenades/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/grenades/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/grenades/steel0.hdrpmask.png"
+      ],
+      "joints": 63,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cultist.melta",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cultist-0b714310d35ba4f519.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta_alt/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta_alt/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta_alt/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta_alt/steel0.hdrpmask.png"
+      ],
+      "joints": 63,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cultist.missile",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cultist-0b714310d35ba4f519.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/relic_rocket/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/relic_rocket/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/relic_rocket/steel0.normal.png"
+      ],
+      "joints": 63,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cultist.mortar",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cultist-0b714310d35ba4f519.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/mortar.pose",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_74/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_75/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_76/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_77/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_74/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_74/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_75/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_75/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_76/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_76/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_77/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_77/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_77/steel2.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_74/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_74/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_75/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_75/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_76/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_76/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_77/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_77/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/crew_77/steel2.normal.png"
+      ],
+      "joints": 68,
+      "mounts": 1,
+      "pieces": 4
+    },
+    {
+      "id": "cultist.pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cultist-0b714310d35ba4f519.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/laspistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/laspistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/laspistol/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/laspistol/steel2.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/laspistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/laspistol/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/laspistol/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/laspistol/steel1.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/laspistol/steel2.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/laspistol/steel2.hdrpmask.png"
+      ],
+      "joints": 63,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cultist.plasma",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cultist-0b714310d35ba4f519.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma/steel0.hdrpmask.png"
+      ],
+      "joints": 63,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "daemonette": [
+    {
+      "id": "daemonette.base",
+      "assets": [],
+      "joints": 32,
+      "mounts": 0,
+      "pieces": 0
+    }
+  ],
+  "defiler": [
+    {
+      "id": "defiler.base",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/defiler-dd9074ccf4be352ba8.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_flame/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_auto/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_flame/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_auto/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_flame/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_auto/steel0.normal.png"
+      ],
+      "joints": 38,
+      "mounts": 7,
+      "pieces": 2
+    },
+    {
+      "id": "defiler.missile",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/defiler-f0d6e06fb2fcfdf004.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_auto/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_auto/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_auto/steel0.normal.png"
+      ],
+      "joints": 38,
+      "mounts": 11,
+      "pieces": 1
+    },
+    {
+      "id": "defiler.pair",
+      "assets": [],
+      "joints": 38,
+      "mounts": 11,
+      "pieces": 0
+    },
+    {
+      "id": "defiler.sonic",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/defiler-dd9074ccf4be352ba8.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/sonic/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/sonic/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/sonic/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/sonic/steel0.hdrpmask.png"
+      ],
+      "joints": 38,
+      "mounts": 5,
+      "pieces": 2
+    },
+    {
+      "id": "defiler.twin_las",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/defiler-c1baf1601a847742f3.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_flame/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_flame/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_flame/steel0.normal.png"
+      ],
+      "joints": 38,
+      "mounts": 7,
+      "pieces": 1
+    },
+    {
+      "id": "defiler.warp",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/defiler-dd9074ccf4be352ba8.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_flame/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_flame/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/def_flame/steel0.normal.png"
+      ],
+      "joints": 38,
+      "mounts": 8,
+      "pieces": 2
+    }
+  ],
+  "drake": [
+    {
+      "id": "drake.base",
+      "assets": [],
+      "joints": 193,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "drone": [
+    {
+      "id": "drone.base",
+      "assets": [],
+      "joints": 8,
+      "mounts": 3,
+      "pieces": 0
+    }
+  ],
+  "flamer": [
+    {
+      "id": "flamer.base",
+      "assets": [],
+      "joints": 22,
+      "mounts": 3,
+      "pieces": 0
+    }
+  ],
+  "fury": [
+    {
+      "id": "fury.base",
+      "assets": [],
+      "joints": 51,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "grinder": [
+    {
+      "id": "grinder.base",
+      "assets": [],
+      "joints": 32,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "havoc": [
+    {
+      "id": "havoc.autocannon",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/havoc-ca307a98673a3e8c55.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/autocannon/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/autocannon/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/autocannon/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/autocannon/steel0.hdrpmask.png"
+      ],
+      "joints": 91,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "havoc.base",
+      "assets": [],
+      "joints": 91,
+      "mounts": 1,
+      "pieces": 0
+    },
+    {
+      "id": "havoc.culverin",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/havoc-ca307a98673a3e8c55.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/culverin/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/culverin/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/culverin/steel0.normal.png"
+      ],
+      "joints": 91,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "havoc.lascannon",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/havoc-ca307a98673a3e8c55.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/lascannon/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/lascannon/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/lascannon/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/lascannon/steel0.hdrpmask.png"
+      ],
+      "joints": 91,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "havoc.missile",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/havoc-ca307a98673a3e8c55.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/launcher/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/launcher/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/launcher/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/launcher/steel0.hdrpmask.png"
+      ],
+      "joints": 91,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "havoc.plasma_pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/havoc-ca307a98673a3e8c55.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 91,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "hound": [
+    {
+      "id": "hound.base",
+      "assets": [],
+      "joints": 103,
+      "mounts": 0,
+      "pieces": 0
+    }
+  ],
+  "houndless": [
+    {
+      "id": "houndless.base",
+      "assets": [],
+      "joints": 57,
+      "mounts": 0,
+      "pieces": 0
+    }
+  ],
+  "khherald": [
+    {
+      "id": "khherald.base",
+      "assets": [],
+      "joints": 45,
+      "mounts": 0,
+      "pieces": 0
+    }
+  ],
+  "lord": [
+    {
+      "id": "lord.base",
+      "assets": [],
+      "joints": 31,
+      "mounts": 1,
+      "pieces": 0
+    },
+    {
+      "id": "lord.bolter",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/lord-c029748a45a7123b3d.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolter/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolter/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolter/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolter/steel0.hdrpmask.png"
+      ],
+      "joints": 31,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "lord.melta",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/lord-c029748a45a7123b3d.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_lord_melta.pose",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.hdrpmask.png"
+      ],
+      "joints": 31,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "lord.pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/lord-c029748a45a7123b3d.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 31,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "lord.plasma_pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/lord-c029748a45a7123b3d.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 31,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "magister": [
+    {
+      "id": "magister.base",
+      "assets": [],
+      "joints": 29,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "marine": [
+    {
+      "id": "marine.base",
+      "assets": [],
+      "joints": 91,
+      "mounts": 1,
+      "pieces": 0
+    },
+    {
+      "id": "marine.caliver",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/marine-c991ef144460e5e585.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/caliver/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/caliver/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/caliver/steel0.normal.png"
+      ],
+      "joints": 91,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "marine.flamer",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/marine-c991ef144460e5e585.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel1.hdrpmask.png"
+      ],
+      "joints": 91,
+      "mounts": 2,
+      "pieces": 1
+    },
+    {
+      "id": "marine.heavy_bolter",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/marine-c991ef144460e5e585.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/heavy_bolter/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/heavy_bolter/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/heavy_bolter/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/heavy_bolter/steel0.hdrpmask.png"
+      ],
+      "joints": 91,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "marine.melta",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/marine-c991ef144460e5e585.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.hdrpmask.png"
+      ],
+      "joints": 91,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "marine.missile",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/marine-c991ef144460e5e585.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/launcher/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/launcher/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/launcher/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/launcher/steel0.hdrpmask.png"
+      ],
+      "joints": 91,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "marine.pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/marine-c991ef144460e5e585.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 91,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "marine.plasma",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/marine-c991ef144460e5e585.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma/steel0.hdrpmask.png"
+      ],
+      "joints": 91,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "marine.plasma_pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/marine-c991ef144460e5e585.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 91,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "mutilator": [
+    {
+      "id": "mutilator.base",
+      "assets": [],
+      "joints": 26,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "noise": [
+    {
+      "id": "noise.base",
+      "assets": [],
+      "joints": 36,
+      "mounts": 1,
+      "pieces": 0
+    },
+    {
+      "id": "noise.blast",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/noise-489a1f3a1d0623ecdf.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/blast/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/blast/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/blast/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/blast/steel0.hdrpmask.png"
+      ],
+      "joints": 36,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "noise.plasma_pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/noise-489a1f3a1d0623ecdf.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 36,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "nuherald": [
+    {
+      "id": "nuherald.base",
+      "assets": [],
+      "joints": 23,
+      "mounts": 0,
+      "pieces": 0
+    }
+  ],
+  "nurglings": [
+    {
+      "id": "nurglings.base",
+      "assets": [],
+      "joints": 24,
+      "mounts": 0,
+      "pieces": 0
+    }
+  ],
+  "obliterator": [
+    {
+      "id": "obliterator.base",
+      "assets": [],
+      "joints": 21,
+      "mounts": 3,
+      "pieces": 0
+    }
+  ],
+  "pink": [
+    {
+      "id": "pink.base",
+      "assets": [],
+      "joints": 39,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "plague": [
+    {
+      "id": "plague.bolter",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/plague-4db3873cf4d8f1ed3e.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolter_plague/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolter_plague/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolter_plague/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolter_plague/steel0.hdrpmask.png"
+      ],
+      "joints": 49,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "plague.flamer",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/plague-4db3873cf4d8f1ed3e.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_flame/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_flame/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_flame/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_flame/steel0.hdrpmask.png"
+      ],
+      "joints": 49,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "plague.melta",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/plague-4db3873cf4d8f1ed3e.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.hdrpmask.png"
+      ],
+      "joints": 49,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "plague.plasma",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/plague-4db3873cf4d8f1ed3e.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_plasma/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_plasma/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_plasma/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_plasma/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_plasma/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_plasma/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_plasma/steel1.hdrpmask.png"
+      ],
+      "joints": 49,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "plague.plasma_pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/plague-4db3873cf4d8f1ed3e.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 49,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "plague.rad",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/plague-4db3873cf4d8f1ed3e.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/rad/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/rad/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/rad/steel0.normal.png"
+      ],
+      "joints": 49,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "possessed": [
+    {
+      "id": "possessed.base",
+      "assets": [],
+      "joints": 30,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "predator": [
+    {
+      "id": "predator.battery",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/predator-bff8fbc2f2f27bd819.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/pred_auto/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/pred_side/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_plate/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_crest/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_spikes/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/pred_auto/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/pred_side/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_plate/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_crest/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_spikes/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/pred_auto/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/pred_auto/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/pred_side/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/pred_side/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_plate/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_plate/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_crest/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_spikes/steel0.normal.png"
+      ],
+      "joints": 126,
+      "mounts": 3,
+      "pieces": 10
+    }
+  ],
+  "prince": [
+    {
+      "id": "prince.base",
+      "assets": [],
+      "joints": 29,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "prince_khorne": [
+    {
+      "id": "prince_khorne.base",
+      "assets": [],
+      "joints": 50,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "prince_nurgle": [
+    {
+      "id": "prince_nurgle.base",
+      "assets": [],
+      "joints": 28,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "prince_slaanesh": [
+    {
+      "id": "prince_slaanesh.base",
+      "assets": [],
+      "joints": 35,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "prince_tzeentch": [
+    {
+      "id": "prince_tzeentch.base",
+      "assets": [],
+      "joints": 40,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "raider": [
+    {
+      "id": "raider.battery",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/raider_havoc/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/raider_havoc/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/raider_havoc/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/raider_havoc/steel0.hdrpmask.png"
+      ],
+      "joints": 155,
+      "mounts": 12,
+      "pieces": 1
+    }
+  ],
+  "raptor": [
+    {
+      "id": "raptor.flamer",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/raptor_plague_flame.pose",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_flame/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_flame/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_flame/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plague_flame/steel0.hdrpmask.png"
+      ],
+      "joints": 19,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "raptor.melta",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/raptor_melta.pose",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.hdrpmask.png"
+      ],
+      "joints": 19,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "raptor.pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/raptor_bolt_pistol.pose",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 19,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "raptor.plasma_pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/raptor_plasma_pistol.pose",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 19,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "rhino": [
+    {
+      "id": "rhino.base",
+      "assets": [],
+      "joints": 142,
+      "mounts": 2,
+      "pieces": 0
+    }
+  ],
+  "rider": [
+    {
+      "id": "rider.base",
+      "assets": [],
+      "joints": 70,
+      "mounts": 0,
+      "pieces": 0
+    }
+  ],
+  "rubric": [
+    {
+      "id": "rubric.base",
+      "assets": [],
+      "joints": 76,
+      "mounts": 1,
+      "pieces": 0
+    },
+    {
+      "id": "rubric.plasma_pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/rubric-4faa1486afd134e772.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 76,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "scorpion": [
+    {
+      "id": "scorpion.base",
+      "assets": [],
+      "joints": 39,
+      "mounts": 6,
+      "pieces": 0
+    }
+  ],
+  "screamer": [
+    {
+      "id": "screamer.base",
+      "assets": [],
+      "joints": 10,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "seer": [
+    {
+      "id": "seer.base",
+      "assets": [],
+      "joints": 209,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "skull": [
+    {
+      "id": "skull.base",
+      "assets": [],
+      "joints": 5,
+      "mounts": 0,
+      "pieces": 0
+    }
+  ],
+  "slherald": [
+    {
+      "id": "slherald.base",
+      "assets": [],
+      "joints": 53,
+      "mounts": 0,
+      "pieces": 0
+    }
+  ],
+  "spawn": [
+    {
+      "id": "spawn.base",
+      "assets": [],
+      "joints": 95,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "talon": [
+    {
+      "id": "talon.base",
+      "assets": [],
+      "joints": 6,
+      "mounts": 11,
+      "pieces": 0
+    }
+  ],
+  "thirster": [
+    {
+      "id": "thirster.base",
+      "assets": [],
+      "joints": 69,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "thunderhawk": [
+    {
+      "id": "thunderhawk.base",
+      "assets": [],
+      "joints": 49,
+      "mounts": 9,
+      "pieces": 0
+    }
+  ],
+  "tzherald": [
+    {
+      "id": "tzherald.base",
+      "assets": [],
+      "joints": 67,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "unclean": [
+    {
+      "id": "unclean.base",
+      "assets": [],
+      "joints": 62,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "undivided": [
+    {
+      "id": "undivided.base",
+      "assets": [],
+      "joints": 36,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "vindicator": [
+    {
+      "id": "vindicator.base",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/vindi_roof/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_crest/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_trophies/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_spikes/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/vindi_roof/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_crest/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_trophies/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_spikes/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/vindi_roof/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_crest/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_trophies/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/trim_spikes/steel0.normal.png"
+      ],
+      "joints": 116,
+      "mounts": 3,
+      "pieces": 5
+    }
+  ],
+  "wheel": [
+    {
+      "id": "wheel.base",
+      "assets": [],
+      "joints": 7,
+      "mounts": 4,
+      "pieces": 0
+    }
+  ],
+  "shadow": [
+    {
+      "id": "shadow.base",
+      "assets": [],
+      "joints": 39,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "cr_chaosmarine_boltgun": [
+    {
+      "id": "cr_chaosmarine_boltgun.base",
+      "assets": [],
+      "joints": 45,
+      "mounts": 1,
+      "pieces": 0
+    },
+    {
+      "id": "cr_chaosmarine_boltgun.caliver",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_chaosmarine_boltgun.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/caliver/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/caliver/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/caliver/steel0.normal.png"
+      ],
+      "joints": 45,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cr_chaosmarine_boltgun.flamer",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_chaosmarine_boltgun.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel1.hdrpmask.png"
+      ],
+      "joints": 45,
+      "mounts": 2,
+      "pieces": 1
+    },
+    {
+      "id": "cr_chaosmarine_boltgun.heavy_bolter",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_chaosmarine_boltgun.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/heavy_bolter/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/heavy_bolter/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/heavy_bolter/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/heavy_bolter/steel0.hdrpmask.png"
+      ],
+      "joints": 45,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cr_chaosmarine_boltgun.melta",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_chaosmarine_boltgun.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel1.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/melta/steel2.hdrpmask.png"
+      ],
+      "joints": 45,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cr_chaosmarine_boltgun.missile",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_chaosmarine_boltgun.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/launcher/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/launcher/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/launcher/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/launcher/steel0.hdrpmask.png"
+      ],
+      "joints": 45,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cr_chaosmarine_boltgun.plasma",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_chaosmarine_boltgun.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma/steel0.hdrpmask.png"
+      ],
+      "joints": 45,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cr_chaosmarine_boltgun.plasma_pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_chaosmarine_boltgun.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 45,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "cr_cultist_autogun": [
+    {
+      "id": "cr_cultist_autogun.base",
+      "assets": [],
+      "joints": 47,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "cr_berzerker_chainaxe": [
+    {
+      "id": "cr_berzerker_chainaxe.base",
+      "assets": [],
+      "joints": 46,
+      "mounts": 1,
+      "pieces": 0
+    },
+    {
+      "id": "cr_berzerker_chainaxe.plasma_pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_berzerker_chainaxe.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 46,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "cr_terminator_combi": [
+    {
+      "id": "cr_terminator_combi.base",
+      "assets": [],
+      "joints": 39,
+      "mounts": 2,
+      "pieces": 0
+    },
+    {
+      "id": "cr_terminator_combi.charger",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_terminator_combi.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/serpenta/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/serpenta/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/serpenta/steel0.normal.png"
+      ],
+      "joints": 39,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cr_terminator_combi.heavy_flamer",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_terminator_combi.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/heavy_flamer/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/heavy_flamer/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/heavy_flamer/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/heavy_flamer/steel0.hdrpmask.png"
+      ],
+      "joints": 39,
+      "mounts": 2,
+      "pieces": 1
+    },
+    {
+      "id": "cr_terminator_combi.plasma_cannon",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_terminator_combi.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_cannon/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_cannon/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_cannon/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_cannon/steel0.hdrpmask.png"
+      ],
+      "joints": 39,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cr_terminator_combi.reaper",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_terminator_combi.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/reaper/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/reaper/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/reaper/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/reaper/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/reaper/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/reaper/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/reaper/steel1.hdrpmask.png"
+      ],
+      "joints": 39,
+      "mounts": 2,
+      "pieces": 1
+    }
+  ],
+  "cr_bzkterminator_combi": [
+    {
+      "id": "cr_bzkterminator_combi.base",
+      "assets": [],
+      "joints": 39,
+      "mounts": 2,
+      "pieces": 0
+    },
+    {
+      "id": "cr_bzkterminator_combi.charger",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_bzkterminator_combi.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/serpenta/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/serpenta/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/serpenta/steel0.normal.png"
+      ],
+      "joints": 39,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "cr_nurterminator_combi": [
+    {
+      "id": "cr_nurterminator_combi.base",
+      "assets": [],
+      "joints": 39,
+      "mounts": 2,
+      "pieces": 0
+    }
+  ],
+  "cr_slaterminator_combi": [
+    {
+      "id": "cr_slaterminator_combi.base",
+      "assets": [],
+      "joints": 39,
+      "mounts": 2,
+      "pieces": 0
+    }
+  ],
+  "cr_tzeterminator_combi": [
+    {
+      "id": "cr_tzeterminator_combi.base",
+      "assets": [],
+      "joints": 39,
+      "mounts": 2,
+      "pieces": 0
+    }
+  ],
+  "cr_sorcerer": [
+    {
+      "id": "cr_sorcerer.base",
+      "assets": [],
+      "joints": 71,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "cr_chaoslord": [
+    {
+      "id": "cr_chaoslord.base",
+      "assets": [],
+      "joints": 56,
+      "mounts": 2,
+      "pieces": 0
+    },
+    {
+      "id": "cr_chaoslord.combi_flame",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_chaoslord.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/flamer/steel1.hdrpmask.png"
+      ],
+      "joints": 56,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cr_chaoslord.combi_melta",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_chaoslord.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_melta/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_melta/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_melta/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_melta/steel2.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_melta/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_melta/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_melta/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_melta/steel1.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_melta/steel2.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_melta/steel2.hdrpmask.png"
+      ],
+      "joints": 56,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cr_chaoslord.combi_plasma",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_chaoslord.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_plasma/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_plasma/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_plasma/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_plasma/steel2.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_plasma/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_plasma/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_plasma/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_plasma/steel1.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_plasma/steel2.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/combi_plasma/steel2.hdrpmask.png"
+      ],
+      "joints": 56,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cr_chaoslord.reaper",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_chaoslord.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/reaper/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/reaper/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/reaper/steel1.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/reaper/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/reaper/steel0.hdrpmask.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/reaper/steel1.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/reaper/steel1.hdrpmask.png"
+      ],
+      "joints": 56,
+      "mounts": 2,
+      "pieces": 1
+    }
+  ],
+  "cr_lordkhorne": [
+    {
+      "id": "cr_lordkhorne.pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_lordkhorne.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 56,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cr_lordkhorne.plasma_pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_lordkhorne.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 56,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "cr_lordnurgle": [
+    {
+      "id": "cr_lordnurgle.pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_lordnurgle.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 56,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cr_lordnurgle.plasma_pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_lordnurgle.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 56,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "cr_lordslaanesh": [
+    {
+      "id": "cr_lordslaanesh.pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_lordslaanesh.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/bolt_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 56,
+      "mounts": 1,
+      "pieces": 1
+    },
+    {
+      "id": "cr_lordslaanesh.plasma_pistol",
+      "assets": [
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Body/cr_lordslaanesh.cut",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/weapon.mkmesh",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.normal.png",
+        "AIA/GameAssets/plugins/AIA.Chaos/Arms/Gear/plasma_pistol/steel0.hdrpmask.png"
+      ],
+      "joints": 56,
+      "mounts": 1,
+      "pieces": 1
+    }
+  ],
+  "cr_lordtzeentch": [
+    {
+      "id": "cr_lordtzeentch.base",
+      "assets": [],
+      "joints": 56,
+      "mounts": 2,
+      "pieces": 0
+    }
+  ],
+  "cr_dreadnought_af": [
+    {
+      "id": "cr_dreadnought_af.base",
+      "assets": [],
+      "joints": 23,
+      "mounts": 2,
+      "pieces": 0
+    }
+  ],
+  "cr_bzkdreadnought_cc": [
+    {
+      "id": "cr_bzkdreadnought_cc.base",
+      "assets": [],
+      "joints": 22,
+      "mounts": 0,
+      "pieces": 0
+    }
+  ],
+  "cr_leviathan_ad": [
+    {
+      "id": "cr_leviathan_ad.base",
+      "assets": [],
+      "joints": 23,
+      "mounts": 4,
+      "pieces": 0
+    }
+  ],
+  "cr_bzkleviathan_ad": [
+    {
+      "id": "cr_bzkleviathan_ad.base",
+      "assets": [],
+      "joints": 23,
+      "mounts": 4,
+      "pieces": 0
+    }
+  ],
+  "lw_crowned": [
+    {
+      "id": "lw_crowned.base",
+      "assets": [],
+      "joints": 88,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "lw_oracle": [
+    {
+      "id": "lw_oracle.base",
+      "assets": [],
+      "joints": 163,
+      "mounts": 4,
+      "pieces": 0
+    }
+  ],
+  "lw_myrmidon": [
+    {
+      "id": "lw_myrmidon.base",
+      "assets": [],
+      "joints": 114,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "lw_brass": [
+    {
+      "id": "lw_brass.base",
+      "assets": [],
+      "joints": 38,
+      "mounts": 5,
+      "pieces": 0
+    }
+  ],
+  "lw_mire": [
+    {
+      "id": "lw_mire.base",
+      "assets": [],
+      "joints": 30,
+      "mounts": 2,
+      "pieces": 0
+    }
+  ],
+  "lw_fulgrim": [
+    {
+      "id": "lw_fulgrim.base",
+      "assets": [],
+      "joints": 127,
+      "mounts": 1,
+      "pieces": 0
+    }
+  ],
+  "lw_siege": [
+    {
+      "id": "lw_siege.base",
+      "assets": [],
+      "joints": 220,
+      "mounts": 3,
+      "pieces": 0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "AIAMapTool.Editor",
+  "rootNamespace": "AIAMapTool",
+  "references": [],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}

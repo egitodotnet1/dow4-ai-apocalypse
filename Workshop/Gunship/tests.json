@@ -1,0 +1,35 @@
+{
+  "renderChecks": [
+    {
+      "viewport": 1440,
+      "palettesAndMeshes": 36,
+      "source": 4,
+      "minimumVisiblePixels": 135777,
+      "maximumWhiteFraction": 0
+    },
+    {
+      "viewport": 820,
+      "palettesAndMeshes": 8,
+      "source": 4,
+      "minimumVisiblePixels": 63390,
+      "maximumWhiteFraction": 0
+    },
+    {
+      "viewport": 390,
+      "palettesAndMeshes": 8,
+      "source": 4,
+      "minimumVisiblePixels": 32729,
+      "maximumWhiteFraction": 0
+    },
+    {
+      "viewport": 360,
+      "palettesAndMeshes": 8,
+      "source": 4,
+      "minimumVisiblePixels": 27543,
+      "maximumWhiteFraction": 0
+    }
+  ],
+  "networkRequests": 0,
+  "gameLoaded": false,
+  "releaseSHA256": "1203fd2644252d7fbeec6bda4923154e5aab4c7ee0d0fa522da6ab894827a1eb"
+}

@@ -1,0 +1,6133 @@
+{
+  "topics": {
+    "res_cha_hq_addon_1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_hq_addon_1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Desecrated Fortress · Tier I",
+        "description": "Unlock the first advanced Chaos squads. Renegade squads can reinforce three more members.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_cha_assaultpod",
+          "unit_cha_havoc_marine",
+          "unit_cha_khorne_berserker",
+          "unit_cha_marine_icon_bearer",
+          "unit_cha_noise_marine",
+          "unit_cha_plague_marine",
+          "unit_cha_psyker",
+          "unit_cha_renegades",
+          "unit_cha_rubric_marine",
+          "unit_cha_sorcerer",
+          "unit_cha_vindicator",
+          "unit_cha_rise_rifles",
+          "unit_cha_rise_dreadnought"
+        ]
+      },
+      "helper": {
+        "requisition": 100,
+        "power": 32.5,
+        "seconds": 90,
+        "name": "Desecrated Fortress · Tier I"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": [
+        [
+          "bdg_cha_armoury_s1",
+          "bdg_cha_temple_s1"
+        ]
+      ]
+    },
+    "res_cha_hq_addon_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_hq_addon_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Unholy Monastery · Tier II",
+        "description": "Unlock the Predator, Possessed Marines and the Undivided Lord. Opens the path to Chaos Energies.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_cha_lord_undivided",
+          "unit_cha_possessed_marine",
+          "unit_cha_predator"
+        ],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 125,
+        "power": 125,
+        "seconds": 180,
+        "name": "Unholy Monastery · Tier II"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": [
+        [
+          "bdg_cha_hq_s1"
+        ],
+        [
+          "bdg_cha_machine_pit_s1",
+          "bdg_cha_sacrificial_circle_s1"
+        ]
+      ]
+    },
+    "res_cha_squad_cap_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_squad_cap_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Squad Capacity I",
+        "description": "Add 6 to Chaos squad capacity, up to a maximum of 40.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 37.5,
+        "power": 0,
+        "seconds": 30,
+        "name": "Squad Capacity I"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_squad_cap_research_1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_squad_cap_research_1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Squad Capacity II",
+        "description": "Add 6 to Chaos squad capacity, up to a maximum of 40.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_squad_cap_research"
+      },
+      "helper": {
+        "requisition": 43.75,
+        "power": 0,
+        "seconds": 30,
+        "name": "Squad Capacity II"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_squad_cap_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_squad_cap_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Squad Capacity III",
+        "description": "Add 8 to Chaos squad capacity, up to a maximum of 40.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_squad_cap_research_1"
+      },
+      "helper": {
+        "requisition": 50,
+        "power": 0,
+        "seconds": 30,
+        "name": "Squad Capacity III"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_squad_cap_research_3": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_squad_cap_research_3",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Squad Capacity IV",
+        "description": "Add 10 to Chaos squad capacity, up to a maximum of 40.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_squad_cap_research_2"
+      },
+      "helper": {
+        "requisition": 56.25,
+        "power": 0,
+        "seconds": 30,
+        "name": "Squad Capacity IV"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_support_cap_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_support_cap_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Vehicle Capacity I",
+        "description": "Add 10 to Chaos vehicle capacity, up to a maximum of 40.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 31.25,
+        "power": 0,
+        "seconds": 35,
+        "name": "Vehicle Capacity I"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_support_cap_research_1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_support_cap_research_1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Vehicle Capacity II",
+        "description": "Add 10 to Chaos vehicle capacity, up to a maximum of 40.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_support_cap_research"
+      },
+      "helper": {
+        "requisition": 43.75,
+        "power": 0,
+        "seconds": 30,
+        "name": "Vehicle Capacity II"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_support_cap_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_support_cap_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Vehicle Capacity III",
+        "description": "Add 10 to Chaos vehicle capacity, up to a maximum of 40.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_support_cap_research_1"
+      },
+      "helper": {
+        "requisition": 56.25,
+        "power": 0,
+        "seconds": 30,
+        "name": "Vehicle Capacity III"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_support_cap_research_3": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_support_cap_research_3",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Vehicle Capacity IV",
+        "description": "Add 10 to Chaos vehicle capacity, up to a maximum of 40.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_support_cap_research_2"
+      },
+      "helper": {
+        "requisition": 37.5,
+        "power": 0,
+        "seconds": 30,
+        "name": "Vehicle Capacity IV"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_mark_khorne_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_mark_khorne_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Mark of Khorne",
+        "description": "Unlock the Khorne Lord and the Bloodthirster possession path. Choosing this mark rules out the other three.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_cha_lord_khorne",
+          "unit_cha_rise_butcher"
+        ]
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Mark of Khorne"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_mark_nurgle_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_mark_nurgle_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Mark of Nurgle",
+        "description": "Unlock the Nurgle Lord and the Great Unclean One possession path. Improve health and regeneration for marked forces. Choose one mark.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_cha_lord_nurgle"
+        ]
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Mark of Nurgle"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_mark_slaanesh_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_mark_slaanesh_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Mark of Slaanesh",
+        "description": "Unlock the Slaanesh Lord and the Keeper of Secrets possession path. Affected troops have 10% less maximum health. Choose one mark.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_cha_lord_slaanesh"
+        ]
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Mark of Slaanesh"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_mark_tzeentch_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_mark_tzeentch_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Mark of Tzeentch",
+        "description": "Recruit the Chosen Lord of Change at the Greater Sacrificial Circle. Choosing this mark rules out the other three.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_cha_corruption_prince",
+          "unit_cha_rise_tzeentch"
+        ]
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Mark of Tzeentch"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_relic_research_1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_relic_research_1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Relic Supply I",
+        "description": "Add 300 to the Chaos relic capacity and increase relic production by 0.4.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 250,
+        "power": 250,
+        "seconds": 120,
+        "name": "Relic Supply I"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_projectiles"
+      ],
+      "sites": []
+    },
+    "res_cha_relic_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_relic_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Relic Supply II",
+        "description": "Add 800 to the Chaos relic capacity and increase relic production by 0.4.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 500,
+        "power": 500,
+        "seconds": 220,
+        "name": "Relic Supply II"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_relic_research_1",
+        "res_cha_sorcerer_research_2"
+      ],
+      "sites": []
+    },
+    "res_cha_projectiles": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_projectiles",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Chaos Energies · Tier III",
+        "description": "Open the third tier and Greater Daemon research. Reinforce the Helbrute, Defiler and Predator and strengthen heavy ranged weapons. Unlock Adrammelech at the Machine Pit.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "health": 0.25,
+          "damage": 0.15
+        },
+        "targets": [
+          "unit_cha_assaultpod",
+          "unit_cha_defiler",
+          "unit_cha_dreadnought",
+          "unit_cha_hell_talon",
+          "unit_cha_predator",
+          "unit_cha_thunderhawk",
+          "unit_cha_vindicator",
+          "unit_cha_rise_dreadnought",
+          "unit_cha_rise_butcher",
+          "unit_cha_rise_leviathan",
+          "unit_cha_rise_red_leviathan"
+        ],
+        "unlockUnits": [
+          "unit_cha_baneblade",
+          "unit_cha_brass_scorpion",
+          "unit_cha_deathwheel",
+          "unit_cha_defiler",
+          "unit_cha_landraider",
+          "unit_cha_lord_of_change",
+          "unit_cha_terminator",
+          "unit_cha_terminator_khorne",
+          "unit_cha_thunderhawk",
+          "unit_am_titan_banelord",
+          "unit_cha_rise_blightguard",
+          "unit_cha_rise_ecstatic_guard",
+          "unit_cha_rise_coven_guard",
+          "unit_cha_rise_leviathan",
+          "unit_cha_rise_red_leviathan",
+          "unit_cha_titan_oracle",
+          "unit_cha_knight_myrmidon",
+          "unit_cha_knight_despoiler",
+          "unit_cha_knight_nurglite",
+          "unit_cha_primarch_fulgrim",
+          "unit_cha_siege_howitzer"
+        ],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 250,
+        "power": 250,
+        "seconds": 270,
+        "name": "Chaos Energies · Tier III"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": [
+        [
+          "bdg_cha_greater_sacrificial_circle_s1"
+        ]
+      ]
+    },
+    "res_cha_sorcerer_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_sorcerer_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Horrible Destruction · Tier IV",
+        "description": "Unlock the Heldrake, Obliterators and Mutilators. Opens the final tier and the Lord of Change’s Warp Storm.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_cha_heldrake",
+          "unit_cha_mutilator",
+          "unit_cha_obliterator"
+        ],
+        "dependsOn": "res_cha_projectiles"
+      },
+      "helper": {
+        "requisition": 375,
+        "power": 375,
+        "seconds": 360,
+        "name": "Horrible Destruction · Tier IV"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_hq_addon_2"
+      ],
+      "sites": [
+        [
+          "bdg_cha_warpforge_s1"
+        ]
+      ]
+    },
+    "res_cha_apocalypse_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_apocalypse_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Apocalypse · Chaos Tier V",
+        "description": "Unlock Warp Storm of World End at the Desecrated Castle. Set the castle’s rally point to aim. The blast also hits friendly squads.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_cha_world_end"
+        ],
+        "dependsOn": "res_cha_sorcerer_research_2"
+      },
+      "helper": {
+        "requisition": 1000,
+        "power": 1000,
+        "seconds": 520,
+        "name": "Apocalypse · Chaos Tier V"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_hq_addon_2"
+      ],
+      "sites": [
+        [
+          "bdg_cha_hq_super_s1"
+        ]
+      ]
+    },
+    "res_cha_cultist_sight_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_cultist_sight_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Unholy Sight",
+        "description": "Improve the sight range of Cultists.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "sight": 0.25
+        },
+        "targets": [
+          "unit_cha_cultist"
+        ]
+      },
+      "helper": {
+        "requisition": 12.5,
+        "power": 6.25,
+        "seconds": 35,
+        "name": "Unholy Sight"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_lord_research_1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_lord_research_1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Symbol of the Chaos Lord",
+        "description": "Prepare the Chaos Lord for Daemon Strength research.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 70,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 15,
+        "power": 5,
+        "seconds": 70,
+        "name": "Symbol of the Chaos Lord"
+      },
+      "structures": [
+        "bdg_cha_sacrificial_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_squad_size_increase_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_squad_size_increase_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Squad Size I",
+        "description": "Increase reinforcement limits. Cultists gain four places, Renegades and Rubric Marines gain two, and other eligible squads gain one.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 75,
+        "power": 75,
+        "seconds": 60,
+        "name": "Squad Size I"
+      },
+      "structures": [
+        "bdg_cha_sacrificial_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_squad_size_increase_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_squad_size_increase_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Squad Size II",
+        "description": "Increase reinforcement limits. Cultists gain four places, Renegades and Rubric Marines gain two, and other eligible squads gain one.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 100,
+        "power": 100,
+        "seconds": 60,
+        "name": "Squad Size II"
+      },
+      "structures": [
+        "bdg_cha_sacrificial_circle_s1"
+      ],
+      "requires": [
+        "res_cha_projectiles",
+        "res_cha_squad_size_increase_research"
+      ],
+      "sites": []
+    },
+    "res_cha_pact": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_pact",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Pact of Chaos",
+        "description": "Strengthen Noise, Plague and Rubric Marines. Unlock the rad launcher for Plague Marines and inferno bolts for Rubric Marines.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.25,
+          "damage": 0.2
+        },
+        "targets": [
+          "unit_cha_khorne_berserker",
+          "unit_cha_noise_marine",
+          "unit_cha_plague_marine",
+          "unit_cha_rubric_marine"
+        ],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 5,
+        "power": 5,
+        "seconds": 5,
+        "name": "Pact of Chaos"
+      },
+      "structures": [
+        "bdg_cha_sacrificial_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_ranged_skill_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_ranged_skill_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Accuracy Enhancement II",
+        "description": "Improve the ranged attacks of Havocs, Chaos Marines and Renegades.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "damage": 0.1
+        },
+        "targets": [
+          "unit_cha_havoc_marine",
+          "unit_cha_marine",
+          "unit_cha_renegades",
+          "unit_cha_rise_rifles"
+        ],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 25,
+        "power": 12.5,
+        "seconds": 50,
+        "name": "Accuracy Enhancement II"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_ranged_skill_research"
+      ],
+      "sites": []
+    },
+    "res_cha_max_weapons_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_max_weapons_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Heavy Weapon Increase 2",
+        "description": "Unlock up to 3 special weapons for Chaos Marines, Havocs, Raptors, Noise Marines and Terminators, 5 for Plague Marines, 6 for Rubric Marines and 7 for Cultists and Renegades. Purchase each weapon separately.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_max_weapons_research"
+      },
+      "helper": {
+        "requisition": 18.75,
+        "power": 25,
+        "seconds": 45,
+        "name": "Heavy Weapon Increase 2"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_hq_addon_2"
+      ],
+      "sites": []
+    },
+    "res_cha_armor_upgrade_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_armor_upgrade_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Battle Armour II",
+        "description": "Reduce damage taken by eligible Chaos squads. Havocs, Chaos Marines, Plague Marines and Rubric Marines also gain regeneration.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.03
+        },
+        "targets": [
+          "unit_cha_cultist",
+          "unit_cha_havoc_marine",
+          "unit_cha_khorne_berserker",
+          "unit_cha_marine",
+          "unit_cha_marine_bike",
+          "unit_cha_marine_icon_bearer",
+          "unit_cha_mutilator",
+          "unit_cha_noise_marine",
+          "unit_cha_obliterator",
+          "unit_cha_plague_marine",
+          "unit_cha_possessed_marine",
+          "unit_cha_psyker",
+          "unit_cha_raptor",
+          "unit_cha_renegades",
+          "unit_cha_rubric_marine",
+          "unit_cha_terminator",
+          "unit_cha_terminator_khorne",
+          "unit_cha_rise_rifles",
+          "unit_cha_rise_blightguard",
+          "unit_cha_rise_ecstatic_guard",
+          "unit_cha_rise_coven_guard"
+        ],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 37.5,
+        "power": 25,
+        "seconds": 45,
+        "name": "Battle Armour II"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_armor_upgrade_research"
+      ],
+      "sites": []
+    },
+    "res_cha_max_weapons_research_3": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_max_weapons_research_3",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Heavy Weapon Increase 3",
+        "description": "Unlock up to 4 special weapons for Chaos Marines, Havocs, Raptors, Noise Marines and Terminators, 7 for Plague Marines, 8 for Rubric Marines and 9 for Cultists and Renegades. Purchase each weapon separately.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_max_weapons_research_2"
+      },
+      "helper": {
+        "requisition": 18.75,
+        "power": 25,
+        "seconds": 45,
+        "name": "Heavy Weapon Increase 3"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_hq_addon_2"
+      ],
+      "sites": []
+    },
+    "res_cha_ranged_skill_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_ranged_skill_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Accuracy Enhancement I",
+        "description": "Improve the ranged attacks of Havocs, Chaos Marines and Renegades.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "damage": 0.1
+        },
+        "targets": [
+          "unit_cha_havoc_marine",
+          "unit_cha_marine",
+          "unit_cha_renegades",
+          "unit_cha_rise_rifles"
+        ],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 20,
+        "power": 10,
+        "seconds": 40,
+        "name": "Accuracy Enhancement I"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_armor_upgrade_research_3": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_armor_upgrade_research_3",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Battle Armour III",
+        "description": "Reduce damage taken by eligible Chaos squads. Havocs, Chaos Marines, Plague Marines and Rubric Marines also gain regeneration.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.03
+        },
+        "targets": [
+          "unit_cha_cultist",
+          "unit_cha_havoc_marine",
+          "unit_cha_khorne_berserker",
+          "unit_cha_marine",
+          "unit_cha_marine_bike",
+          "unit_cha_marine_icon_bearer",
+          "unit_cha_mutilator",
+          "unit_cha_noise_marine",
+          "unit_cha_obliterator",
+          "unit_cha_plague_marine",
+          "unit_cha_possessed_marine",
+          "unit_cha_psyker",
+          "unit_cha_raptor",
+          "unit_cha_renegades",
+          "unit_cha_rubric_marine",
+          "unit_cha_terminator",
+          "unit_cha_terminator_khorne",
+          "unit_cha_rise_rifles",
+          "unit_cha_rise_blightguard",
+          "unit_cha_rise_ecstatic_guard",
+          "unit_cha_rise_coven_guard"
+        ],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 37.5,
+        "power": 25,
+        "seconds": 45,
+        "name": "Battle Armour III"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_armor_upgrade_research_2",
+        "res_cha_projectiles"
+      ],
+      "sites": []
+    },
+    "res_cha_armor_upgrade_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_armor_upgrade_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Battle Armour I",
+        "description": "Reduce damage taken by eligible Chaos squads.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.02
+        },
+        "targets": [
+          "unit_cha_cultist",
+          "unit_cha_havoc_marine",
+          "unit_cha_khorne_berserker",
+          "unit_cha_marine",
+          "unit_cha_marine_bike",
+          "unit_cha_marine_icon_bearer",
+          "unit_cha_mutilator",
+          "unit_cha_noise_marine",
+          "unit_cha_obliterator",
+          "unit_cha_plague_marine",
+          "unit_cha_possessed_marine",
+          "unit_cha_psyker",
+          "unit_cha_raptor",
+          "unit_cha_renegades",
+          "unit_cha_rubric_marine",
+          "unit_cha_terminator",
+          "unit_cha_terminator_khorne",
+          "unit_cha_rise_rifles",
+          "unit_cha_rise_blightguard",
+          "unit_cha_rise_ecstatic_guard",
+          "unit_cha_rise_coven_guard"
+        ],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 25,
+        "power": 12.5,
+        "seconds": 30,
+        "name": "Battle Armour I"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_health_upgrade_research_3": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_health_upgrade_research_3",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Bionics III",
+        "description": "Improve the resilience of eligible Chaos troops. The bonus varies by squad.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.25
+        },
+        "targets": [
+          "unit_cha_cultist",
+          "unit_cha_havoc_marine",
+          "unit_cha_khorne_berserker",
+          "unit_cha_marine",
+          "unit_cha_marine_bike",
+          "unit_cha_marine_icon_bearer",
+          "unit_cha_noise_marine",
+          "unit_cha_plague_marine",
+          "unit_cha_possessed_marine",
+          "unit_cha_psyker",
+          "unit_cha_raptor",
+          "unit_cha_renegades",
+          "unit_cha_rubric_marine",
+          "unit_cha_terminator",
+          "unit_cha_terminator_khorne",
+          "unit_cha_rise_rifles",
+          "unit_cha_rise_blightguard",
+          "unit_cha_rise_ecstatic_guard",
+          "unit_cha_rise_coven_guard"
+        ],
+        "dependsOn": "res_cha_health_upgrade_research_2"
+      },
+      "helper": {
+        "requisition": 37.5,
+        "power": 25,
+        "seconds": 40,
+        "name": "Bionics III"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_projectiles"
+      ],
+      "sites": []
+    },
+    "res_cha_furious_charge_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_furious_charge_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Furious Charge",
+        "description": "Increase melee damage for Cultists, Havocs, Chaos Marines and Rubric Marines.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "damage": 0.25
+        },
+        "targets": [
+          "unit_cha_cultist",
+          "unit_cha_havoc_marine",
+          "unit_cha_marine",
+          "unit_cha_renegades",
+          "unit_cha_rubric_marine",
+          "unit_cha_rise_rifles"
+        ],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 22.5,
+        "power": 10,
+        "seconds": 40,
+        "name": "Furious Charge"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_health_upgrade_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_health_upgrade_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Bionics I",
+        "description": "Improve the resilience of eligible Chaos troops. The bonus varies by squad.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.25
+        },
+        "targets": [
+          "unit_cha_cultist",
+          "unit_cha_havoc_marine",
+          "unit_cha_khorne_berserker",
+          "unit_cha_marine",
+          "unit_cha_marine_bike",
+          "unit_cha_marine_icon_bearer",
+          "unit_cha_mutilator",
+          "unit_cha_noise_marine",
+          "unit_cha_obliterator",
+          "unit_cha_plague_marine",
+          "unit_cha_possessed_marine",
+          "unit_cha_psyker",
+          "unit_cha_raptor",
+          "unit_cha_renegades",
+          "unit_cha_rubric_marine",
+          "unit_cha_terminator",
+          "unit_cha_terminator_khorne",
+          "unit_cha_rise_rifles",
+          "unit_cha_rise_blightguard",
+          "unit_cha_rise_ecstatic_guard",
+          "unit_cha_rise_coven_guard"
+        ],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 25,
+        "power": 12.5,
+        "seconds": 30,
+        "name": "Bionics I"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_health_upgrade_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_health_upgrade_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Bionics II",
+        "description": "Improve the resilience of eligible Chaos troops. The bonus varies by squad.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.25
+        },
+        "targets": [
+          "unit_cha_cultist",
+          "unit_cha_havoc_marine",
+          "unit_cha_khorne_berserker",
+          "unit_cha_marine",
+          "unit_cha_marine_bike",
+          "unit_cha_marine_icon_bearer",
+          "unit_cha_mutilator",
+          "unit_cha_noise_marine",
+          "unit_cha_obliterator",
+          "unit_cha_plague_marine",
+          "unit_cha_possessed_marine",
+          "unit_cha_psyker",
+          "unit_cha_raptor",
+          "unit_cha_renegades",
+          "unit_cha_rubric_marine",
+          "unit_cha_terminator",
+          "unit_cha_terminator_khorne",
+          "unit_cha_rise_rifles",
+          "unit_cha_rise_blightguard",
+          "unit_cha_rise_ecstatic_guard",
+          "unit_cha_rise_coven_guard"
+        ],
+        "dependsOn": "res_cha_health_upgrade_research"
+      },
+      "helper": {
+        "requisition": 37.5,
+        "power": 25,
+        "seconds": 40,
+        "name": "Bionics II"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_hq_addon_2"
+      ],
+      "sites": []
+    },
+    "res_cha_accuracy_upgrade_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_accuracy_upgrade_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Target Finders I",
+        "description": "Improve the ranged attacks of eligible Chaos squads and extend the reach of Rubric Marines.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "damage": 0.15
+        },
+        "targets": [
+          "unit_cha_havoc_marine",
+          "unit_cha_marine",
+          "unit_cha_noise_marine",
+          "unit_cha_plague_marine",
+          "unit_cha_rubric_marine"
+        ],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 25,
+        "power": 12.5,
+        "seconds": 90,
+        "name": "Target Finders I"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_accuracy_upgrade_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_accuracy_upgrade_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Target Finders II",
+        "description": "Improve the ranged attacks of eligible Chaos squads and extend the reach of Rubric Marines.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "damage": 0.15
+        },
+        "targets": [
+          "unit_cha_havoc_marine",
+          "unit_cha_marine",
+          "unit_cha_noise_marine",
+          "unit_cha_plague_marine",
+          "unit_cha_rubric_marine"
+        ],
+        "dependsOn": "res_cha_accuracy_upgrade_research"
+      },
+      "helper": {
+        "requisition": 37.5,
+        "power": 25,
+        "seconds": 105,
+        "name": "Target Finders II"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_hq_addon_1"
+      ],
+      "sites": []
+    },
+    "res_cha_max_weapons_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_max_weapons_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Heavy Weapon Increase 1",
+        "description": "Unlock up to 2 special weapons for Chaos Marines, Havocs, Raptors, Noise Marines and Terminators, 3 for Plague Marines, 4 for Rubric Marines and 5 for Cultists and Renegades. Purchase each weapon separately.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 18.75,
+        "power": 25,
+        "seconds": 45,
+        "name": "Heavy Weapon Increase 1"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_purge_the_weak": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_purge_the_weak",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Purge the Weak",
+        "description": "Increase the resilience of eligible Chaos infantry.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 25,
+        "power": 18.75,
+        "seconds": 45,
+        "name": "Purge the Weak"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_champion_melee_research_1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_champion_melee_research_1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Champion Power Swords",
+        "description": "Equip eligible squad champions with power swords. A squad must have a champion to use this upgrade.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 10,
+        "power": 5,
+        "seconds": 30,
+        "name": "Champion Power Swords"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_champion_melee_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_champion_melee_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Champion Power Fists",
+        "description": "Replace the champion’s power sword with a power fist on eligible squads.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_champion_melee_research_1"
+      },
+      "helper": {
+        "requisition": 12.5,
+        "power": 7.5,
+        "seconds": 30,
+        "name": "Champion Power Fists"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_hq_addon_1"
+      ],
+      "sites": []
+    },
+    "res_cha_plasma_pistol_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_plasma_pistol_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Champion Plasma Pistols",
+        "description": "Equip eligible champions with plasma pistols. The champion uses a separate weapon from the squad’s heavy weapon bearers.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 12.5,
+        "power": 7.5,
+        "seconds": 30,
+        "name": "Champion Plasma Pistols"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_infiltration_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_infiltration_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Cultist Infiltration",
+        "description": "Grant Cultists concealment and improve their weapon reach and damage.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "damage": 0.25
+        },
+        "targets": [
+          "unit_cha_cultist"
+        ],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 25,
+        "power": 18.75,
+        "seconds": 45,
+        "name": "Cultist Infiltration"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_frag_grenade_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_frag_grenade_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Frag Grenades",
+        "description": "Unlock fragmentation grenades for eligible infantry squads.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 6.25,
+        "power": 18.75,
+        "seconds": 35,
+        "name": "Frag Grenades"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_accuracy_upgrade_research_3": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_accuracy_upgrade_research_3",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Target Finders III",
+        "description": "Improve the ranged attacks of eligible Chaos squads and extend the reach of Rubric Marines.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "damage": 0.15
+        },
+        "targets": [
+          "unit_cha_havoc_marine",
+          "unit_cha_marine",
+          "unit_cha_noise_marine",
+          "unit_cha_plague_marine",
+          "unit_cha_rubric_marine"
+        ],
+        "dependsOn": "res_cha_accuracy_upgrade_research_2"
+      },
+      "helper": {
+        "requisition": 37.5,
+        "power": 25,
+        "seconds": 105,
+        "name": "Target Finders III"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_hq_addon_1",
+        "res_cha_projectiles"
+      ],
+      "sites": []
+    },
+    "res_cha_smoke_grenade_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_smoke_grenade_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Smoke Grenades",
+        "description": "Issue smoke grenades to eligible infantry squads.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 12.5,
+        "power": 12.5,
+        "seconds": 45,
+        "name": "Smoke Grenades"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_flashbang_grenade_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_flashbang_grenade_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Stun Grenades",
+        "description": "Issue stun grenades to eligible infantry squads.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 12.5,
+        "power": 12.5,
+        "seconds": 45,
+        "name": "Stun Grenades"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_krak_grenades_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_krak_grenades_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Krak Grenades",
+        "description": "Issue anti-armour grenades to eligible infantry squads.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 18.75,
+        "power": 18.75,
+        "seconds": 40,
+        "name": "Krak Grenades"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_melta_bomb_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_melta_bomb_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Melta Bombs",
+        "description": "Issue melta bombs to eligible assault squads.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 25,
+        "power": 25,
+        "seconds": 60,
+        "name": "Melta Bombs"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_smoke_launcher_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_smoke_launcher_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Vehicle Smoke Launchers",
+        "description": "Unlock the smoke launcher commands for eligible vehicles and Land Raiders.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 18.75,
+        "power": 6.25,
+        "seconds": 20,
+        "name": "Vehicle Smoke Launchers"
+      },
+      "structures": [
+        "bdg_cha_machine_pit_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_vehicle_armor_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_vehicle_armor_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Advanced Vehicle Armour",
+        "description": "Increase vehicle resilience. The amount of protection varies by hull.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 75,
+        "effects": {
+          "health": 0.2
+        },
+        "targets": [
+          "unit_cha_baneblade",
+          "unit_cha_brass_scorpion",
+          "unit_cha_deathwheel",
+          "unit_cha_defiler",
+          "unit_cha_dreadnought",
+          "unit_cha_hell_talon",
+          "unit_cha_landraider",
+          "unit_cha_predator",
+          "unit_cha_rhino",
+          "unit_cha_thunderhawk",
+          "unit_cha_vindicator",
+          "unit_cha_rise_dreadnought",
+          "unit_cha_rise_butcher",
+          "unit_cha_rise_leviathan",
+          "unit_cha_rise_red_leviathan"
+        ],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 37.5,
+        "power": 20,
+        "seconds": 75,
+        "name": "Advanced Vehicle Armour"
+      },
+      "structures": [
+        "bdg_cha_machine_pit_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_possessed_daemon_fire_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_possessed_daemon_fire_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemonic Fire",
+        "description": "Change the primary weapon of Possessed Marines to Daemonic Fire.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 37.5,
+        "power": 12.5,
+        "seconds": 40,
+        "name": "Daemonic Fire"
+      },
+      "structures": [
+        "bdg_cha_greater_sacrificial_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_personalteleporters": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_personalteleporters",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Personal Teleporters",
+        "description": "Grant a teleport jump to Terminators, Khorne Terminators, Obliterators and Mutilators.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 18.75,
+        "power": 31.25,
+        "seconds": 60,
+        "name": "Personal Teleporters"
+      },
+      "structures": [
+        "bdg_cha_greater_sacrificial_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_gd_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_gd_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Greater Daemon Possession",
+        "description": "Possess a marked Chaos Lord to call the Bloodthirster, Great Unclean One or Keeper of Secrets. Recruit the Lord of Change separately.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_cha_bloodthirster",
+          "unit_cha_guo",
+          "unit_cha_keeper_of_secrets"
+        ],
+        "dependsOn": "res_cha_projectiles"
+      },
+      "helper": {
+        "requisition": 625,
+        "power": 375,
+        "seconds": 110,
+        "name": "Greater Daemon Possession"
+      },
+      "structures": [
+        "bdg_cha_greater_sacrificial_circle_s1"
+      ],
+      "requires": [
+        "res_cha_hq_addon_2"
+      ],
+      "sites": []
+    },
+    "res_cha_daemon_prince_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_daemon_prince_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemonic Ascension",
+        "description": "Unlock the ritual that transforms a Chaos Sorcerer into a Daemon Prince.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_cha_daemon_prince"
+        ],
+        "dependsOn": "res_cha_projectiles"
+      },
+      "helper": {
+        "requisition": 300,
+        "power": 132.5,
+        "seconds": 120,
+        "name": "Daemonic Ascension"
+      },
+      "structures": [
+        "bdg_cha_greater_sacrificial_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_titan_armor_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_titan_armor_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Heldrake Armour",
+        "description": "Increase the Heldrake’s effective health by 20%.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "health": 0.2
+        },
+        "targets": [
+          "unit_cha_heldrake"
+        ]
+      },
+      "helper": {
+        "requisition": 150,
+        "power": 150,
+        "seconds": 112,
+        "name": "Heldrake Armour"
+      },
+      "structures": [
+        "bdg_cha_warpgate_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_daemon_armor_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_daemon_armor_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemonic Armour",
+        "description": "Reduce damage taken by Mutilators and Obliterators and improve their regeneration.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "health": 0.05
+        },
+        "targets": [
+          "unit_cha_mutilator",
+          "unit_cha_obliterator"
+        ],
+        "dependsOn": "res_cha_apocalypse_research"
+      },
+      "helper": {
+        "requisition": 500,
+        "power": 500,
+        "seconds": 112,
+        "name": "Daemonic Armour"
+      },
+      "structures": [
+        "bdg_cha_warpgate_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_hq_1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_hq_1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Improved Summoning · Tier I",
+        "description": "Unlock Daemonettes, Blight Drones and the first daemonic reinforcements.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_dae_blight_drones",
+          "unit_dae_daemonettes",
+          "unit_dae_horblu",
+          "unit_dae_pink_horror",
+          "unit_dae_screamers"
+        ]
+      },
+      "helper": {
+        "requisition": 100,
+        "power": 32.5,
+        "seconds": 90,
+        "name": "Improved Summoning · Tier I"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": [
+        [
+          "bdg_dae_gift_circle_s1",
+          "bdg_dae_sacrificial_circle_s1"
+        ]
+      ]
+    },
+    "res_cha_hq_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_hq_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Greater Summoning · Tier II",
+        "description": "Unlock Flamers, Plaguebearers and the four marked Defilers. Opens the next summoning tier.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_dae_daemon_prince_khorne",
+          "unit_dae_daemon_prince_nurgle",
+          "unit_dae_daemon_prince_slaanesh",
+          "unit_dae_daemon_prince_tzeentch",
+          "unit_dae_daemonettes_greater",
+          "unit_dae_defiler_khorne",
+          "unit_dae_defiler_nurgle",
+          "unit_dae_defiler_slaanesh",
+          "unit_dae_defiler_tzeentch",
+          "unit_dae_flamers",
+          "unit_dae_plague_bearers"
+        ],
+        "dependsOn": "res_cha_hq_1"
+      },
+      "helper": {
+        "requisition": 125,
+        "power": 125,
+        "seconds": 180,
+        "name": "Greater Summoning · Tier II"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": [
+        [
+          "bdg_dae_daemon_pit_s1"
+        ]
+      ]
+    },
+    "res_cha_hq_3": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_hq_3",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Ultimate Summoning · Tier III",
+        "description": "Unlock Bloodletters, Fiends and Greater Daemons. Build the required summoning structures to call them.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_dae_bloodletters",
+          "unit_dae_bloodthirster",
+          "unit_dae_fiends",
+          "unit_dae_guo",
+          "unit_dae_hell_spawn",
+          "unit_dae_keeper_of_secrets",
+          "unit_dae_lord_of_change",
+          "unit_dae_soul_grinder",
+          "unit_dae_warp_spawn"
+        ],
+        "dependsOn": "res_cha_hq_2"
+      },
+      "helper": {
+        "requisition": 250,
+        "power": 250,
+        "seconds": 180,
+        "name": "Ultimate Summoning · Tier III"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": [
+        [
+          "bdg_dae_maledictum_s1",
+          "bdg_dae_turret_maledictum_s1"
+        ]
+      ]
+    },
+    "res_cha_hq_4": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_hq_4",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Unleash Hell · Tier IV",
+        "description": "Increase the resilience of the Bloodthirster, Keeper of Secrets, Lord of Change and Great Unclean One.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "health": 0.25
+        },
+        "targets": [
+          "unit_dae_bloodthirster",
+          "unit_dae_guo",
+          "unit_dae_keeper_of_secrets",
+          "unit_dae_lord_of_change"
+        ],
+        "dependsOn": "res_cha_hq_3"
+      },
+      "helper": {
+        "requisition": 375,
+        "power": 375,
+        "seconds": 240,
+        "name": "Unleash Hell · Tier IV"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_hq_5": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_hq_5",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Apocalypse · Daemon Tier V",
+        "description": "Unlock Angron and Planetary Exterminator research at the Maledictum.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_dae_primarch_angron"
+        ],
+        "dependsOn": "res_cha_hq_4"
+      },
+      "helper": {
+        "requisition": 1000,
+        "power": 1000,
+        "seconds": 500,
+        "name": "Apocalypse · Daemon Tier V"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": [
+        [
+          "bdg_dae_doom_pit_s1"
+        ]
+      ]
+    },
+    "res_dae_mark_khorne": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_mark_khorne",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Worship of Khorne",
+        "description": "Dedicate the daemonic host to Khorne. Strengthen Angron and the fighting abilities of Shadow Fiends. Choose one patron.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.1667,
+          "speed": 0.25,
+          "damage": 0.1
+        },
+        "targets": [
+          "unit_dae_horblu",
+          "unit_dae_primarch_angron"
+        ],
+        "unlockUnits": [
+          "unit_dae_khorne_herald"
+        ]
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Worship of Khorne"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_mark_nurgle": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_mark_nurgle",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Worship of Nurgle",
+        "description": "Dedicate the daemonic host to Nurgle. Shadow Fiends regenerate health. Choose one patron.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_dae_nurgle_herald"
+        ]
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Worship of Nurgle"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_mark_slaanesh": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_mark_slaanesh",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Worship of Slaanesh",
+        "description": "Dedicate the daemonic host to Slaanesh. Shadow Fiends move faster, but Angron loses some resilience. Choose one patron.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "speed": 0.1
+        },
+        "targets": [
+          "unit_dae_horblu"
+        ],
+        "unlockUnits": [
+          "unit_dae_slaanesh_herald"
+        ]
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Worship of Slaanesh"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_mark_tzeentch": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_mark_tzeentch",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Worship of Tzeentch",
+        "description": "Dedicate the daemonic host to Tzeentch. Shadow Fiends take 5% less damage. Choose one patron.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.0526
+        },
+        "targets": [
+          "unit_dae_horblu"
+        ],
+        "unlockUnits": [
+          "unit_dae_tzeentch_herald"
+        ]
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Worship of Tzeentch"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_infantry_health_research_1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_infantry_health_research_1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Inchoate Flesh",
+        "description": "Improve the resilience of daemonic infantry. Nurglings receive a larger health bonus.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.25
+        },
+        "targets": [
+          "unit_dae_bloodletters",
+          "unit_dae_blue_horror",
+          "unit_dae_daemonettes",
+          "unit_dae_daemonettes_greater",
+          "unit_dae_fiends",
+          "unit_dae_flamers",
+          "unit_dae_flesh_hound",
+          "unit_dae_nurgling",
+          "unit_dae_pink_horror",
+          "unit_dae_pink_horror_minions",
+          "unit_dae_plague_bearers",
+          "unit_dae_screamers"
+        ],
+        "dependsOn": "res_cha_hq_1"
+      },
+      "helper": {
+        "requisition": 12.5,
+        "power": 25,
+        "seconds": 30,
+        "name": "Inchoate Flesh"
+      },
+      "structures": [
+        "bdg_dae_sacrificial_circle_s1"
+      ],
+      "requires": [],
+      "sites": [
+        [
+          "bdg_dae_gift_circle_s1"
+        ]
+      ]
+    },
+    "res_dae_infantry_health_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_infantry_health_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Abhorrent Flesh",
+        "description": "Improve the resilience of daemonic infantry. Nurglings receive a larger health bonus.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.25
+        },
+        "targets": [
+          "unit_dae_bloodletters",
+          "unit_dae_blue_horror",
+          "unit_dae_daemonettes",
+          "unit_dae_daemonettes_greater",
+          "unit_dae_fiends",
+          "unit_dae_flamers",
+          "unit_dae_flesh_hound",
+          "unit_dae_nurgling",
+          "unit_dae_pink_horror",
+          "unit_dae_pink_horror_minions",
+          "unit_dae_plague_bearers",
+          "unit_dae_screamers"
+        ],
+        "dependsOn": "res_cha_hq_2"
+      },
+      "helper": {
+        "requisition": 18.75,
+        "power": 31.25,
+        "seconds": 45,
+        "name": "Abhorrent Flesh"
+      },
+      "structures": [
+        "bdg_dae_sacrificial_circle_s1"
+      ],
+      "requires": [
+        "res_dae_infantry_health_research_1"
+      ],
+      "sites": []
+    },
+    "res_dae_infantry_health_research_3": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_infantry_health_research_3",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Consummate Flesh",
+        "description": "Improve the resilience of daemonic infantry. Nurglings receive a larger health bonus. Pink Horrors also take less damage.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.25
+        },
+        "targets": [
+          "unit_dae_bloodletters",
+          "unit_dae_blue_horror",
+          "unit_dae_daemonettes",
+          "unit_dae_daemonettes_greater",
+          "unit_dae_fiends",
+          "unit_dae_flamers",
+          "unit_dae_flesh_hound",
+          "unit_dae_nurgling",
+          "unit_dae_pink_horror",
+          "unit_dae_pink_horror_minions",
+          "unit_dae_plague_bearers",
+          "unit_dae_screamers"
+        ],
+        "dependsOn": "res_cha_hq_3"
+      },
+      "helper": {
+        "requisition": 25,
+        "power": 37.5,
+        "seconds": 60,
+        "name": "Consummate Flesh"
+      },
+      "structures": [
+        "bdg_dae_sacrificial_circle_s1"
+      ],
+      "requires": [
+        "res_dae_infantry_health_research_2"
+      ],
+      "sites": []
+    },
+    "res_dae_infantry_weapon_research_1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_infantry_weapon_research_1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Blades of Unreality",
+        "description": "Strengthen the attacks of eligible daemonic infantry.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "damage": 0.2
+        },
+        "targets": [
+          "unit_dae_bloodletters",
+          "unit_dae_blue_horror",
+          "unit_dae_daemonettes",
+          "unit_dae_daemonettes_greater",
+          "unit_dae_fiends",
+          "unit_dae_flamers",
+          "unit_dae_flesh_hound",
+          "unit_dae_nurgling",
+          "unit_dae_pink_horror",
+          "unit_dae_pink_horror_minions",
+          "unit_dae_plague_bearers",
+          "unit_dae_screamers"
+        ],
+        "dependsOn": "res_cha_hq_1"
+      },
+      "helper": {
+        "requisition": 18.75,
+        "power": 31.25,
+        "seconds": 45,
+        "name": "Blades of Unreality"
+      },
+      "structures": [
+        "bdg_dae_sacrificial_circle_s1"
+      ],
+      "requires": [],
+      "sites": [
+        [
+          "bdg_dae_gift_circle_s1"
+        ]
+      ]
+    },
+    "res_dae_infantry_weapon_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_infantry_weapon_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Blades of Sundered Reality",
+        "description": "Strengthen the attacks of eligible daemonic infantry.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 75,
+        "effects": {
+          "damage": 0.2
+        },
+        "targets": [
+          "unit_dae_bloodletters",
+          "unit_dae_blue_horror",
+          "unit_dae_daemonettes",
+          "unit_dae_daemonettes_greater",
+          "unit_dae_fiends",
+          "unit_dae_flamers",
+          "unit_dae_flesh_hound",
+          "unit_dae_nurgling",
+          "unit_dae_pink_horror",
+          "unit_dae_pink_horror_minions",
+          "unit_dae_plague_bearers",
+          "unit_dae_screamers"
+        ],
+        "dependsOn": "res_cha_hq_2"
+      },
+      "helper": {
+        "requisition": 25,
+        "power": 37.5,
+        "seconds": 75,
+        "name": "Blades of Sundered Reality"
+      },
+      "structures": [
+        "bdg_dae_sacrificial_circle_s1"
+      ],
+      "requires": [
+        "res_dae_infantry_weapon_research_1"
+      ],
+      "sites": []
+    },
+    "res_dae_infantry_weapon_research_3": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_infantry_weapon_research_3",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Blades of Reality Unmade",
+        "description": "Strengthen the attacks of eligible daemonic infantry.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "damage": 0.2
+        },
+        "targets": [
+          "unit_dae_bloodletters",
+          "unit_dae_blue_horror",
+          "unit_dae_daemonettes",
+          "unit_dae_daemonettes_greater",
+          "unit_dae_fiends",
+          "unit_dae_flamers",
+          "unit_dae_flesh_hound",
+          "unit_dae_nurgling",
+          "unit_dae_pink_horror",
+          "unit_dae_pink_horror_minions",
+          "unit_dae_plague_bearers",
+          "unit_dae_screamers"
+        ],
+        "dependsOn": "res_cha_hq_3"
+      },
+      "helper": {
+        "requisition": 31.25,
+        "power": 43.75,
+        "seconds": 105,
+        "name": "Blades of Reality Unmade"
+      },
+      "structures": [
+        "bdg_dae_sacrificial_circle_s1"
+      ],
+      "requires": [
+        "res_dae_infantry_weapon_research_2"
+      ],
+      "sites": []
+    },
+    "res_dae_transform_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_transform_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Great Transformation",
+        "description": "Allow an unmarked or consecrated Daemon Lord to undergo the Great Transformation. Its devotion determines the result.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_dae_daemon_prince"
+        ],
+        "dependsOn": "res_dae_research_gift15"
+      },
+      "helper": {
+        "requisition": 625,
+        "power": 1375,
+        "seconds": 240,
+        "name": "Great Transformation"
+      },
+      "structures": [
+        "bdg_dae_doom_gateway_s1"
+      ],
+      "requires": [
+        "res_cha_hq_4"
+      ],
+      "sites": []
+    },
+    "res_dae_research_planetary_exterminator": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_planetary_exterminator",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Planetary Exterminator",
+        "description": "Unlock Planetary Exterminator at the Nightmare Altar. The blast centres on the altar. Keep friendly forces clear.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_dae_exterminator"
+        ],
+        "dependsOn": "res_cha_hq_5"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 5000,
+        "seconds": 300,
+        "name": "Planetary Exterminator"
+      },
+      "structures": [
+        "bdg_dae_maledictum_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_research_gift16": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_gift16",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemonic Stature · Shadow Fiends",
+        "description": "Increase the melee and ranged damage of Shadow Fiends. Their reinforcement limit falls by one.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "damage": 0.25
+        },
+        "targets": [
+          "unit_dae_horblu"
+        ],
+        "dependsOn": "res_dae_research_gift17"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 250,
+        "seconds": 45,
+        "name": "Daemonic Stature · Shadow Fiends"
+      },
+      "structures": [
+        "bdg_dae_gift_circle_s1"
+      ],
+      "requires": [
+        "res_cha_hq_2"
+      ],
+      "sites": []
+    },
+    "res_dae_research_bloodletters": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_bloodletters",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Bloodcrusher Gift",
+        "description": "Improve damage, resilience and regeneration for Bloodletters and Fiends.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.25,
+          "damage": 0.25
+        },
+        "targets": [
+          "unit_dae_bloodletters",
+          "unit_dae_fiends"
+        ],
+        "dependsOn": "res_cha_hq_4"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 55,
+        "seconds": 40,
+        "name": "Bloodcrusher Gift"
+      },
+      "structures": [
+        "bdg_dae_gift_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_research_gift4": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_gift4",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Rapid Mutation I · Furies",
+        "description": "Raise the Fury squad limit by two members and reinforce each Fury’s health.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.1,
+          "sight": 0.1714
+        },
+        "targets": [
+          "unit_dae_fury"
+        ]
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 18.75,
+        "seconds": 60,
+        "name": "Rapid Mutation I · Furies"
+      },
+      "structures": [
+        "bdg_dae_gift_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_research_gift18": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_gift18",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Rapid Mutation II · Furies",
+        "description": "Raise the Fury squad limit by another two members and strengthen their attacks.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "sight": 0.25,
+          "damage": 0.25
+        },
+        "targets": [
+          "unit_dae_fury"
+        ],
+        "dependsOn": "res_cha_hq_1"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 56.25,
+        "seconds": 60,
+        "name": "Rapid Mutation II · Furies"
+      },
+      "structures": [
+        "bdg_dae_gift_circle_s1"
+      ],
+      "requires": [
+        "res_dae_research_gift4"
+      ],
+      "sites": []
+    },
+    "res_dae_research_gift3": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_gift3",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemonic Soul",
+        "description": "Make daemonic units more resilient. The protection varies by unit.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.12
+        },
+        "targets": [
+          "unit_dae_bloodletters",
+          "unit_dae_blue_horror",
+          "unit_dae_daemonettes",
+          "unit_dae_daemonettes_greater",
+          "unit_dae_fiends",
+          "unit_dae_flamers",
+          "unit_dae_flesh_hound",
+          "unit_dae_fury",
+          "unit_dae_horblu",
+          "unit_dae_khorne_herald",
+          "unit_dae_lord",
+          "unit_dae_nurgle_herald",
+          "unit_dae_nurgling",
+          "unit_dae_pink_horror",
+          "unit_dae_pink_horror_minions",
+          "unit_dae_plague_bearers",
+          "unit_dae_screamers",
+          "unit_dae_slaanesh_herald",
+          "unit_dae_tzeentch_herald",
+          "unit_dae_warp_spawn"
+        ],
+        "dependsOn": "res_cha_hq_1"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 18.75,
+        "seconds": 30,
+        "name": "Daemonic Soul"
+      },
+      "structures": [
+        "bdg_dae_gift_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_research_gift1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_gift1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Warp Flames",
+        "description": "Give the marked Defilers continuous health regeneration. The Nurgle variant regenerates fastest.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.001
+        },
+        "targets": [
+          "unit_dae_defiler_khorne",
+          "unit_dae_defiler_nurgle",
+          "unit_dae_defiler_slaanesh",
+          "unit_dae_defiler_tzeentch"
+        ],
+        "dependsOn": "res_dae_research_gift8"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 80,
+        "seconds": 35,
+        "name": "Warp Flames"
+      },
+      "structures": [
+        "bdg_dae_gift_circle_s1"
+      ],
+      "requires": [
+        "res_cha_hq_2"
+      ],
+      "sites": []
+    },
+    "res_dae_research_gift13": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_gift13",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Infernal Will · Lost Souls",
+        "description": "Increase Lost Souls’ speed by 60%, improve their regeneration and make them more resilient.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "health": 0.25,
+          "speed": 0.25
+        },
+        "targets": [
+          "unit_dae_lost_soul"
+        ],
+        "dependsOn": "res_cha_hq_1"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 45,
+        "seconds": 60,
+        "name": "Infernal Will · Lost Souls"
+      },
+      "structures": [
+        "bdg_dae_gift_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_research_gift5": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_gift5",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Faster Summoning",
+        "description": "Speed up production at eligible summoning structures. The benefit varies by structure.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_3"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 55,
+        "seconds": 120,
+        "name": "Faster Summoning"
+      },
+      "structures": [
+        "bdg_dae_gift_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_research_gift8": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_gift8",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Fear",
+        "description": "Prepare the daemonic host for the Warp Flames gift.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_2"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 50,
+        "seconds": 45,
+        "name": "Fear"
+      },
+      "structures": [
+        "bdg_dae_gift_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_research_gift10": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_gift10",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemonic Resilience",
+        "description": "Reduce incoming damage by 10% for affected daemons.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "health": 0.1111
+        },
+        "targets": [
+          "unit_dae_bloodletters",
+          "unit_dae_blue_horror",
+          "unit_dae_daemonettes",
+          "unit_dae_daemonettes_greater",
+          "unit_dae_fiends",
+          "unit_dae_flamers",
+          "unit_dae_flesh_hound",
+          "unit_dae_fury",
+          "unit_dae_lost_soul",
+          "unit_dae_nurgling",
+          "unit_dae_pink_horror",
+          "unit_dae_pink_horror_minions",
+          "unit_dae_plague_bearers",
+          "unit_dae_screamers",
+          "unit_dae_warp_spawn"
+        ],
+        "dependsOn": "res_cha_hq_2"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 70,
+        "seconds": 180,
+        "name": "Daemonic Resilience"
+      },
+      "structures": [
+        "bdg_dae_gift_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_research_gift9": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_gift9",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Rift Portals",
+        "description": "Unlock the rift commands to summon a portal, call a Lord or Hellspawn, and release the rift.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 65,
+        "effects": {},
+        "targets": [],
+        "unlockUnits": [
+          "unit_dae_rift_hellspawn",
+          "unit_dae_rift_lord",
+          "unit_dae_rift_release",
+          "unit_dae_rift_summon"
+        ],
+        "dependsOn": "res_cha_hq_3"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 35,
+        "seconds": 65,
+        "name": "Rift Portals"
+      },
+      "structures": [
+        "bdg_dae_gift_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_research_gift17": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_gift17",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemonic Infestation · Shadow Fiends",
+        "description": "Increase the number of leaders a Shadow Fiend squad can accommodate.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_1"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 56.25,
+        "seconds": 28,
+        "name": "Daemonic Infestation · Shadow Fiends"
+      },
+      "structures": [
+        "bdg_dae_gift_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_research_gift2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_gift2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Life Granting",
+        "description": "Improve health regeneration for daemonic units. The amount varies by unit.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "health": 0.001
+        },
+        "targets": [
+          "unit_dae_bloodletters",
+          "unit_dae_bloodthirster",
+          "unit_dae_blue_horror",
+          "unit_dae_daemon_prince",
+          "unit_dae_daemonettes",
+          "unit_dae_fiends",
+          "unit_dae_flamers",
+          "unit_dae_flesh_hound",
+          "unit_dae_fury",
+          "unit_dae_guo",
+          "unit_dae_hell_spawn",
+          "unit_dae_horblu",
+          "unit_dae_keeper_of_secrets",
+          "unit_dae_lord",
+          "unit_dae_lord_of_change",
+          "unit_dae_nurgling",
+          "unit_dae_plague_bearers",
+          "unit_dae_screamers",
+          "unit_dae_warp_spawn"
+        ],
+        "dependsOn": "res_cha_hq_3"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 62.5,
+        "seconds": 95,
+        "name": "Life Granting"
+      },
+      "structures": [
+        "bdg_dae_gift_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_turret_warpstorm": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_turret_warpstorm",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Mini Warp Storm",
+        "description": "Allow daemonic turrets to call a local Warp Storm.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 115,
+        "seconds": 212,
+        "name": "Mini Warp Storm"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_commander_level1_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_commander_level1_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Chaos Commander · Level 1",
+        "description": "Improve the resilience and regeneration of eligible Chaos commanders.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 25,
+        "power": 0,
+        "seconds": 0,
+        "name": "Chaos Commander · Level 1"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_commander_level2_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_commander_level2_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Chaos Commander · Level 2",
+        "description": "Improve the resilience and regeneration of eligible Chaos commanders. Strengthen their attacks.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level1_research"
+      },
+      "helper": {
+        "requisition": 37.5,
+        "power": 12.5,
+        "seconds": 0,
+        "name": "Chaos Commander · Level 2"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [
+        "res_cha_hq_addon_1"
+      ],
+      "sites": []
+    },
+    "res_cha_commander_level3_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_commander_level3_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Chaos Commander · Level 3",
+        "description": "Improve the resilience and regeneration of eligible Chaos commanders. Strengthen their attacks.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level2_research"
+      },
+      "helper": {
+        "requisition": 61.25,
+        "power": 18.75,
+        "seconds": 0,
+        "name": "Chaos Commander · Level 3"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [
+        "res_cha_hq_addon_2"
+      ],
+      "sites": []
+    },
+    "res_cha_commander_level4_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_commander_level4_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Chaos Commander · Level 4",
+        "description": "Improve the resilience and regeneration of eligible Chaos commanders. Strengthen their attacks.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level3_research"
+      },
+      "helper": {
+        "requisition": 75,
+        "power": 23.75,
+        "seconds": 0,
+        "name": "Chaos Commander · Level 4"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [
+        "res_cha_projectiles"
+      ],
+      "sites": []
+    },
+    "res_cha_commander_level5_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_commander_level5_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Chaos Commander · Level 5",
+        "description": "Improve the resilience and regeneration of eligible Chaos commanders. Strengthen their attacks.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level4_research"
+      },
+      "helper": {
+        "requisition": 85,
+        "power": 26.25,
+        "seconds": 0,
+        "name": "Chaos Commander · Level 5"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": [
+        [
+          "bdg_cha_warpforge_s1"
+        ]
+      ]
+    },
+    "res_cha_commander_level6_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_commander_level6_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Chaos Commander · Level 6",
+        "description": "Improve the resilience and regeneration of eligible Chaos commanders. Strengthen their attacks.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level5_research"
+      },
+      "helper": {
+        "requisition": 150,
+        "power": 56.25,
+        "seconds": 0,
+        "name": "Chaos Commander · Level 6"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [
+        "res_cha_sorcerer_research_2"
+      ],
+      "sites": []
+    },
+    "res_cha_commander_level7_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_commander_level7_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Chaos Commander · Level 7",
+        "description": "Improve the resilience and regeneration of eligible Chaos commanders. Strengthen their attacks.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level6_research"
+      },
+      "helper": {
+        "requisition": 187.5,
+        "power": 56.25,
+        "seconds": 0,
+        "name": "Chaos Commander · Level 7"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [
+        "res_cha_apocalypse_research"
+      ],
+      "sites": []
+    },
+    "res_dae_commander_level1_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_commander_level1_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemon Commander · Level 1",
+        "description": "Improve the resilience and regeneration of eligible Daemon commanders.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 25,
+        "power": 0,
+        "seconds": 0,
+        "name": "Daemon Commander · Level 1"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_commander_level2_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_commander_level2_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemon Commander · Level 2",
+        "description": "Improve the resilience and regeneration of eligible Daemon commanders.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level1_research"
+      },
+      "helper": {
+        "requisition": 37.5,
+        "power": 12.5,
+        "seconds": 0,
+        "name": "Daemon Commander · Level 2"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [
+        "res_cha_hq_1"
+      ],
+      "sites": []
+    },
+    "res_dae_commander_level3_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_commander_level3_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemon Commander · Level 3",
+        "description": "Improve the resilience and regeneration of eligible Daemon commanders. Strengthen their attacks. Extend their influence over nearby troops.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level2_research"
+      },
+      "helper": {
+        "requisition": 61.25,
+        "power": 18.75,
+        "seconds": 0,
+        "name": "Daemon Commander · Level 3"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [
+        "res_cha_hq_2"
+      ],
+      "sites": []
+    },
+    "res_dae_commander_level4_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_commander_level4_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemon Commander · Level 4",
+        "description": "Improve the resilience and regeneration of eligible Daemon commanders. Strengthen their attacks. Extend their influence over nearby troops.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level3_research"
+      },
+      "helper": {
+        "requisition": 75,
+        "power": 23.75,
+        "seconds": 0,
+        "name": "Daemon Commander · Level 4"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": [
+        [
+          "bdg_dae_maledictum_s1"
+        ]
+      ]
+    },
+    "res_dae_commander_level5_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_commander_level5_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemon Commander · Level 5",
+        "description": "Improve the resilience and regeneration of eligible Daemon commanders. Strengthen their attacks. Extend their influence over nearby troops.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level4_research"
+      },
+      "helper": {
+        "requisition": 85,
+        "power": 26.25,
+        "seconds": 0,
+        "name": "Daemon Commander · Level 5"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [
+        "res_cha_hq_3"
+      ],
+      "sites": []
+    },
+    "res_dae_commander_level6_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_commander_level6_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemon Commander · Level 6",
+        "description": "Improve the resilience and regeneration of eligible Daemon commanders. Strengthen their attacks.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level5_research"
+      },
+      "helper": {
+        "requisition": 150,
+        "power": 56.25,
+        "seconds": 0,
+        "name": "Daemon Commander · Level 6"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [
+        "res_cha_hq_4"
+      ],
+      "sites": []
+    },
+    "res_dae_commander_level7_research": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_commander_level7_research",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemon Commander · Level 7",
+        "description": "Improve the resilience and regeneration of eligible Daemon commanders. Strengthen their attacks.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level6_research"
+      },
+      "helper": {
+        "requisition": 187.5,
+        "power": 56.25,
+        "seconds": 0,
+        "name": "Daemon Commander · Level 7"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [
+        "res_cha_hq_5"
+      ],
+      "sites": []
+    },
+    "res_cha_wargear01": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_wargear01",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Manreaper",
+        "description": "Increase the melee damage of Chaos Lords.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level3_research"
+      },
+      "helper": {
+        "requisition": 35,
+        "power": 20,
+        "seconds": 0,
+        "name": "Manreaper"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_wargear02": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_wargear02",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Khornate Chainaxe",
+        "description": "Improve the melee attacks of Chaos Lords.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_wargear01"
+      },
+      "helper": {
+        "requisition": 36.25,
+        "power": 36.25,
+        "seconds": 0,
+        "name": "Khornate Chainaxe"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [
+        "res_cha_commander_level5_research"
+      ],
+      "sites": []
+    },
+    "res_cha_wargear03": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_wargear03",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Lord’s Plasma Pistol",
+        "description": "Equip the unmarked, Khorne, Nurgle and Slaanesh Lords with plasma pistols and increase their ranged damage.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level1_research"
+      },
+      "helper": {
+        "requisition": 10,
+        "power": 6.25,
+        "seconds": 0,
+        "name": "Lord’s Plasma Pistol"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": [
+        [
+          "bdg_cha_armoury_s1"
+        ]
+      ]
+    },
+    "res_cha_wargear04": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_wargear04",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Lord’s Meltagun",
+        "description": "Replace the unmarked Chaos Lord’s plasma pistol with a meltagun. Marked Lords keep their pistols.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level5_research"
+      },
+      "helper": {
+        "requisition": 21.25,
+        "power": 21.25,
+        "seconds": 0,
+        "name": "Lord’s Meltagun"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [
+        "res_cha_wargear03"
+      ],
+      "sites": []
+    },
+    "res_cha_wargear05": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_wargear05",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Helm of Alpharius",
+        "description": "Improve the resilience of Chaos Lords, including the Terminator Lord.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level2_research"
+      },
+      "helper": {
+        "requisition": 15,
+        "power": 7.5,
+        "seconds": 0,
+        "name": "Helm of Alpharius"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_wargear06": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_wargear06",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Armour of Alpharius",
+        "description": "Reinforce the protection of Chaos Lords and reduce the damage they take.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level3_research"
+      },
+      "helper": {
+        "requisition": 31.25,
+        "power": 18.75,
+        "seconds": 0,
+        "name": "Armour of Alpharius"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_wargear07": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_wargear07",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Lord’s Daemonic Fire",
+        "description": "Improve the combat strength and resilience of the Chaos Lord.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level5_research"
+      },
+      "helper": {
+        "requisition": 37.5,
+        "power": 12.5,
+        "seconds": 0,
+        "name": "Lord’s Daemonic Fire"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_wargear08": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_wargear08",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemonic Rune",
+        "description": "Increase the resilience of Chaos Lords with a protective rune.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level3_research"
+      },
+      "helper": {
+        "requisition": 20,
+        "power": 20,
+        "seconds": 0,
+        "name": "Daemonic Rune"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_wargear09": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_wargear09",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Banner of Chaos",
+        "description": "Increase the resilience of Chaos Lords with a personal standard.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level4_research"
+      },
+      "helper": {
+        "requisition": 15,
+        "power": 7.5,
+        "seconds": 0,
+        "name": "Banner of Chaos"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_wargear10": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_wargear10",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Grand Lord of Chaos",
+        "description": "Transform a Chaos Lord into a Lord in Terminator armour. This replaces the original Lord.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_commander_level6_research"
+      },
+      "helper": {
+        "requisition": 125,
+        "power": 62.5,
+        "seconds": 0,
+        "name": "Grand Lord of Chaos"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_lord_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_lord_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemon Strength",
+        "description": "Unlock the Daemon Strength command for the Chaos Lord.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 80,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_lord_research_1"
+      },
+      "helper": {
+        "requisition": 25,
+        "power": 6.25,
+        "seconds": 80,
+        "name": "Daemon Strength"
+      },
+      "structures": [
+        "bdg_cha_sacrificial_circle_s1"
+      ],
+      "requires": [
+        "res_cha_hq_addon_2"
+      ],
+      "sites": []
+    },
+    "res_cha_lord_chainfist_addon": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_lord_chainfist_addon",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Terminator Lord · Chainfist",
+        "description": "Improve the Terminator Lord’s melee damage with a chainfist.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 6.25,
+        "power": 6.25,
+        "seconds": 0,
+        "name": "Terminator Lord · Chainfist"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_lord_lightningclaw_addon": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_lord_lightningclaw_addon",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Terminator Lord · Lightning Claw",
+        "description": "Improve the Terminator Lord’s melee damage with a lightning claw.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_lord_chainfist_addon"
+      },
+      "helper": {
+        "requisition": 45,
+        "power": 45,
+        "seconds": 0,
+        "name": "Terminator Lord · Lightning Claw"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_lord_flamer_combo_addon": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_lord_flamer_combo_addon",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Terminator Lord · Combi-flamer",
+        "description": "Equip the Terminator Lord with a combi-flamer. This choice excludes his other ranged options.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 6.25,
+        "power": 6.25,
+        "seconds": 0,
+        "name": "Terminator Lord · Combi-flamer"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_lord_plasma_combo_addon": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_lord_plasma_combo_addon",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Terminator Lord · Combi-plasma",
+        "description": "Equip the Terminator Lord with a combi-plasma. This choice excludes his other ranged options.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 12.5,
+        "power": 12.5,
+        "seconds": 0,
+        "name": "Terminator Lord · Combi-plasma"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_lord_melta_combo_addon": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_lord_melta_combo_addon",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Terminator Lord · Combi-melta",
+        "description": "Equip the Terminator Lord with a combi-melta and increase his ranged damage. This choice excludes his other ranged options.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 18.75,
+        "power": 18.75,
+        "seconds": 0,
+        "name": "Terminator Lord · Combi-melta"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_lord_reapercannon_addon": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_lord_reapercannon_addon",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Terminator Lord · Reaper",
+        "description": "Fit a Reaper autocannon to the Terminator Lord. This choice excludes his other ranged options.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 62.5,
+        "power": 35,
+        "seconds": 0,
+        "name": "Terminator Lord · Reaper"
+      },
+      "structures": [
+        "bdg_cha_temple_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear01": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear01",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Hellsword",
+        "description": "Strengthen the melee attacks of the Daemon Lord and its consecrated forms.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level2_research"
+      },
+      "helper": {
+        "requisition": 12.5,
+        "power": 6.25,
+        "seconds": 0,
+        "name": "Hellsword"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear02": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear02",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Greater Hellsword",
+        "description": "Further increase the melee damage of the Daemon Lord and its consecrated forms.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level5_research"
+      },
+      "helper": {
+        "requisition": 31.25,
+        "power": 18.75,
+        "seconds": 0,
+        "name": "Greater Hellsword"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [
+        "res_dae_wargear01"
+      ],
+      "sites": []
+    },
+    "res_dae_research_gift15": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_research_gift15",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemonic Stature · Daemon Lord",
+        "description": "Increase the combat damage of the Daemon Lord and its consecrated forms.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_3"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 250,
+        "seconds": 45,
+        "name": "Daemonic Stature · Daemon Lord"
+      },
+      "structures": [
+        "bdg_dae_gift_circle_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear03": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear03",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Essence of Fear",
+        "description": "Choose the gift of Fear for the Daemon Lord or Daemon Prince.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level2_research"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 20,
+        "seconds": 0,
+        "name": "Essence of Fear"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear04": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear04",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Essence of Flame",
+        "description": "Grant a damaging aura to the Daemon Lord or Daemon Prince.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level4_research"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 37.5,
+        "seconds": 0,
+        "name": "Essence of Flame"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [
+        "res_dae_wargear03"
+      ],
+      "sites": []
+    },
+    "res_dae_wargear05": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear05",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Lord’s Daemonic Armour",
+        "description": "Make the Daemon Lord more resilient and reduce the damage it takes.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level4_research"
+      },
+      "helper": {
+        "requisition": 35,
+        "power": 20,
+        "seconds": 0,
+        "name": "Lord’s Daemonic Armour"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear06": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear06",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Possessed Boots",
+        "description": "Increase the Daemon Lord’s movement speed by 20%.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level3_research"
+      },
+      "helper": {
+        "requisition": 10,
+        "power": 15,
+        "seconds": 0,
+        "name": "Possessed Boots"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear07": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear07",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Possessed Soul",
+        "description": "Improve the Daemon Lord’s speed, regeneration and resilience.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level2_research"
+      },
+      "helper": {
+        "requisition": 18.75,
+        "power": 18.75,
+        "seconds": 0,
+        "name": "Possessed Soul"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear08": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear08",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Possessed Mutation",
+        "description": "Increase the Daemon Lord’s resilience and combat damage.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level6_research"
+      },
+      "helper": {
+        "requisition": 20,
+        "power": 20,
+        "seconds": 0,
+        "name": "Possessed Mutation"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear09": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear09",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemonic Shield",
+        "description": "Reduce damage taken by the Daemon Lord by 20%.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level5_research"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Daemonic Shield"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear10": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear10",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Wings of Daemonhood",
+        "description": "Improve the resilience of the Daemon Lord and its consecrated forms.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level4_research"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Wings of Daemonhood"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear11": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear11",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Gaze of Murder",
+        "description": "Choose the Gaze of Murder gift for the Daemon Lord or Daemon Prince.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_commander_level3_research"
+      },
+      "helper": {
+        "requisition": 12.5,
+        "power": 12.5,
+        "seconds": 0,
+        "name": "Gaze of Murder"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear_angron1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear_angron1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Eyes of Agony",
+        "description": "Improve Angron’s health regeneration.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Eyes of Agony"
+      },
+      "structures": [
+        "bdg_dae_doom_gateway_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear_angron2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear_angron2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Invulnerable Hide",
+        "description": "Every 3 seconds Angron has a 50% chance to reduce shieldable damage to the game minimum for 2 seconds. A separate 10% roll restores up to 1,500 health per second for 3 seconds.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Invulnerable Hide"
+      },
+      "structures": [
+        "bdg_dae_doom_gateway_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear_angron3": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear_angron3",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Soul Rending",
+        "description": "Increase Angron’s weapon damage.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Soul Rending"
+      },
+      "structures": [
+        "bdg_dae_doom_gateway_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear_angron4": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear_angron4",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Catastrophic Powers",
+        "description": "Unlock Angron’s Catastrophic Powers and Daemonic Shroud commands.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Catastrophic Powers"
+      },
+      "structures": [
+        "bdg_dae_doom_gateway_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear_angron5": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear_angron5",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Armour of the Chosen One",
+        "description": "Improve Angron’s regeneration and effective health.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Armour of the Chosen One"
+      },
+      "structures": [
+        "bdg_dae_doom_gateway_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_wargear_angron6": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_wargear_angron6",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Strength of the Dark Gods",
+        "description": "Increase Angron’s combat damage.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 0,
+        "seconds": 0,
+        "name": "Strength of the Dark Gods"
+      },
+      "structures": [
+        "bdg_dae_doom_gateway_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_angron_fire_sword": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_angron_fire_sword",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Angron · Fire Sword",
+        "description": "Choose the Fire Sword for Angron. This choice excludes his other weapons.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 250,
+        "power": 250,
+        "seconds": 0,
+        "name": "Angron · Fire Sword"
+      },
+      "structures": [
+        "bdg_dae_doom_gateway_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_angron_void_sword": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_angron_void_sword",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Angron · Void Sword",
+        "description": "Choose the Void Sword for Angron. This choice excludes his other weapons.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 450,
+        "power": 450,
+        "seconds": 0,
+        "name": "Angron · Void Sword"
+      },
+      "structures": [
+        "bdg_dae_doom_gateway_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_angron_doom_sickle": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_angron_doom_sickle",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Angron · Doom Sickle",
+        "description": "Choose the Doom Sickle for Angron. This choice excludes his other weapons.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 450,
+        "power": 450,
+        "seconds": 0,
+        "name": "Angron · Doom Sickle"
+      },
+      "structures": [
+        "bdg_dae_doom_gateway_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_angron_chosen_sword": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_angron_chosen_sword",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Angron · Sword of the Chosen One",
+        "description": "Choose the Sword of the Chosen One for Angron. This choice excludes his other weapons.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 2500,
+        "power": 2500,
+        "seconds": 0,
+        "name": "Angron · Sword of the Chosen One"
+      },
+      "structures": [
+        "bdg_dae_doom_gateway_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_turret": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_turret",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Firebolt Turrets",
+        "description": "Increase the damage of daemonic turrets and their fortified variants.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_1"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 25,
+        "seconds": 15,
+        "name": "Firebolt Turrets"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_turret_nurgle": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_turret_nurgle",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Poisoned Turrets",
+        "description": "Upgrade the damage of daemonic turrets under the patronage of Nurgle.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_dae_mark_nurgle"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 25,
+        "seconds": 15,
+        "name": "Poisoned Turrets"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [
+        "res_cha_hq_1"
+      ],
+      "sites": []
+    },
+    "res_cha_turret_tzeentch": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_turret_tzeentch",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Bolt of Change Turrets",
+        "description": "Upgrade the damage of daemonic turrets under the patronage of Tzeentch.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_1"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 25,
+        "seconds": 15,
+        "name": "Bolt of Change Turrets"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_hq_super_addon_1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_hq_super_addon_1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Desecrated Castle I",
+        "description": "Double the production speed of the Desecrated Castle.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_sorcerer_research_2"
+      },
+      "helper": {
+        "requisition": 500,
+        "power": 1000,
+        "seconds": 200,
+        "name": "Desecrated Castle I"
+      },
+      "structures": [
+        "bdg_cha_hq_super_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_hq_super_addon_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_hq_super_addon_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Desecrated Castle II",
+        "description": "Double the production speed of the Desecrated Castle.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_apocalypse_research"
+      },
+      "helper": {
+        "requisition": 1250,
+        "power": 2000,
+        "seconds": 300,
+        "name": "Desecrated Castle II"
+      },
+      "structures": [
+        "bdg_cha_hq_super_s1"
+      ],
+      "requires": [
+        "res_cha_hq_super_addon_1"
+      ],
+      "sites": []
+    },
+    "res_cha_list_post_addon_1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_list_post_addon_1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Fortified Listening Post",
+        "description": "Reinforce the listening post. Opens the second level of fortification.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": []
+      },
+      "helper": {
+        "requisition": 22.5,
+        "power": 20,
+        "seconds": 35,
+        "name": "Fortified Listening Post"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": [
+        [
+          "bdg_cha_listeningpost_s1",
+          "bdg_cha_listeningpost_s2",
+          "bdg_cha_listeningpost_s3"
+        ]
+      ]
+    },
+    "res_cha_list_post_addon_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_list_post_addon_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Heavily Fortified Listening Post",
+        "description": "Add a second layer of protection to the listening post.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_list_post_addon_1"
+      },
+      "helper": {
+        "requisition": 60,
+        "power": 37.5,
+        "seconds": 60,
+        "name": "Heavily Fortified Listening Post"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_hq_addon_1"
+      ],
+      "sites": [
+        [
+          "bdg_cha_listeningpost_s1",
+          "bdg_cha_listeningpost_s2",
+          "bdg_cha_listeningpost_s3"
+        ]
+      ]
+    },
+    "res_cha_ritual_confusion_addon": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_ritual_confusion_addon",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Ritual of Confusion",
+        "description": "Study the Ritual of Confusion with a Sorcerer or Daemon Prince.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_apocalypse_research"
+      },
+      "helper": {
+        "requisition": 500,
+        "power": 500,
+        "seconds": 60,
+        "name": "Ritual of Confusion"
+      },
+      "structures": [
+        "bdg_cha_hq_super_s1"
+      ],
+      "requires": [
+        "res_cha_commander_level7_research"
+      ],
+      "sites": []
+    },
+    "res_cha_ritual_eye_addon": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_ritual_eye_addon",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Ritual of the All-Seeing Eye",
+        "description": "Study the All-Seeing Eye with a Sorcerer or Daemon Prince.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_apocalypse_research"
+      },
+      "helper": {
+        "requisition": 100,
+        "power": 100,
+        "seconds": 20,
+        "name": "Ritual of the All-Seeing Eye"
+      },
+      "structures": [
+        "bdg_cha_hq_super_s1"
+      ],
+      "requires": [
+        "res_cha_commander_level7_research"
+      ],
+      "sites": []
+    },
+    "res_cha_ritual_sacrifice_addon": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_ritual_sacrifice_addon",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Ritual of Sacrifice",
+        "description": "Unlock the Ritual of Sacrifice for the Sorcerer and Daemon Prince.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_apocalypse_research"
+      },
+      "helper": {
+        "requisition": 250,
+        "power": 250,
+        "seconds": 30,
+        "name": "Ritual of Sacrifice"
+      },
+      "structures": [
+        "bdg_cha_hq_super_s1"
+      ],
+      "requires": [
+        "res_cha_commander_level7_research"
+      ],
+      "sites": []
+    },
+    "res_cha_turret_addon": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_turret_addon",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Missile Turret",
+        "description": "Upgrade the Chaos gun turret for missile fire.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 6.25,
+        "power": 22.5,
+        "seconds": 15,
+        "name": "Missile Turret"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_generator_boost_research_1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_generator_boost_research_1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Chaos Fortifications I",
+        "description": "Reinforce the Chaos HQ, production buildings, defences and plasma generators. Increase their maximum health by 10%. Each level reduces incoming ranged damage by 3%.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 25,
+        "seconds": 45,
+        "name": "Chaos Fortifications I"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_generator_boost_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_generator_boost_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Chaos Fortifications II",
+        "description": "Reinforce the Chaos HQ, production buildings, defences and plasma generators. Each level reduces incoming ranged damage by 3%. Improve armour by 2% for listening posts and plasma generators.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 37.5,
+        "seconds": 60,
+        "name": "Chaos Fortifications II"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_generator_boost_research_1"
+      ],
+      "sites": []
+    },
+    "res_cha_generator_boost_research_3": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_generator_boost_research_3",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Chaos Fortifications III",
+        "description": "Reinforce the Chaos HQ, production buildings, defences and plasma generators. Each level reduces incoming ranged damage by 3%. Improve armour by 2% for listening posts and plasma generators.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_projectiles"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 56.25,
+        "seconds": 90,
+        "name": "Chaos Fortifications III"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_generator_boost_research_2",
+        "res_cha_hq_addon_2"
+      ],
+      "sites": []
+    },
+    "res_cha_generator_boost_research_4": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_generator_boost_research_4",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Chaos Fortifications IV",
+        "description": "Reinforce the Chaos HQ, production buildings, defences and plasma generators. Each level reduces incoming ranged damage by 3%. Improve armour by 2% for listening posts and plasma generators.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_sorcerer_research_2"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 75,
+        "seconds": 125,
+        "name": "Chaos Fortifications IV"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_generator_boost_research_3",
+        "res_cha_hq_addon_2"
+      ],
+      "sites": []
+    },
+    "res_cha_generator_boost_research_5": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_generator_boost_research_5",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Chaos Fortifications V",
+        "description": "Reinforce the Chaos HQ, production buildings, defences and plasma generators. Each level reduces incoming ranged damage by 3%. Improve armour by 2% for listening posts and plasma generators.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_apocalypse_research"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 100,
+        "seconds": 150,
+        "name": "Chaos Fortifications V"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_generator_boost_research_4",
+        "res_cha_hq_addon_2"
+      ],
+      "sites": []
+    },
+    "res_cha_listening_post_upgrade": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_listening_post_upgrade",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Improved Strategic Hold",
+        "description": "Increase weapon damage at fortified listening posts.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 150,
+        "power": 60,
+        "seconds": 170,
+        "name": "Improved Strategic Hold"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_turret_upgrade1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_turret_upgrade1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Fortified Defences",
+        "description": "Increase the durability and weapon damage of Chaos turrets.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 70,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_1"
+      },
+      "helper": {
+        "requisition": 45,
+        "power": 45,
+        "seconds": 70,
+        "name": "Fortified Defences"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_cha_turret_upgrade2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_turret_upgrade2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Heavily Fortified Defences",
+        "description": "Further strengthen Chaos turrets and their weapons.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 97.5,
+        "power": 97.5,
+        "seconds": 90,
+        "name": "Heavily Fortified Defences"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_turret_upgrade1"
+      ],
+      "sites": []
+    },
+    "res_cha_turret_upgrade3": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_cha_turret_upgrade3",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Dirge Shots",
+        "description": "Increase the damage of Chaos gun and missile turrets.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 70,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_addon_2"
+      },
+      "helper": {
+        "requisition": 68.75,
+        "power": 37.5,
+        "seconds": 70,
+        "name": "Dirge Shots"
+      },
+      "structures": [
+        "bdg_cha_armoury_s1"
+      ],
+      "requires": [
+        "res_cha_mark_slaanesh_research",
+        "res_cha_projectiles"
+      ],
+      "sites": []
+    },
+    "res_dae_generator_boost_research_1": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_generator_boost_research_1",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemon Fortifications I",
+        "description": "Reinforce the Daemon HQ, summoning pits, ritual sites and supporting buildings. Increase their maximum health by 10%. Each level reduces incoming ranged damage by 3%.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_1"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 25,
+        "seconds": 45,
+        "name": "Daemon Fortifications I"
+      },
+      "structures": [
+        "bdg_dae_icon_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_generator_boost_research_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_generator_boost_research_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemon Fortifications II",
+        "description": "Reinforce the Daemon HQ, summoning pits, ritual sites and supporting buildings. Each level reduces incoming ranged damage by 3%. Improve armour by 2% for the Daemon Icon and 1% for the Daemon HQ.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 60,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_2"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 37.5,
+        "seconds": 60,
+        "name": "Daemon Fortifications II"
+      },
+      "structures": [
+        "bdg_dae_icon_s1"
+      ],
+      "requires": [
+        "res_dae_generator_boost_research_1"
+      ],
+      "sites": []
+    },
+    "res_dae_generator_boost_research_3": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_generator_boost_research_3",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemon Fortifications III",
+        "description": "Reinforce the Daemon HQ, summoning pits, ritual sites and supporting buildings. Each level reduces incoming ranged damage by 3%. Improve armour by 2% for the Daemon Icon and 1% for the Daemon HQ.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_3"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 56.25,
+        "seconds": 90,
+        "name": "Daemon Fortifications III"
+      },
+      "structures": [
+        "bdg_dae_icon_s1"
+      ],
+      "requires": [
+        "res_dae_generator_boost_research_2"
+      ],
+      "sites": []
+    },
+    "res_dae_generator_boost_research_4": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_generator_boost_research_4",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemon Fortifications IV",
+        "description": "Reinforce the Daemon HQ, summoning pits, ritual sites and supporting buildings. Each level reduces incoming ranged damage by 3%. Improve armour by 2% for the Daemon Icon and 1% for the Daemon HQ.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_4"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 75,
+        "seconds": 125,
+        "name": "Daemon Fortifications IV"
+      },
+      "structures": [
+        "bdg_dae_icon_s1"
+      ],
+      "requires": [
+        "res_dae_generator_boost_research_3"
+      ],
+      "sites": []
+    },
+    "res_dae_generator_boost_research_5": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_generator_boost_research_5",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Daemon Fortifications V",
+        "description": "Reinforce the Daemon HQ, summoning pits, ritual sites and supporting buildings. Each level reduces incoming ranged damage by 3%. Improve armour by 2% for the Daemon Icon and 1% for the Daemon HQ.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_5"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 100,
+        "seconds": 150,
+        "name": "Daemon Fortifications V"
+      },
+      "structures": [
+        "bdg_dae_icon_s1"
+      ],
+      "requires": [
+        "res_dae_generator_boost_research_4"
+      ],
+      "sites": []
+    },
+    "res_dae_turret_upgrade": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_turret_upgrade",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Fortified Obelisks",
+        "description": "Strengthen the hull and weapons of daemonic turrets.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 70,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_1"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 90,
+        "seconds": 70,
+        "name": "Fortified Obelisks"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [],
+      "sites": []
+    },
+    "res_dae_turret_upgrade_2": {
+      "definition": {
+        "op": "cloneResearch",
+        "id": "res_dae_turret_upgrade_2",
+        "faction": "chaos",
+        "template": "res_spm_veterancy_common_1",
+        "name": "Heavily Fortified Obelisks",
+        "description": "Further increase the durability and weapon damage of daemonic turrets.",
+        "cost": {
+          "Requisition": 0,
+          "Power": 0
+        },
+        "buildTime": 90,
+        "effects": {
+          "requisition": 0.001
+        },
+        "targets": [],
+        "dependsOn": "res_cha_hq_3"
+      },
+      "helper": {
+        "requisition": 0,
+        "power": 195,
+        "seconds": 90,
+        "name": "Heavily Fortified Obelisks"
+      },
+      "structures": [
+        "bdg_dae_hq_s1"
+      ],
+      "requires": [
+        "res_dae_turret_upgrade"
+      ],
+      "sites": []
+    }
+  },
+  "menus": [
+    {
+      "op": "setResearch",
+      "structure": "bdg_cha_temple_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": [
+        "res_cha_cultist_sight_research",
+        "res_cha_commander_level1_research",
+        "res_cha_commander_level2_research",
+        "res_cha_commander_level3_research",
+        "res_cha_commander_level4_research",
+        "res_cha_commander_level5_research",
+        "res_cha_commander_level6_research",
+        "res_cha_commander_level7_research",
+        "res_cha_wargear01",
+        "res_cha_wargear02",
+        "res_cha_wargear03",
+        "res_cha_wargear04",
+        "res_cha_wargear05",
+        "res_cha_wargear06",
+        "res_cha_wargear07",
+        "res_cha_wargear08",
+        "res_cha_wargear09",
+        "res_cha_wargear10",
+        "res_cha_lord_chainfist_addon",
+        "res_cha_lord_lightningclaw_addon",
+        "res_cha_lord_flamer_combo_addon",
+        "res_cha_lord_plasma_combo_addon",
+        "res_cha_lord_melta_combo_addon",
+        "res_cha_lord_reapercannon_addon"
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_cha_sacrificial_circle_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": [
+        "res_cha_lord_research_1",
+        "res_cha_squad_size_increase_research",
+        "res_cha_squad_size_increase_research_2",
+        "res_cha_pact",
+        "res_cha_lord_research_2"
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_cha_armoury_s1",
+      "donor": "bdg_spm_researchcenter_s1",
+      "research": [
+        "res_cha_hq_addon_1",
+        "res_cha_hq_addon_2",
+        "res_cha_squad_cap_research",
+        "res_cha_squad_cap_research_1",
+        "res_cha_squad_cap_research_2",
+        "res_cha_squad_cap_research_3",
+        "res_cha_support_cap_research",
+        "res_cha_support_cap_research_1",
+        "res_cha_support_cap_research_2",
+        "res_cha_support_cap_research_3",
+        "res_cha_mark_khorne_research",
+        "res_cha_mark_nurgle_research",
+        "res_cha_mark_slaanesh_research",
+        "res_cha_mark_tzeentch_research",
+        "res_cha_relic_research_1",
+        "res_cha_relic_research_2",
+        "res_cha_projectiles",
+        "res_cha_sorcerer_research_2",
+        "res_cha_apocalypse_research",
+        "res_cha_ranged_skill_research_2",
+        "res_cha_max_weapons_research_2",
+        "res_cha_armor_upgrade_research_2",
+        "res_cha_max_weapons_research_3",
+        "res_cha_ranged_skill_research",
+        "res_cha_armor_upgrade_research_3",
+        "res_cha_armor_upgrade_research",
+        "res_cha_health_upgrade_research_3",
+        "res_cha_furious_charge_research",
+        "res_cha_health_upgrade_research",
+        "res_cha_health_upgrade_research_2",
+        "res_cha_accuracy_upgrade_research",
+        "res_cha_accuracy_upgrade_research_2",
+        "res_cha_max_weapons_research",
+        "res_cha_purge_the_weak",
+        "res_cha_champion_melee_research_1",
+        "res_cha_champion_melee_research_2",
+        "res_cha_plasma_pistol_research",
+        "res_cha_infiltration_research",
+        "res_cha_frag_grenade_research",
+        "res_cha_accuracy_upgrade_research_3",
+        "res_cha_smoke_grenade_research",
+        "res_cha_flashbang_grenade_research",
+        "res_cha_krak_grenades_research",
+        "res_cha_melta_bomb_research",
+        "res_cha_list_post_addon_1",
+        "res_cha_list_post_addon_2",
+        "res_cha_turret_addon",
+        "res_cha_generator_boost_research_1",
+        "res_cha_generator_boost_research_2",
+        "res_cha_generator_boost_research_3",
+        "res_cha_generator_boost_research_4",
+        "res_cha_generator_boost_research_5",
+        "res_cha_listening_post_upgrade",
+        "res_cha_turret_upgrade1",
+        "res_cha_turret_upgrade2",
+        "res_cha_turret_upgrade3"
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_cha_machine_pit_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": [
+        "res_cha_smoke_launcher_research",
+        "res_cha_vehicle_armor_research"
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_cha_greater_sacrificial_circle_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": [
+        "res_cha_possessed_daemon_fire_research",
+        "res_cha_personalteleporters",
+        "res_cha_gd_research",
+        "res_cha_daemon_prince_research"
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_cha_warpforge_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": []
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_cha_warpgate_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": [
+        "res_cha_titan_armor_research",
+        "res_cha_daemon_armor_research"
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_dae_hq_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": [
+        "res_cha_hq_1",
+        "res_cha_hq_2",
+        "res_cha_hq_3",
+        "res_cha_hq_4",
+        "res_cha_hq_5",
+        "res_dae_mark_khorne",
+        "res_dae_mark_nurgle",
+        "res_dae_mark_slaanesh",
+        "res_dae_mark_tzeentch",
+        "res_cha_turret_warpstorm",
+        "res_dae_commander_level1_research",
+        "res_dae_commander_level2_research",
+        "res_dae_commander_level3_research",
+        "res_dae_commander_level4_research",
+        "res_dae_commander_level5_research",
+        "res_dae_commander_level6_research",
+        "res_dae_commander_level7_research",
+        "res_dae_wargear01",
+        "res_dae_wargear02",
+        "res_dae_wargear03",
+        "res_dae_wargear04",
+        "res_dae_wargear05",
+        "res_dae_wargear06",
+        "res_dae_wargear07",
+        "res_dae_wargear08",
+        "res_dae_wargear09",
+        "res_dae_wargear10",
+        "res_dae_wargear11",
+        "res_cha_turret",
+        "res_cha_turret_nurgle",
+        "res_cha_turret_tzeentch",
+        "res_dae_turret_upgrade",
+        "res_dae_turret_upgrade_2"
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_dae_sacrificial_circle_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": [
+        "res_dae_infantry_health_research_1",
+        "res_dae_infantry_health_research_2",
+        "res_dae_infantry_health_research_3",
+        "res_dae_infantry_weapon_research_1",
+        "res_dae_infantry_weapon_research_2",
+        "res_dae_infantry_weapon_research_3"
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_dae_daemon_pit_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": []
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_dae_doom_gateway_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": [
+        "res_dae_transform_research",
+        "res_dae_wargear_angron1",
+        "res_dae_wargear_angron2",
+        "res_dae_wargear_angron3",
+        "res_dae_wargear_angron4",
+        "res_dae_wargear_angron5",
+        "res_dae_wargear_angron6",
+        "res_cha_angron_fire_sword",
+        "res_cha_angron_void_sword",
+        "res_cha_angron_doom_sickle",
+        "res_cha_angron_chosen_sword"
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_dae_maledictum_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": [
+        "res_dae_research_planetary_exterminator"
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_dae_gift_circle_s1",
+      "donor": "bdg_spm_researchcenter_s1",
+      "research": [
+        "res_dae_research_gift16",
+        "res_dae_research_bloodletters",
+        "res_dae_research_gift4",
+        "res_dae_research_gift18",
+        "res_dae_research_gift3",
+        "res_dae_research_gift1",
+        "res_dae_research_gift13",
+        "res_dae_research_gift5",
+        "res_dae_research_gift8",
+        "res_dae_research_gift10",
+        "res_dae_research_gift9",
+        "res_dae_research_gift17",
+        "res_dae_research_gift2",
+        "res_dae_research_gift15"
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_dae_warp_portal_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": []
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_cha_hq_super_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": [
+        "res_cha_hq_super_addon_1",
+        "res_cha_hq_super_addon_2",
+        "res_cha_ritual_confusion_addon",
+        "res_cha_ritual_eye_addon",
+        "res_cha_ritual_sacrifice_addon"
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_dae_doom_pit_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": []
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_dae_icon_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": [
+        "res_dae_generator_boost_research_1",
+        "res_dae_generator_boost_research_2",
+        "res_dae_generator_boost_research_3",
+        "res_dae_generator_boost_research_4",
+        "res_dae_generator_boost_research_5"
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_dae_lab_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": []
+    }
+  ]
+}

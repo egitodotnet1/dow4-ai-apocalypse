@@ -1,0 +1,472 @@
+[
+  {
+    "op": "addFaction",
+    "id": "chaos",
+    "value": 6,
+    "baseFaction": "SpaceMarine",
+    "name": "Chaos Undivided",
+    "icon": "portraits/chaos_undivided.png",
+    "armyPainter": "blacktemplars",
+    "heroes": [
+      "unit_spm_chaplainuniq_default"
+    ]
+  },
+  {
+    "op": "startingStructureOverride",
+    "faction": "chaos",
+    "structure": "bdg_cha_hq_s1",
+    "template": "bdg_spm_hq_s1"
+  },
+  {
+    "op": "setPointInfrastructure",
+    "faction": "chaos",
+    "powerNode": {
+      "open": "bdg_cha_powernode_open_s1",
+      "edge": "bdg_cha_powernode_edge_s1",
+      "corner": "bdg_cha_powernode_corner_s1"
+    },
+    "generator": "bdg_cha_plasma_generator_s1",
+    "listeningPosts": [
+      "bdg_cha_listeningpost_s1",
+      "bdg_cha_listeningpost_s2",
+      "bdg_cha_listeningpost_s3"
+    ]
+  },
+  {
+    "op": "aiProfile",
+    "faction": "chaos",
+    "donor": "SpaceMarine",
+    "structure": "bdg_cha_hq_s1",
+    "idRemap": {
+      "bdg_spm_hq_s1": "bdg_cha_hq_s1",
+      "bdg_spm_production1_s1": "bdg_cha_temple_s1",
+      "unit_spm_intercessor_boltrifle_default": "unit_cha_marine",
+      "unit_spm_asintercessor_chainswd_default": "unit_cha_khorne_berserker",
+      "bdg_spm_production2_s1": "bdg_cha_machine_pit_s1",
+      "bdg_spm_researchcenter_s1": "bdg_cha_armoury_s1",
+      "bdg_spm_turretsmall_base_s1": "bdg_cha_turret_bolter_s1",
+      "bdg_spm_turretlarge_base_s1": "bdg_dae_turret_s1",
+      "bdg_imp_production1_s1": "bdg_cha_sacrificial_circle_s1",
+      "bdg_spm_production3_s1": "bdg_dae_sacrificial_circle_s1",
+      "bdg_spm_redeployment_s1": "bdg_cha_warpforge_s1"
+    },
+    "additionalProduction": {
+      "bdg_spm_production3_s1": [
+        "bdg_dae_hq_s1",
+        "bdg_dae_daemon_pit_s1"
+      ],
+      "bdg_spm_production2_s1": [
+        "bdg_cha_greater_sacrificial_circle_s1",
+        "bdg_cha_warpgate_s1",
+        "bdg_dae_doom_gateway_s1",
+        "bdg_dae_maledictum_s1"
+      ]
+    },
+    "producers": {
+      "bdg_cha_greater_sacrificial_circle_s1": {
+        "capital": [
+          "unit_cha_lord_of_change",
+          "unit_cha_titan_oracle",
+          "unit_cha_knight_despoiler",
+          "unit_cha_knight_nurglite",
+          "unit_cha_primarch_fulgrim"
+        ],
+        "elite": [
+          "unit_cha_mutilator",
+          "unit_cha_obliterator"
+        ],
+        "melee": [
+          "unit_cha_possessed_marine"
+        ],
+        "line": [
+          "unit_cha_warp_storm"
+        ]
+      },
+      "bdg_cha_hq_s1": {
+        "line": [
+          "unit_cha_cultist",
+          "unit_cha_slave",
+          "unit_cha_possess_bloodthirster",
+          "unit_cha_possess_guo",
+          "unit_cha_possess_keeper",
+          "unit_cha_summon_gate",
+          "unit_cha_eye_of_warp",
+          "unit_cha_worship_khorne",
+          "unit_cha_worship_slaanesh",
+          "unit_cha_rise_rifles"
+        ],
+        "command": [
+          "unit_cha_lord_khorne",
+          "unit_cha_lord_nurgle",
+          "unit_cha_lord_slaanesh",
+          "unit_cha_lord_undivided",
+          "unit_cha_rise_tzeentch"
+        ]
+      },
+      "bdg_cha_hq_super_s1": {
+        "line": [
+          "unit_cha_world_end",
+          "unit_cha_superweapon_storm",
+          "unit_cha_ritual_sacrifice",
+          "unit_cha_ritual_sacrifice_prince",
+          "unit_cha_ritual_confusion_prince",
+          "unit_cha_ritual_confusion",
+          "unit_cha_ritual_eye_prince",
+          "unit_cha_ritual_eye"
+        ]
+      },
+      "bdg_cha_machine_pit_s1": {
+        "capital": [
+          "unit_cha_baneblade",
+          "unit_am_titan_banelord",
+          "unit_cha_knight_myrmidon"
+        ],
+        "tank": [
+          "unit_cha_brass_scorpion",
+          "unit_cha_deathwheel",
+          "unit_cha_defiler",
+          "unit_cha_dreadnought",
+          "unit_cha_predator",
+          "unit_cha_vindicator"
+        ],
+        "light": [
+          "unit_cha_hell_talon",
+          "unit_cha_thunderhawk"
+        ],
+        "carrier": [
+          "unit_cha_landraider",
+          "unit_cha_rhino"
+        ],
+        "line": [
+          "unit_cha_smoke_launchers",
+          "unit_cha_smoke_launchers_lr"
+        ],
+        "melee": [
+          "unit_cha_rise_butcher"
+        ]
+      },
+      "bdg_cha_sacrificial_circle_s1": {
+        "line": [
+          "unit_cha_marine_icon_bearer",
+          "unit_cha_ascend_daemon_prince",
+          "unit_cha_catastrophic_power",
+          "unit_cha_catastrophic_power_prince",
+          "unit_cha_doombolt",
+          "unit_cha_doombolt_prince",
+          "unit_cha_doombolt_psyker",
+          "unit_cha_meteors",
+          "unit_cha_corruption",
+          "unit_cha_corruption_prince",
+          "unit_cha_bolt_of_change",
+          "unit_cha_bolt_of_change_improved",
+          "unit_cha_bolt_of_change_greater",
+          "unit_cha_chains_of_torment",
+          "unit_cha_chains_of_torment_prince",
+          "unit_cha_commander_bomb",
+          "unit_cha_summon_shrine",
+          "unit_cha_summon_shrine_prince"
+        ],
+        "command": [
+          "unit_cha_psyker",
+          "unit_cha_sorcerer"
+        ]
+      },
+      "bdg_cha_temple_s1": {
+        "line": [
+          "unit_cha_havoc_marine",
+          "unit_cha_marine",
+          "unit_cha_noise_marine",
+          "unit_cha_plague_marine",
+          "unit_cha_rubric_marine",
+          "unit_cha_renegades",
+          "unit_cha_warp_time",
+          "unit_cha_daemon_strength",
+          "unit_cha_grand_lord"
+        ],
+        "elite": [
+          "unit_cha_marine_bike",
+          "unit_cha_lord_terminator",
+          "unit_cha_raptor",
+          "unit_cha_terminator_khorne",
+          "unit_cha_terminator"
+        ],
+        "melee": [
+          "unit_cha_khorne_berserker"
+        ],
+        "command": [
+          "unit_cha_lord"
+        ]
+      },
+      "bdg_cha_warpforge_s1": {
+        "line": [
+          "unit_cha_havoc_marine",
+          "unit_cha_marine",
+          "unit_cha_noise_marine",
+          "unit_cha_plague_marine",
+          "unit_cha_rubric_marine"
+        ],
+        "elite": [
+          "unit_cha_marine_bike",
+          "unit_cha_rise_blightguard",
+          "unit_cha_rise_ecstatic_guard",
+          "unit_cha_rise_coven_guard"
+        ],
+        "tank": [
+          "unit_cha_dreadnought",
+          "unit_cha_rise_dreadnought",
+          "unit_cha_rise_leviathan",
+          "unit_cha_rise_red_leviathan",
+          "unit_cha_siege_howitzer"
+        ],
+        "melee": [
+          "unit_cha_khorne_berserker"
+        ],
+        "carrier": [
+          "unit_cha_assaultpod"
+        ]
+      },
+      "bdg_cha_warpgate_s1": {
+        "light": [
+          "unit_cha_heldrake"
+        ],
+        "line": [
+          "unit_cha_spawn_hell_talon"
+        ]
+      },
+      "bdg_dae_daemon_pit_s1": {
+        "light": [
+          "unit_dae_blight_drones"
+        ],
+        "capital": [
+          "unit_dae_bloodthirster",
+          "unit_dae_guo",
+          "unit_dae_keeper_of_secrets",
+          "unit_dae_lord_of_change"
+        ],
+        "command": [
+          "unit_dae_daemon_prince_khorne",
+          "unit_dae_daemon_prince_nurgle",
+          "unit_dae_daemon_prince_slaanesh",
+          "unit_dae_daemon_prince_tzeentch"
+        ],
+        "tank": [
+          "unit_dae_defiler_khorne",
+          "unit_dae_defiler_nurgle",
+          "unit_dae_defiler_slaanesh",
+          "unit_dae_defiler_tzeentch",
+          "unit_dae_soul_grinder"
+        ],
+        "melee": [
+          "unit_dae_jugg",
+          "unit_dae_warp_spawn"
+        ],
+        "line": [
+          "unit_dae_warp_storm_spawn",
+          "unit_dae_wall_of_fire_tzeentch",
+          "unit_dae_spawn_nurglings"
+        ]
+      },
+      "bdg_dae_doom_gateway_s1": {
+        "capital": [
+          "unit_dae_greater_brass_scorpion",
+          "unit_dae_primarch_angron"
+        ],
+        "light": [
+          "unit_dae_hell_drake"
+        ],
+        "line": [
+          "unit_dae_spawn_angron_bloodthirster",
+          "unit_dae_angron_catastrophic_powers",
+          "unit_dae_angron_daemonic_shroud"
+        ]
+      },
+      "bdg_dae_doom_pit_s1": {
+        "line": [
+          "unit_dae_exterminator"
+        ]
+      },
+      "bdg_dae_hq_s1": {
+        "light": [
+          "unit_dae_fury"
+        ],
+        "command": [
+          "unit_dae_khorne_herald",
+          "unit_dae_lord",
+          "unit_dae_nurgle_herald",
+          "unit_dae_slaanesh_herald",
+          "unit_dae_tzeentch_herald"
+        ],
+        "line": [
+          "unit_dae_lost_soul",
+          "unit_dae_great_transformation",
+          "unit_dae_rift_summon",
+          "unit_dae_rift_lord",
+          "unit_dae_rift_hellspawn",
+          "unit_dae_rift_release",
+          "unit_dae_warp_storm",
+          "unit_dae_wall_of_fire_lord",
+          "unit_dae_wall_of_fire_prince",
+          "unit_dae_hellmouth",
+          "unit_dae_doom",
+          "unit_dae_plane_shift",
+          "unit_dae_gaze_of_murder"
+        ]
+      },
+      "bdg_dae_maledictum_s1": {
+        "melee": [
+          "unit_dae_hell_spawn"
+        ],
+        "line": [
+          "unit_dae_wall_of_fire",
+          "unit_dae_doom_blast",
+          "unit_dae_superweapon_storm",
+          "unit_dae_spawn_furies",
+          "unit_dae_maledictum_protection"
+        ]
+      },
+      "bdg_dae_sacrificial_circle_s1": {
+        "melee": [
+          "unit_dae_bloodletters",
+          "unit_dae_daemonettes",
+          "unit_dae_daemonettes_greater",
+          "unit_dae_fiends",
+          "unit_dae_flesh_hound",
+          "unit_dae_pink_horror_minions",
+          "unit_dae_plague_bearers"
+        ],
+        "line": [
+          "unit_dae_blue_horror",
+          "unit_dae_flamers",
+          "unit_dae_horblu",
+          "unit_dae_nurgling",
+          "unit_dae_pink_horror"
+        ],
+        "light": [
+          "unit_dae_screamers"
+        ]
+      },
+      "bdg_dae_warp_portal_s1": {
+        "melee": [
+          "unit_dae_bloodletters",
+          "unit_dae_daemonettes",
+          "unit_dae_daemonettes_greater",
+          "unit_dae_fiends",
+          "unit_dae_flesh_hound",
+          "unit_dae_pink_horror_minions",
+          "unit_dae_plague_bearers"
+        ],
+        "line": [
+          "unit_dae_blue_horror",
+          "unit_dae_flamers",
+          "unit_dae_horblu",
+          "unit_dae_nurgling",
+          "unit_dae_pink_horror"
+        ],
+        "light": [
+          "unit_dae_screamers"
+        ]
+      }
+    },
+    "roles": {
+      "line": {
+        "weights": [
+          90,
+          80,
+          55,
+          28,
+          20,
+          16,
+          10
+        ]
+      },
+      "elite": {
+        "weights": [
+          10,
+          20,
+          15,
+          12,
+          12,
+          8,
+          8
+        ]
+      },
+      "melee": {
+        "weights": [
+          0,
+          0,
+          7,
+          5,
+          6,
+          5,
+          5
+        ]
+      },
+      "command": {
+        "weights": [
+          0,
+          0,
+          5,
+          5,
+          4,
+          3,
+          3
+        ]
+      },
+      "light": {
+        "weights": [
+          0,
+          0,
+          0,
+          14,
+          18,
+          9,
+          6
+        ]
+      },
+      "carrier": {
+        "weights": [
+          0,
+          0,
+          0,
+          14,
+          18,
+          9,
+          6
+        ]
+      },
+      "tank": {
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          24,
+          28
+        ]
+      },
+      "capital": {
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ]
+      }
+    }
+  },
+  {
+    "op": "startingUnits",
+    "faction": "chaos",
+    "replaceDonor": true,
+    "squads": [
+      {
+        "unit": "unit_cha_slave",
+        "count": 1
+      }
+    ]
+  }
+]

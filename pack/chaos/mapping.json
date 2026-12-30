@@ -1,0 +1,4481 @@
+{
+  "unit_am_titan_banelord": {
+    "name": "Adrammelech",
+    "template": "unit_warlord",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      268,
+      269,
+      902
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_ascend_daemon_prince": {
+    "name": "Daemonic Ascension",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      177,
+      814
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_assaultpod": {
+    "name": "Dreadclaw Assault Pod",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      225,
+      815
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_baneblade": {
+    "name": "Plague Reaper",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "baneblade",
+    "kit": "battery",
+    "reference": [
+      92,
+      472,
+      683
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_bloodletters": {
+    "name": "Bloodletters",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "bloodletter",
+    "kit": "base",
+    "reference": [
+      93,
+      553,
+      554,
+      684
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_bloodthirster": {
+    "name": "Exalted Bloodthirster",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "thirster",
+    "kit": "base",
+    "reference": [
+      94,
+      555,
+      685
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_bolt_of_change": {
+    "name": "Bolt of Change",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      226,
+      816
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_bolt_of_change_greater": {
+    "name": "Bolt of Change (greater)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      228,
+      817
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_bolt_of_change_improved": {
+    "name": "Bolt of Change (improved)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      227,
+      818
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_brass_scorpion": {
+    "name": "Brass Scorpion",
+    "template": "unit_adm_dunecrawler_eradicbeamer_default",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "scorpion",
+    "kit": "base",
+    "reference": [
+      95,
+      248,
+      475,
+      686
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_catastrophic_power": {
+    "name": "Catastrophic Power",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      187,
+      819
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_catastrophic_power_prince": {
+    "name": "Catastrophic Power (Daemon Prince)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      188,
+      820
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_chains_of_torment": {
+    "name": "Chains of Torment",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      229,
+      821
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_chains_of_torment_prince": {
+    "name": "Chains of Torment (Daemon Prince)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      230,
+      822
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_commander_bomb": {
+    "name": "Commander Bomb",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      231,
+      823
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_corruption": {
+    "name": "Corruption",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      213,
+      824
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_corruption_prince": {
+    "name": "Corruption (Daemon Prince)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      214,
+      825
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_cultist": {
+    "name": "Cultists",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cultist",
+    "kit": "pistol",
+    "reference": [
+      96,
+      477,
+      478,
+      479,
+      480,
+      481,
+      482,
+      483,
+      484,
+      620,
+      687
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_daemon_prince": {
+    "name": "Daemon Prince",
+    "template": "unit_ork_warbossuniq_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "prince",
+    "kit": "base",
+    "reference": [
+      97,
+      519,
+      688
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_daemon_strength": {
+    "name": "Daemon Strength",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_temple_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      234,
+      826
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_daemonettes": {
+    "name": "Daemonettes",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "daemonette",
+    "kit": "base",
+    "reference": [
+      98,
+      568,
+      569,
+      689
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_deathwheel": {
+    "name": "Deathwheel",
+    "template": "unit_adm_dunecrawler_eradicbeamer_default",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "wheel",
+    "kit": "base",
+    "reference": [
+      99,
+      656,
+      690
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_defiler": {
+    "name": "Defiler",
+    "template": "unit_adm_dunecrawler_eradicbeamer_default",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "defiler",
+    "kit": "base",
+    "reference": [
+      100,
+      243,
+      485,
+      631,
+      691
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_doombolt": {
+    "name": "Doombolt",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      194,
+      827
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_doombolt_prince": {
+    "name": "Doombolt (Daemon Prince)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      195,
+      828
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_doombolt_psyker": {
+    "name": "Doombolt (Psyker)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      196,
+      829
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_dreadnought": {
+    "name": "Helbrute",
+    "template": "unit_spm_dreadnoughtrdm_onsgatling_default",
+    "via": [
+      "bdg_cha_machine_pit_s1",
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default",
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "brute",
+    "kit": "base",
+    "reference": [
+      101,
+      490,
+      632,
+      692
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_eye_of_warp": {
+    "name": "Eye of the Warp",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      201,
+      830
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_grand_lord": {
+    "name": "Grand Lord of Chaos",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_temple_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      235,
+      831
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_guo": {
+    "name": "Great Unclean One",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "unclean",
+    "kit": "base",
+    "reference": [
+      102,
+      576,
+      693
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_havoc_marine": {
+    "name": "Havoc Marines",
+    "template": "unit_spm_intercessor_boltrifle_default",
+    "via": [
+      "bdg_cha_temple_s1",
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "havoc",
+    "kit": "base",
+    "reference": [
+      85,
+      491,
+      492,
+      615,
+      694
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_heldrake": {
+    "name": "Heldrake",
+    "template": "unit_ork_deffkopta_rokkit_default",
+    "via": [
+      "bdg_cha_warpgate_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "drake",
+    "kit": "base",
+    "reference": [
+      103,
+      493,
+      695
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_hell_talon": {
+    "name": "Hell Talon",
+    "template": "unit_ork_deffkopta_rokkit_default",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "talon",
+    "kit": "base",
+    "reference": [
+      104,
+      253,
+      494,
+      696
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_horror": {
+    "name": "Horrors",
+    "template": "unit_spm_intercessor_boltrifle_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "pink",
+    "kit": "base",
+    "reference": [
+      105,
+      593,
+      594,
+      595,
+      596,
+      697
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_keeper_of_secrets": {
+    "name": "Favoured Keeper of Secrets",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "lw_crowned",
+    "kit": "base",
+    "reference": [
+      106,
+      583,
+      698
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_khorne_berserker": {
+    "name": "Khorne Berzerkers",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [
+      "bdg_cha_temple_s1",
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cr_berzerker_chainaxe",
+    "kit": "base",
+    "reference": [
+      107,
+      473,
+      474,
+      621,
+      699
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_knight_despoiler": {
+    "name": "Knight Despoiler",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [
+      "bdg_cha_greater_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "lw_brass",
+    "kit": "base",
+    "reference": [
+      262,
+      679,
+      897,
+      914
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_knight_myrmidon": {
+    "name": "Myrmidon",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "lw_myrmidon",
+    "kit": "base",
+    "reference": [
+      261,
+      678,
+      896,
+      913
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_knight_nurglite": {
+    "name": "Nurglite Knight",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [
+      "bdg_cha_greater_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "lw_mire",
+    "kit": "base",
+    "reference": [
+      263,
+      680,
+      898,
+      915
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_landraider": {
+    "name": "Chaos Land Raider",
+    "template": "unit_spm_repulsorexec_plasmainci_default",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "raider",
+    "kit": "battery",
+    "reference": [
+      108,
+      497,
+      700
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_lord": {
+    "name": "Chaos Lord",
+    "template": "unit_spm_phoboscptuniq_default",
+    "via": [
+      "bdg_cha_temple_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "lord",
+    "kit": "pistol",
+    "reference": [
+      109,
+      498,
+      701
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_lord_khorne": {
+    "name": "Champion of Khorne",
+    "template": "unit_spm_phoboscptuniq_default",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cr_lordkhorne",
+    "kit": "pistol",
+    "reference": [
+      110,
+      501,
+      702
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_lord_nurgle": {
+    "name": "Champion of Nurgle",
+    "template": "unit_spm_phoboscptuniq_default",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cr_lordnurgle",
+    "kit": "pistol",
+    "reference": [
+      111,
+      502,
+      703
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_lord_of_change": {
+    "name": "Chosen Lord of Change",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [
+      "bdg_cha_greater_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "change",
+    "kit": "base",
+    "reference": [
+      112,
+      251,
+      585,
+      704
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_lord_slaanesh": {
+    "name": "Champion of Slaanesh",
+    "template": "unit_spm_phoboscptuniq_default",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cr_lordslaanesh",
+    "kit": "pistol",
+    "reference": [
+      113,
+      503,
+      705
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_lord_terminator": {
+    "name": "Chaos Lord in Terminator Armour",
+    "template": "unit_spm_terminator_stormbolter_tls",
+    "via": [
+      "bdg_cha_temple_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cr_chaoslord",
+    "kit": "base",
+    "reference": [
+      114,
+      504,
+      505,
+      706
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_lord_undivided": {
+    "name": "Hellsmith",
+    "template": "unit_spm_phoboscptuniq_default",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "lord",
+    "kit": "bolter",
+    "reference": [
+      115,
+      499,
+      707
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_marine": {
+    "name": "Chaos Space Marines",
+    "template": "unit_spm_intercessor_boltrifle_default",
+    "via": [
+      "bdg_cha_temple_s1",
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cr_chaosmarine_boltgun",
+    "kit": "base",
+    "reference": [
+      88,
+      506,
+      507,
+      616,
+      708
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_marine_bike": {
+    "name": "Chaos Attack Bike",
+    "template": "unit_spm_chaplainuniq_default",
+    "via": [
+      "bdg_cha_temple_s1",
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "bike",
+    "kit": "base",
+    "reference": [
+      86,
+      627,
+      653,
+      709
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_marine_icon_bearer": {
+    "name": "Chaos Icon Bearer",
+    "template": "unit_spm_intercessor_boltrifle_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "marine",
+    "kit": "pistol",
+    "reference": [
+      87,
+      495,
+      496,
+      710
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_meteors": {
+    "name": "Meteors",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      197,
+      832
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_mutilator": {
+    "name": "Mutilators",
+    "template": "unit_spm_terminator_stormbolter_tls",
+    "via": [
+      "bdg_cha_greater_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "mutilator",
+    "kit": "base",
+    "reference": [
+      116,
+      508,
+      509,
+      711
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_noise_marine": {
+    "name": "Noise Marines",
+    "template": "unit_spm_intercessor_boltrifle_default",
+    "via": [
+      "bdg_cha_temple_s1",
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "noise",
+    "kit": "base",
+    "reference": [
+      89,
+      510,
+      511,
+      617,
+      712
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_obliterator": {
+    "name": "Obliterators",
+    "template": "unit_spm_terminator_stormbolter_tls",
+    "via": [
+      "bdg_cha_greater_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "obliterator",
+    "kit": "base",
+    "reference": [
+      117,
+      512,
+      513,
+      713
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_plague_bearers": {
+    "name": "Plaguebearers",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "bearer",
+    "kit": "base",
+    "reference": [
+      118,
+      603,
+      604,
+      714
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_plague_marine": {
+    "name": "Plague Marines",
+    "template": "unit_spm_intercessor_boltrifle_default",
+    "via": [
+      "bdg_cha_temple_s1",
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "plague",
+    "kit": "bolter",
+    "reference": [
+      90,
+      514,
+      515,
+      618,
+      715
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_possess_bloodthirster": {
+    "name": "Daemonic Possession: Bloodthirster",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      174,
+      833
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_possess_guo": {
+    "name": "Daemonic Possession: Great Unclean One",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      175,
+      834
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_possess_keeper": {
+    "name": "Daemonic Possession: Keeper of Secrets",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      176,
+      835
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_possessed_marine": {
+    "name": "Possessed Marines",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [
+      "bdg_cha_greater_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "possessed",
+    "kit": "base",
+    "reference": [
+      119,
+      516,
+      517,
+      716
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_predator": {
+    "name": "Chaos Predator",
+    "template": "unit_spm_gladiator_reaper_default",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "predator",
+    "kit": "battery",
+    "reference": [
+      120,
+      518,
+      717
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_primarch_fulgrim": {
+    "name": "Fulgrim",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [
+      "bdg_cha_greater_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "lw_fulgrim",
+    "kit": "base",
+    "reference": [
+      264,
+      681,
+      899,
+      916
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_psyker": {
+    "name": "Chaos Psyker",
+    "template": "unit_spm_chflibruniq_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "seer",
+    "kit": "base",
+    "reference": [
+      121,
+      520,
+      718
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_raptor": {
+    "name": "Raptors",
+    "template": "unit_spm_asint_jumppack_tls",
+    "via": [
+      "bdg_cha_temple_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "raptor",
+    "kit": "pistol",
+    "reference": [
+      122,
+      521,
+      622,
+      719
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_renegades": {
+    "name": "Renegades",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_temple_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cultist",
+    "kit": "base",
+    "reference": [
+      123,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529,
+      623,
+      720
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_rhino": {
+    "name": "Chaos Rhino Transport",
+    "template": "unit_spm_repulsorexec_plasmainci_default",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "rhino",
+    "kit": "base",
+    "reference": [
+      124,
+      530,
+      721
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_rise_blightguard": {
+    "name": "Nurgle Terminators",
+    "template": "unit_spm_terminator_stormbolter_tls",
+    "via": [
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cr_nurterminator_combi",
+    "kit": "base",
+    "reference": [
+      665,
+      666,
+      887,
+      904
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_rise_butcher": {
+    "name": "Khorne Dreadnought",
+    "template": "unit_spm_dreadnoughtrdm_onsgatling_default",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "cr_bzkdreadnought_cc",
+    "kit": "base",
+    "reference": [
+      257,
+      674,
+      892,
+      909
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_rise_coven_guard": {
+    "name": "Tzeentch Terminators",
+    "template": "unit_spm_terminator_stormbolter_tls",
+    "via": [
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cr_tzeterminator_combi",
+    "kit": "base",
+    "reference": [
+      669,
+      670,
+      889,
+      906
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_rise_dreadnought": {
+    "name": "Chaos Dreadnought",
+    "template": "unit_spm_dreadnoughtrdm_onsgatling_default",
+    "via": [
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "cr_dreadnought_af",
+    "kit": "base",
+    "reference": [
+      256,
+      673,
+      891,
+      908
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_rise_ecstatic_guard": {
+    "name": "Slaanesh Terminators",
+    "template": "unit_spm_terminator_stormbolter_tls",
+    "via": [
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cr_slaterminator_combi",
+    "kit": "base",
+    "reference": [
+      667,
+      668,
+      888,
+      905
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_rise_leviathan": {
+    "name": "Leviathan Dreadnought",
+    "template": "unit_spm_dreadnoughtrdm_onsgatling_default",
+    "via": [
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "cr_leviathan_ad",
+    "kit": "base",
+    "reference": [
+      258,
+      675,
+      893,
+      910
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_rise_red_leviathan": {
+    "name": "Khorne Leviathan",
+    "template": "unit_spm_dreadnoughtrdm_onsgatling_default",
+    "via": [
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "cr_bzkleviathan_ad",
+    "kit": "base",
+    "reference": [
+      259,
+      676,
+      894,
+      911
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_rise_rifles": {
+    "name": "Rifle Cultists",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cr_cultist_autogun",
+    "kit": "base",
+    "reference": [
+      657,
+      658,
+      659,
+      660,
+      661,
+      662,
+      663,
+      664,
+      886,
+      903
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_rise_tzeentch": {
+    "name": "Champion of Tzeentch",
+    "template": "unit_spm_terminator_stormbolter_tls",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cr_lordtzeentch",
+    "kit": "base",
+    "reference": [
+      671,
+      672,
+      890,
+      907
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_ritual_confusion": {
+    "name": "Ritual of Confusion (Sorcerer)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_super_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      879,
+      880
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_ritual_confusion_prince": {
+    "name": "Ritual of Confusion (Daemon Prince)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_super_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      877,
+      878
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_ritual_eye": {
+    "name": "Ritual of the All-Seeing Eye (Sorcerer)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_super_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      883,
+      884
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_ritual_eye_prince": {
+    "name": "Ritual of the All-Seeing Eye (Daemon Prince)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_super_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      881,
+      882
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_ritual_sacrifice": {
+    "name": "Ritual: Sacrifice (Sorcerer)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_super_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      232,
+      836
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_ritual_sacrifice_prince": {
+    "name": "Ritual: Sacrifice (Daemon Prince)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_super_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      233,
+      837
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_rubric_marine": {
+    "name": "Rubric Marines",
+    "template": "unit_spm_intercessor_boltrifle_default",
+    "via": [
+      "bdg_cha_temple_s1",
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "rubric",
+    "kit": "base",
+    "reference": [
+      91,
+      531,
+      532,
+      619,
+      722
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_screamers": {
+    "name": "Screamers",
+    "template": "unit_ork_deffkopta_rokkit_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "screamer",
+    "kit": "base",
+    "reference": [
+      125,
+      533,
+      723
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_siege_howitzer": {
+    "name": "Hellforge Howitzer",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_cha_warpforge_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "lw_siege",
+    "kit": "base",
+    "reference": [
+      265,
+      682,
+      900,
+      917
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_slave": {
+    "name": "Heretic",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cultist",
+    "kit": "base",
+    "reference": [
+      126,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540,
+      541,
+      542,
+      724
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_smoke_launchers": {
+    "name": "Smoke Launchers",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      218,
+      838
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_smoke_launchers_lr": {
+    "name": "Smoke Launchers (Land Raider)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      219,
+      839
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_sorcerer": {
+    "name": "Chaos Sorcerer",
+    "template": "unit_spm_chflibruniq_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cr_sorcerer",
+    "kit": "base",
+    "reference": [
+      127,
+      543,
+      725
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_spawn_hell_talon": {
+    "name": "Hell Talon (from a Heldrake)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_warpgate_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      223,
+      840
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_summon_gate": {
+    "name": "Summon Gate",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      189,
+      841
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_summon_shrine": {
+    "name": "Summon Chaos Shrine (Sorcerer)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      239,
+      842
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_summon_shrine_prince": {
+    "name": "Summon Chaos Shrine (Daemon Prince)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      240,
+      843
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_superweapon_storm": {
+    "name": "Superweapon: Warp Storm",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_super_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      211,
+      844
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_terminator": {
+    "name": "Chaos Terminators",
+    "template": "unit_spm_terminator_stormbolter_tls",
+    "via": [
+      "bdg_cha_temple_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cr_terminator_combi",
+    "kit": "base",
+    "reference": [
+      131,
+      544,
+      545,
+      624,
+      726
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_terminator_khorne": {
+    "name": "Khorne Terminators",
+    "template": "unit_spm_terminator_stormbolter_tls",
+    "via": [
+      "bdg_cha_temple_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "cr_bzkterminator_combi",
+    "kit": "base",
+    "reference": [
+      130,
+      546,
+      547,
+      626,
+      727
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_thunderhawk": {
+    "name": "Chaos Thunderhawk",
+    "template": "unit_ork_deffkopta_rokkit_default",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "thunderhawk",
+    "kit": "base",
+    "reference": [
+      128,
+      548,
+      728
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_titan_oracle": {
+    "name": "Oracle of Ruin",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [
+      "bdg_cha_greater_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "lw_oracle",
+    "kit": "base",
+    "reference": [
+      260,
+      677,
+      895,
+      912
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_vindicator": {
+    "name": "Chaos Vindicator",
+    "template": "unit_spm_gladiator_reaper_default",
+    "via": [
+      "bdg_cha_machine_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "vindicator",
+    "kit": "base",
+    "reference": [
+      129,
+      254,
+      549,
+      729
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_cha_warp_storm": {
+    "name": "Warp Storm (Lord of Change)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_greater_sacrificial_circle_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      198,
+      845
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_warp_time": {
+    "name": "Warp Time (Aspiring Sorcerer)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_temple_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      217,
+      846
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_world_end": {
+    "name": "Warp Storm of World End",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_super_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      209,
+      847
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_worship_khorne": {
+    "name": "Worship of Khorne",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      215,
+      848
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_cha_worship_slaanesh": {
+    "name": "Worship of Slaanesh",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_cha_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      216,
+      849
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_angron_catastrophic_powers": {
+    "name": "Catastrophic Powers (Angron)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_doom_gateway_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      236,
+      850
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_angron_daemonic_shroud": {
+    "name": "Daemonic Shroud (Angron)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_doom_gateway_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      237,
+      851
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_blight_drones": {
+    "name": "Blight Drone",
+    "template": "unit_ork_deffkopta_rokkit_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "drone",
+    "kit": "base",
+    "reference": [
+      132,
+      550,
+      730
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_bloodletters": {
+    "name": "Bloodletters",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [
+      "bdg_dae_sacrificial_circle_s1",
+      "bdg_dae_warp_portal_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "bloodletter",
+    "kit": "base",
+    "reference": [
+      133,
+      551,
+      552,
+      731
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_bloodthirster": {
+    "name": "Bloodthirster",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "thirster",
+    "kit": "base",
+    "reference": [
+      134,
+      556,
+      732
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_bloodthirster_angron": {
+    "name": "Angron's Bloodthirsters",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "thirster",
+    "kit": "base",
+    "reference": [
+      135,
+      557,
+      733
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_blue_horror": {
+    "name": "Blue Horrors",
+    "template": "unit_spm_intercessor_boltrifle_default",
+    "via": [
+      "bdg_dae_sacrificial_circle_s1",
+      "bdg_dae_warp_portal_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "blue",
+    "kit": "base",
+    "reference": [
+      136,
+      558,
+      559,
+      734
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_consecrate_khorne": {
+    "name": "Mark the Daemon Lord • Khorne",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      180,
+      852
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_consecrate_nurgle": {
+    "name": "Mark the Daemon Lord • Nurgle",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      182,
+      853
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_consecrate_slaanesh": {
+    "name": "Mark the Daemon Lord • Slaanesh",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      184,
+      854
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_consecrate_tzeentch": {
+    "name": "Mark the Daemon Lord • Tzeentch",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      186,
+      855
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_daemon_prince": {
+    "name": "Greater Daemon Prince",
+    "template": "unit_ork_warbossuniq_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "undivided",
+    "kit": "base",
+    "reference": [
+      137,
+      609,
+      735
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_daemon_prince_khorne": {
+    "name": "Daemon Prince of Khorne",
+    "template": "unit_ork_warbossuniq_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "prince_khorne",
+    "kit": "base",
+    "reference": [
+      138,
+      605,
+      736
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_daemon_prince_nurgle": {
+    "name": "Daemon Prince of Nurgle",
+    "template": "unit_ork_warbossuniq_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "prince_nurgle",
+    "kit": "base",
+    "reference": [
+      139,
+      606,
+      737
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_daemon_prince_slaanesh": {
+    "name": "Daemon Prince of Slaanesh",
+    "template": "unit_ork_warbossuniq_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "prince_slaanesh",
+    "kit": "base",
+    "reference": [
+      140,
+      607,
+      738
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_daemon_prince_tzeentch": {
+    "name": "Daemon Prince of Tzeentch",
+    "template": "unit_ork_warbossuniq_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "prince_tzeentch",
+    "kit": "base",
+    "reference": [
+      141,
+      608,
+      739
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_daemonettes": {
+    "name": "Daemonettes",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [
+      "bdg_dae_sacrificial_circle_s1",
+      "bdg_dae_warp_portal_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "daemonette",
+    "kit": "base",
+    "reference": [
+      142,
+      566,
+      567,
+      740
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_daemonettes_greater": {
+    "name": "Favoured Daemonettes",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [
+      "bdg_dae_sacrificial_circle_s1",
+      "bdg_dae_warp_portal_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "daemonette",
+    "kit": "base",
+    "reference": [
+      143,
+      570,
+      571,
+      741
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_defiler_khorne": {
+    "name": "Blood Slaughterer of Khorne",
+    "template": "unit_adm_dunecrawler_eradicbeamer_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "defiler",
+    "kit": "base",
+    "reference": [
+      144,
+      244,
+      486,
+      742
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_defiler_nurgle": {
+    "name": "Desecrator of Nurgle",
+    "template": "unit_adm_dunecrawler_eradicbeamer_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "defiler",
+    "kit": "base",
+    "reference": [
+      145,
+      245,
+      487,
+      743
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_defiler_slaanesh": {
+    "name": "Debaser of Slaanesh",
+    "template": "unit_adm_dunecrawler_eradicbeamer_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "defiler",
+    "kit": "sonic",
+    "reference": [
+      146,
+      246,
+      488,
+      744
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_defiler_tzeentch": {
+    "name": "Deceiver of Tzeentch",
+    "template": "unit_adm_dunecrawler_eradicbeamer_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "defiler",
+    "kit": "warp",
+    "reference": [
+      147,
+      247,
+      489,
+      745
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_doom": {
+    "name": "Doom",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      207,
+      856
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_doom_blast": {
+    "name": "Doom Blast",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_maledictum_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      208,
+      857
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_exterminator": {
+    "name": "Planetary Exterminator",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_doom_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      212,
+      858
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_fiends": {
+    "name": "Fiends of Slaanesh",
+    "template": "unit_ork_squighogboy_standard_default",
+    "via": [
+      "bdg_dae_sacrificial_circle_s1",
+      "bdg_dae_warp_portal_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "houndless",
+    "kit": "base",
+    "reference": [
+      148,
+      572,
+      746
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_flamers": {
+    "name": "Flamers of Tzeentch",
+    "template": "unit_ork_shootaboy_shoota_default",
+    "via": [
+      "bdg_dae_sacrificial_circle_s1",
+      "bdg_dae_warp_portal_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "flamer",
+    "kit": "base",
+    "reference": [
+      149,
+      573,
+      747
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_flesh_hound": {
+    "name": "Flesh Hounds",
+    "template": "unit_ork_squighogboy_standard_default",
+    "via": [
+      "bdg_dae_sacrificial_circle_s1",
+      "bdg_dae_warp_portal_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "hound",
+    "kit": "base",
+    "reference": [
+      150,
+      574,
+      748
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_fury": {
+    "name": "Furies",
+    "template": "unit_ork_deffkopta_rokkit_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "fury",
+    "kit": "base",
+    "reference": [
+      151,
+      575,
+      749
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_gaze_of_murder": {
+    "name": "Gaze of Murder",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      885,
+      901
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_great_transformation": {
+    "name": "Great Transformation",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      178,
+      859
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_greater_brass_scorpion": {
+    "name": "Greater Brass Scorpion",
+    "template": "unit_adm_dunecrawler_eradicbeamer_default",
+    "via": [
+      "bdg_dae_doom_gateway_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "scorpion",
+    "kit": "base",
+    "reference": [
+      152,
+      249,
+      476,
+      750
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_guo": {
+    "name": "Great Unclean One",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "unclean",
+    "kit": "base",
+    "reference": [
+      153,
+      577,
+      751
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_hell_drake": {
+    "name": "Heldrake",
+    "template": "unit_ork_deffkopta_rokkit_default",
+    "via": [
+      "bdg_dae_doom_gateway_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "drake",
+    "kit": "base",
+    "reference": [
+      154,
+      610,
+      752
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_hell_spawn": {
+    "name": "Hell Spawn",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [
+      "bdg_dae_maledictum_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "spawn",
+    "kit": "base",
+    "reference": [
+      155,
+      562,
+      563,
+      753
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_hellmouth": {
+    "name": "Hellmouth",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      206,
+      860
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_horblu": {
+    "name": "Shadow Fiend",
+    "template": "unit_spm_intercessor_boltrifle_default",
+    "via": [
+      "bdg_dae_sacrificial_circle_s1",
+      "bdg_dae_warp_portal_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "shadow",
+    "kit": "base",
+    "reference": [
+      156,
+      560,
+      561,
+      625,
+      754
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_jugg": {
+    "name": "Bloodcrusher",
+    "template": "unit_ork_squighogboy_standard_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "rider",
+    "kit": "base",
+    "reference": [
+      157,
+      582,
+      755
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_keeper_of_secrets": {
+    "name": "Keeper of Secrets",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "lw_crowned",
+    "kit": "base",
+    "reference": [
+      158,
+      584,
+      756
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_khorne_herald": {
+    "name": "Herald of Khorne",
+    "template": "unit_ork_warbossuniq_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "khherald",
+    "kit": "base",
+    "reference": [
+      159,
+      578,
+      757
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_lord": {
+    "name": "Daemon Lord",
+    "template": "unit_spm_phoboscptuniq_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "lord",
+    "kit": "base",
+    "reference": [
+      160,
+      500,
+      758
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_lord_khorne": {
+    "name": "Daemon Lord of Khorne",
+    "template": "unit_spm_phoboscptuniq_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "lord",
+    "kit": "base",
+    "reference": [
+      179,
+      611,
+      759
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_lord_nurgle": {
+    "name": "Daemon Lord of Nurgle",
+    "template": "unit_spm_phoboscptuniq_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "lord",
+    "kit": "base",
+    "reference": [
+      181,
+      612,
+      760
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_lord_of_change": {
+    "name": "Lord of Change",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "change",
+    "kit": "base",
+    "reference": [
+      161,
+      252,
+      586,
+      761
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_lord_slaanesh": {
+    "name": "Daemon Lord of Slaanesh",
+    "template": "unit_spm_phoboscptuniq_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "lord",
+    "kit": "base",
+    "reference": [
+      183,
+      613,
+      762
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_lord_tzeentch": {
+    "name": "Daemon Lord of Tzeentch",
+    "template": "unit_spm_phoboscptuniq_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "magister",
+    "kit": "base",
+    "reference": [
+      185,
+      614,
+      763
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_lost_soul": {
+    "name": "Lost Soul",
+    "template": "unit_nec_scarabs_standard_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "skull",
+    "kit": "base",
+    "reference": [
+      162,
+      655,
+      764
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_maledictum_protection": {
+    "name": "Maledictum Protection",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_maledictum_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      238,
+      861
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_nurgle_herald": {
+    "name": "Herald of Nurgle",
+    "template": "unit_ork_warbossuniq_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "nuherald",
+    "kit": "base",
+    "reference": [
+      163,
+      579,
+      765
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_nurgling": {
+    "name": "Nurglings",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [
+      "bdg_dae_sacrificial_circle_s1",
+      "bdg_dae_warp_portal_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "nurglings",
+    "kit": "base",
+    "reference": [
+      164,
+      587,
+      588,
+      766
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_pink_horror": {
+    "name": "Pink Horrors",
+    "template": "unit_spm_intercessor_boltrifle_default",
+    "via": [
+      "bdg_dae_sacrificial_circle_s1",
+      "bdg_dae_warp_portal_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "pink",
+    "kit": "base",
+    "reference": [
+      165,
+      589,
+      590,
+      591,
+      592,
+      628,
+      767
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_pink_horror_minions": {
+    "name": "Summoned Pink Horrors",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [
+      "bdg_dae_sacrificial_circle_s1",
+      "bdg_dae_warp_portal_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "pink",
+    "kit": "base",
+    "reference": [
+      166,
+      597,
+      598,
+      599,
+      600,
+      629,
+      768
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_plague_bearers": {
+    "name": "Plaguebearers",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [
+      "bdg_dae_sacrificial_circle_s1",
+      "bdg_dae_warp_portal_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default",
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "bearer",
+    "kit": "base",
+    "reference": [
+      167,
+      601,
+      602,
+      630,
+      769
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_plane_shift": {
+    "name": "Plane Shift",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      220,
+      862
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_primarch_angron": {
+    "name": "Daemon Primarch Angron",
+    "template": "unit_ork_gorkanaut_megashoota_default",
+    "via": [
+      "bdg_dae_doom_gateway_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "angron",
+    "kit": "base",
+    "reference": [
+      168,
+      652,
+      770
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_rift_hellspawn": {
+    "name": "Infernal Rift Portal (Hell Spawn)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      192,
+      863
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_rift_lord": {
+    "name": "Infernal Rift Portal (Daemon Lord)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      191,
+      864
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_rift_portal": {
+    "name": "Summoned Rift Portal",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      241,
+      242,
+      255,
+      813
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_rift_release": {
+    "name": "Release from the Infernal Rift",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      193,
+      865
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_rift_summon": {
+    "name": "Summon Infernal Rift Portal",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      190,
+      866
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_screamers": {
+    "name": "Screamers",
+    "template": "unit_ork_deffkopta_rokkit_default",
+    "via": [
+      "bdg_dae_sacrificial_circle_s1",
+      "bdg_dae_warp_portal_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default",
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "screamer",
+    "kit": "base",
+    "reference": [
+      169,
+      534,
+      771
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_slaanesh_herald": {
+    "name": "Herald of Slaanesh",
+    "template": "unit_nec_wraith_claws_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "slherald",
+    "kit": "base",
+    "reference": [
+      170,
+      580,
+      772
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_soul_grinder": {
+    "name": "Soul Grinder",
+    "template": "unit_adm_dunecrawler_eradicbeamer_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "grinder",
+    "kit": "base",
+    "reference": [
+      171,
+      250,
+      654,
+      773
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_spawn_angron_bloodthirster": {
+    "name": "Angron's Bloodthirster",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_doom_gateway_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      224,
+      867
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_spawn_furies": {
+    "name": "Furies (from a Hell Spawn)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_maledictum_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      221,
+      868
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_spawn_nurglings": {
+    "name": "Nurglings (from a Great Unclean One)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      222,
+      869
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_superweapon_storm": {
+    "name": "Superweapon: Warp Storm",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_maledictum_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      210,
+      870
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_tzeentch_herald": {
+    "name": "Herald of Tzeentch",
+    "template": "unit_ork_warbossuniq_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "tzherald",
+    "kit": "base",
+    "reference": [
+      172,
+      581,
+      774
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_wall_of_fire": {
+    "name": "Wall of Fire",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_maledictum_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      202,
+      871
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_wall_of_fire_lord": {
+    "name": "Wall of Fire (Daemon Lord)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      203,
+      872
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_wall_of_fire_prince": {
+    "name": "Wall of Fire (Daemon Prince)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      204,
+      873
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_wall_of_fire_tzeentch": {
+    "name": "Wall of Fire (Prince of Tzeentch)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      205,
+      874
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_warp_spawn": {
+    "name": "Greater Warp Spawn",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "spawn",
+    "kit": "base",
+    "reference": [
+      173,
+      564,
+      565,
+      775
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip",
+      "AIA-Units-Legion-01.zip"
+    ]
+  },
+  "unit_dae_warp_storm": {
+    "name": "Warp Storm (Daemon Lord)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      199,
+      875
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "unit_dae_warp_storm_spawn": {
+    "name": "Warp Storm (Warp Spawn)",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_dae_daemon_pit_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      200,
+      876
+    ],
+    "archives": [
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_armoury_s1": {
+    "name": "Chaos Armory",
+    "template": "bdg_spm_researchcenter_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      10,
+      11,
+      12,
+      455,
+      776
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_greater_sacrificial_circle_s1": {
+    "name": "Daemon Pit",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      16,
+      17,
+      18,
+      270,
+      457,
+      777
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_hq_s1": {
+    "name": "Desecrated Stronghold",
+    "template": "bdg_spm_hq_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      1,
+      2,
+      3,
+      271,
+      471,
+      778
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_hq_super_s1": {
+    "name": "Desecrated Castle",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      66,
+      67,
+      68,
+      272,
+      467,
+      779
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_listeningpost_s1": {
+    "name": "Listening Post",
+    "template": "bdg_spm_listeningpost_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      81,
+      649,
+      780
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_listeningpost_s2": {
+    "name": "Listening Post",
+    "template": "bdg_spm_listeningpost_s2",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      82,
+      650,
+      781
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_listeningpost_s3": {
+    "name": "Listening Post",
+    "template": "bdg_spm_listeningpost_s3",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      83,
+      651,
+      782
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_machine_pit_s1": {
+    "name": "Machine Pit",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      13,
+      14,
+      15,
+      273,
+      456,
+      783
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_mine_field_s1": {
+    "name": "Mine Field",
+    "template": "bdg_ork_cover_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      64,
+      65,
+      640,
+      784
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_plasma_generator_s1": {
+    "name": "Plasma Generator",
+    "template": "bdg_spm_powergenerator_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      80,
+      648,
+      785
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_powernode_corner_s1": {
+    "name": "Power node · corner",
+    "template": "bdg_spm_powernode_corner_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      79,
+      647,
+      786
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_powernode_edge_s1": {
+    "name": "Power node · edge",
+    "template": "bdg_spm_powernode_edge_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      78,
+      646,
+      787
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_powernode_open_s1": {
+    "name": "Power node · open",
+    "template": "bdg_spm_powernode_open_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      77,
+      645,
+      788
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_sacrificial_circle_s1": {
+    "name": "Sacrificial Circle",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      7,
+      8,
+      9,
+      274,
+      454,
+      789
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_shrine_khorne_s1": {
+    "name": "Chaos Shrine",
+    "template": "bdg_spm_turretlarge_base_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      50,
+      51,
+      52,
+      790
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_tanktrap_s1": {
+    "name": "Tainted Tank Trap",
+    "template": "bdg_ork_cover_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      62,
+      63,
+      639,
+      791
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_temple_s1": {
+    "name": "Chaos Temple",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      4,
+      5,
+      6,
+      275,
+      453,
+      792
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_turret_bolter_cap_s1": {
+    "name": "Heavy Bolter Turret",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      53,
+      54,
+      637,
+      793
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_turret_bolter_s1": {
+    "name": "Heavy Bolter Turret",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      25,
+      26,
+      635,
+      794
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_wall_s1": {
+    "name": "Tainted Defensive Wall",
+    "template": "bdg_ork_cover_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      60,
+      61,
+      638,
+      795
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_warp_pillar_s1": {
+    "name": "Warp Pillar",
+    "template": "bdg_ork_cover_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      266,
+      267,
+      796
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_warpforge_s1": {
+    "name": "Warp Forge",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      19,
+      20,
+      21,
+      276,
+      458,
+      797
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_cha_warpgate_s1": {
+    "name": "Gate of the Dark Mechanicum",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      22,
+      23,
+      24,
+      277,
+      459,
+      798
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_dae_daemon_pit_s1": {
+    "name": "Greater Daemon Portal",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      33,
+      34,
+      35,
+      278,
+      462,
+      799
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_dae_doom_gateway_s1": {
+    "name": "Nightmare Gateway",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      36,
+      37,
+      38,
+      279,
+      463,
+      800
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_dae_doom_pit_s1": {
+    "name": "Nightmare Altar",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      69,
+      70,
+      280,
+      468,
+      641,
+      801
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_dae_eye_of_terror_s1": {
+    "name": "Eye of Madness",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      75,
+      76,
+      644,
+      802
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_dae_gift_circle_s1": {
+    "name": "Dark Circle",
+    "template": "bdg_spm_researchcenter_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      41,
+      42,
+      43,
+      465,
+      803
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_dae_hq_s1": {
+    "name": "Warp Gate",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      27,
+      28,
+      29,
+      281,
+      460,
+      804
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_dae_icon_s1": {
+    "name": "Warp Signature",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      71,
+      72,
+      469,
+      642,
+      805
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_dae_lab_s1": {
+    "name": "Infernal Lab",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      73,
+      74,
+      470,
+      643,
+      806
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_dae_maledictum_s1": {
+    "name": "The Maledictum",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      39,
+      40,
+      282,
+      464,
+      636,
+      807
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_dae_sacrificial_circle_s1": {
+    "name": "Lesser Daemon Portal",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      30,
+      31,
+      32,
+      283,
+      461,
+      808
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_dae_turret_cap_s1": {
+    "name": "Daemonclaws Obelisk",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      55,
+      56,
+      57,
+      809
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_dae_turret_maledictum_s1": {
+    "name": "Daemonfang Obelisk",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      58,
+      59,
+      810
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_dae_turret_s1": {
+    "name": "Daemonclaws Obelisk",
+    "template": "bdg_spm_turretlarge_base_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      44,
+      45,
+      46,
+      811
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  },
+  "bdg_dae_warp_portal_s1": {
+    "name": "Infernal Rift Portal",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      47,
+      48,
+      49,
+      284,
+      466,
+      812
+    ],
+    "archives": [
+      "AIA-Units-Chaos-01.zip",
+      "AIA-Units-Chaos-02.zip"
+    ]
+  }
+}

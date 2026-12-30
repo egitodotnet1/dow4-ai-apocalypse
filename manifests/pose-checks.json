@@ -1,0 +1,2528 @@
+{
+  "stats": {
+    "files": 104,
+    "roles": 372,
+    "frames": 36822,
+    "transforms": 3401084,
+    "treads": 17
+  },
+  "poses": {
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_angron_chosen_sword.pose": {
+      "format": "AIApose2",
+      "joints": 99,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "1": {
+          "frames": 36,
+          "rate": 29.16666603088379
+        },
+        "2": {
+          "frames": 101,
+          "rate": 29.702970504760742
+        },
+        "3": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        }
+      },
+      "tracks": [],
+      "frames": 319,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_angron_doom_sickle.pose": {
+      "format": "AIApose2",
+      "joints": 99,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "1": {
+          "frames": 36,
+          "rate": 29.16666603088379
+        },
+        "2": {
+          "frames": 101,
+          "rate": 29.702970504760742
+        },
+        "3": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        }
+      },
+      "tracks": [],
+      "frames": 319,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_angron_fire_sword.pose": {
+      "format": "AIApose2",
+      "joints": 99,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "1": {
+          "frames": 36,
+          "rate": 29.16666603088379
+        },
+        "2": {
+          "frames": 101,
+          "rate": 29.702970504760742
+        },
+        "3": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        }
+      },
+      "tracks": [],
+      "frames": 319,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_angron_void_sword.pose": {
+      "format": "AIApose2",
+      "joints": 99,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "1": {
+          "frames": 36,
+          "rate": 29.16666603088379
+        },
+        "2": {
+          "frames": 101,
+          "rate": 29.702970504760742
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 289,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_lord_melta.pose": {
+      "format": "AIApose2",
+      "joints": 31,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 249,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_scarab_reaper.pose": {
+      "format": "AIApose2",
+      "joints": 69,
+      "roles": {
+        "0": {
+          "frames": 521,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 47,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 11,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 78,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 657,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_terminator_heavy_flamer.pose": {
+      "format": "AIApose2",
+      "joints": 37,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 249,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_terminator_plasma_cannon.pose": {
+      "format": "AIApose2",
+      "joints": 37,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 249,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_terminator_reaper.pose": {
+      "format": "AIApose2",
+      "joints": 37,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 249,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/carry_terminator_serpenta.pose": {
+      "format": "AIApose2",
+      "joints": 37,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 249,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/mortar.pose": {
+      "format": "AIApose2",
+      "joints": 68,
+      "roles": {
+        "0": {
+          "frames": 121,
+          "rate": 29.752065658569336
+        },
+        "1": {
+          "frames": 23,
+          "rate": 28.69565200805664
+        },
+        "2": {
+          "frames": 81,
+          "rate": 29.629629135131836
+        }
+      },
+      "tracks": [],
+      "frames": 225,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/raptor_bolt_pistol.pose": {
+      "format": "AIApose2",
+      "joints": 19,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 39,
+          "rate": 29.230770111083984
+        }
+      },
+      "tracks": [],
+      "frames": 197,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/raptor_melta.pose": {
+      "format": "AIApose2",
+      "joints": 19,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 219,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/raptor_plague_flame.pose": {
+      "format": "AIApose2",
+      "joints": 19,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        }
+      },
+      "tracks": [],
+      "frames": 249,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Arms/Poses/raptor_plasma_pistol.pose": {
+      "format": "AIApose2",
+      "joints": 19,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 39,
+          "rate": 29.230770111083984
+        }
+      },
+      "tracks": [],
+      "frames": 197,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/angron.pose": {
+      "format": "AIApose2",
+      "joints": 99,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "1": {
+          "frames": 36,
+          "rate": 29.16666603088379
+        },
+        "2": {
+          "frames": 101,
+          "rate": 29.702970504760742
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 289,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/baneblade.pose": {
+      "format": "AIApose4",
+      "joints": 141,
+      "roles": {
+        "0": {
+          "frames": 61,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        }
+      },
+      "tracks": [
+        {
+          "first": 11,
+          "bones": 65,
+          "steps": 1024
+        },
+        {
+          "first": 76,
+          "bones": 65,
+          "steps": 1024
+        }
+      ],
+      "frames": 173,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/bearer.pose": {
+      "format": "AIApose2",
+      "joints": 42,
+      "roles": {
+        "0": {
+          "frames": 89,
+          "rate": 29.662921905517578
+        },
+        "1": {
+          "frames": 25,
+          "rate": 28.80000114440918
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 175,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/berserk.pose": {
+      "format": "AIApose2",
+      "joints": 91,
+      "roles": {
+        "0": {
+          "frames": 301,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 27,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 61,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 82,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 471,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/bike.pose": {
+      "format": "AIApose4",
+      "joints": 27,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "1": {
+          "frames": 101,
+          "rate": 29.702970504760742
+        },
+        "2": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [
+        {
+          "first": 25,
+          "bones": 1,
+          "steps": 0
+        },
+        {
+          "first": 26,
+          "bones": 1,
+          "steps": 0
+        }
+      ],
+      "frames": 344,
+      "maxNormError": 3.5762786865234375e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/bloodletter.pose": {
+      "format": "AIApose2",
+      "joints": 40,
+      "roles": {
+        "0": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        },
+        "1": {
+          "frames": 33,
+          "rate": 29.09090805053711
+        },
+        "3": {
+          "frames": 31,
+          "rate": 29.032258987426758
+        }
+      },
+      "tracks": [],
+      "frames": 125,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/blue.pose": {
+      "format": "AIApose2",
+      "joints": 39,
+      "roles": {
+        "0": {
+          "frames": 211,
+          "rate": 29.857820510864258
+        },
+        "1": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "2": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 454,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/brute.pose": {
+      "format": "AIApose2",
+      "joints": 445,
+      "roles": {
+        "0": {
+          "frames": 409,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 35,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 31,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 112,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 587,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/change.pose": {
+      "format": "AIApose2",
+      "joints": 304,
+      "roles": {
+        "0": {
+          "frames": 401,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 401,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 339,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 92,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 1233,
+      "maxNormError": 1.7881393432617188e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_berzerker_chainaxe.pose": {
+      "format": "AIApose2",
+      "joints": 46,
+      "roles": {
+        "0": {
+          "frames": 259,
+          "rate": 59.999996185302734
+        },
+        "1": {
+          "frames": 47,
+          "rate": 60.00001907348633
+        },
+        "2": {
+          "frames": 39,
+          "rate": 59.99988555908203
+        },
+        "3": {
+          "frames": 47,
+          "rate": 60.00031661987305
+        }
+      },
+      "tracks": [],
+      "frames": 392,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_bzkdreadnought_cc.pose": {
+      "format": "AIApose2",
+      "joints": 22,
+      "roles": {
+        "0": {
+          "frames": 141,
+          "rate": 30.000001907348633
+        },
+        "1": {
+          "frames": 27,
+          "rate": 29.434030532836914
+        },
+        "3": {
+          "frames": 39,
+          "rate": 30.399999618530273
+        }
+      },
+      "tracks": [],
+      "frames": 207,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_bzkleviathan_ad.pose": {
+      "format": "AIApose2",
+      "joints": 23,
+      "roles": {
+        "0": {
+          "frames": 141,
+          "rate": 30.000001907348633
+        },
+        "1": {
+          "frames": 27,
+          "rate": 29.434030532836914
+        },
+        "2": {
+          "frames": 20,
+          "rate": 30.000457763671875
+        },
+        "3": {
+          "frames": 39,
+          "rate": 30.399999618530273
+        }
+      },
+      "tracks": [],
+      "frames": 227,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_bzkterminator_combi.pose": {
+      "format": "AIApose2",
+      "joints": 39,
+      "roles": {
+        "0": {
+          "frames": 258,
+          "rate": 60.0
+        },
+        "1": {
+          "frames": 53,
+          "rate": 59.999332427978516
+        },
+        "2": {
+          "frames": 54,
+          "rate": 59.999935150146484
+        },
+        "3": {
+          "frames": 47,
+          "rate": 59.99972152709961
+        }
+      },
+      "tracks": [],
+      "frames": 412,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_chaoslord.pose": {
+      "format": "AIApose2",
+      "joints": 56,
+      "roles": {
+        "0": {
+          "frames": 301,
+          "rate": 60.0
+        },
+        "1": {
+          "frames": 57,
+          "rate": 59.999935150146484
+        },
+        "2": {
+          "frames": 34,
+          "rate": 60.0
+        },
+        "3": {
+          "frames": 136,
+          "rate": 59.99979782104492
+        }
+      },
+      "tracks": [],
+      "frames": 528,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_chaosmarine_boltgun.pose": {
+      "format": "AIApose2",
+      "joints": 45,
+      "roles": {
+        "0": {
+          "frames": 259,
+          "rate": 59.999996185302734
+        },
+        "1": {
+          "frames": 45,
+          "rate": 59.99998092651367
+        },
+        "2": {
+          "frames": 47,
+          "rate": 59.999935150146484
+        },
+        "3": {
+          "frames": 49,
+          "rate": 60.000343322753906
+        }
+      },
+      "tracks": [],
+      "frames": 400,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_cultist_autogun.pose": {
+      "format": "AIApose2",
+      "joints": 47,
+      "roles": {
+        "0": {
+          "frames": 136,
+          "rate": 60.0
+        },
+        "1": {
+          "frames": 33,
+          "rate": 60.00091552734375
+        },
+        "2": {
+          "frames": 103,
+          "rate": 59.99997329711914
+        },
+        "3": {
+          "frames": 47,
+          "rate": 60.00031661987305
+        }
+      },
+      "tracks": [],
+      "frames": 319,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_dreadnought_af.pose": {
+      "format": "AIApose2",
+      "joints": 23,
+      "roles": {
+        "0": {
+          "frames": 141,
+          "rate": 30.000001907348633
+        },
+        "1": {
+          "frames": 27,
+          "rate": 29.434030532836914
+        },
+        "2": {
+          "frames": 20,
+          "rate": 30.000457763671875
+        },
+        "3": {
+          "frames": 39,
+          "rate": 30.399999618530273
+        }
+      },
+      "tracks": [],
+      "frames": 227,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_leviathan_ad.pose": {
+      "format": "AIApose2",
+      "joints": 23,
+      "roles": {
+        "0": {
+          "frames": 141,
+          "rate": 30.000001907348633
+        },
+        "1": {
+          "frames": 27,
+          "rate": 29.434030532836914
+        },
+        "2": {
+          "frames": 20,
+          "rate": 30.000457763671875
+        },
+        "3": {
+          "frames": 39,
+          "rate": 30.399999618530273
+        }
+      },
+      "tracks": [],
+      "frames": 227,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_lordkhorne.pose": {
+      "format": "AIApose2",
+      "joints": 56,
+      "roles": {
+        "0": {
+          "frames": 301,
+          "rate": 60.0
+        },
+        "1": {
+          "frames": 57,
+          "rate": 59.999935150146484
+        },
+        "2": {
+          "frames": 34,
+          "rate": 60.0
+        },
+        "3": {
+          "frames": 136,
+          "rate": 59.99979782104492
+        }
+      },
+      "tracks": [],
+      "frames": 528,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_lordnurgle.pose": {
+      "format": "AIApose2",
+      "joints": 56,
+      "roles": {
+        "0": {
+          "frames": 301,
+          "rate": 60.0
+        },
+        "1": {
+          "frames": 57,
+          "rate": 59.999935150146484
+        },
+        "2": {
+          "frames": 34,
+          "rate": 60.0
+        },
+        "3": {
+          "frames": 136,
+          "rate": 59.99979782104492
+        }
+      },
+      "tracks": [],
+      "frames": 528,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_lordslaanesh.pose": {
+      "format": "AIApose2",
+      "joints": 56,
+      "roles": {
+        "0": {
+          "frames": 301,
+          "rate": 60.0
+        },
+        "1": {
+          "frames": 57,
+          "rate": 59.999935150146484
+        },
+        "2": {
+          "frames": 34,
+          "rate": 60.0
+        },
+        "3": {
+          "frames": 136,
+          "rate": 59.99979782104492
+        }
+      },
+      "tracks": [],
+      "frames": 528,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_lordtzeentch.pose": {
+      "format": "AIApose2",
+      "joints": 56,
+      "roles": {
+        "0": {
+          "frames": 301,
+          "rate": 60.0
+        },
+        "1": {
+          "frames": 57,
+          "rate": 59.999935150146484
+        },
+        "2": {
+          "frames": 34,
+          "rate": 60.0
+        },
+        "3": {
+          "frames": 136,
+          "rate": 59.99979782104492
+        }
+      },
+      "tracks": [],
+      "frames": 528,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_nurterminator_combi.pose": {
+      "format": "AIApose2",
+      "joints": 39,
+      "roles": {
+        "0": {
+          "frames": 258,
+          "rate": 60.0
+        },
+        "1": {
+          "frames": 53,
+          "rate": 59.999332427978516
+        },
+        "2": {
+          "frames": 54,
+          "rate": 59.999935150146484
+        },
+        "3": {
+          "frames": 47,
+          "rate": 59.99972152709961
+        }
+      },
+      "tracks": [],
+      "frames": 412,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_slaterminator_combi.pose": {
+      "format": "AIApose2",
+      "joints": 39,
+      "roles": {
+        "0": {
+          "frames": 258,
+          "rate": 60.0
+        },
+        "1": {
+          "frames": 53,
+          "rate": 59.999332427978516
+        },
+        "2": {
+          "frames": 54,
+          "rate": 59.999935150146484
+        },
+        "3": {
+          "frames": 47,
+          "rate": 59.99972152709961
+        }
+      },
+      "tracks": [],
+      "frames": 412,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_sorcerer.pose": {
+      "format": "AIApose2",
+      "joints": 71,
+      "roles": {
+        "0": {
+          "frames": 301,
+          "rate": 60.0
+        },
+        "1": {
+          "frames": 45,
+          "rate": 59.99998092651367
+        },
+        "2": {
+          "frames": 51,
+          "rate": 60.000091552734375
+        },
+        "3": {
+          "frames": 205,
+          "rate": 59.99997329711914
+        }
+      },
+      "tracks": [],
+      "frames": 602,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_terminator_combi.pose": {
+      "format": "AIApose2",
+      "joints": 39,
+      "roles": {
+        "0": {
+          "frames": 258,
+          "rate": 60.0
+        },
+        "1": {
+          "frames": 53,
+          "rate": 59.999332427978516
+        },
+        "2": {
+          "frames": 54,
+          "rate": 59.999935150146484
+        },
+        "3": {
+          "frames": 47,
+          "rate": 59.99972152709961
+        }
+      },
+      "tracks": [],
+      "frames": 412,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_tzeterminator_combi.pose": {
+      "format": "AIApose2",
+      "joints": 39,
+      "roles": {
+        "0": {
+          "frames": 258,
+          "rate": 60.0
+        },
+        "1": {
+          "frames": 53,
+          "rate": 59.999332427978516
+        },
+        "2": {
+          "frames": 54,
+          "rate": 59.999935150146484
+        },
+        "3": {
+          "frames": 47,
+          "rate": 59.99972152709961
+        }
+      },
+      "tracks": [],
+      "frames": 412,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cultist.pose": {
+      "format": "AIApose2",
+      "joints": 63,
+      "roles": {
+        "0": {
+          "frames": 173,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 31,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 225,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/daemonette.pose": {
+      "format": "AIApose2",
+      "joints": 32,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "1": {
+          "frames": 31,
+          "rate": 29.032258987426758
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 183,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/defiler.pose": {
+      "format": "AIApose2",
+      "joints": 38,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 249,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/drake.pose": {
+      "format": "AIApose2",
+      "joints": 193,
+      "roles": {
+        "0": {
+          "frames": 129,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 129,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 61,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 319,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/drone.pose": {
+      "format": "AIApose2",
+      "joints": 8,
+      "roles": {
+        "0": {
+          "frames": 81,
+          "rate": 29.629629135131836
+        },
+        "1": {
+          "frames": 81,
+          "rate": 29.629629135131836
+        },
+        "2": {
+          "frames": 17,
+          "rate": 28.235294342041016
+        }
+      },
+      "tracks": [],
+      "frames": 179,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/flamer.pose": {
+      "format": "AIApose2",
+      "joints": 22,
+      "roles": {
+        "0": {
+          "frames": 95,
+          "rate": 29.6842098236084
+        },
+        "1": {
+          "frames": 52,
+          "rate": 29.423076629638672
+        },
+        "2": {
+          "frames": 69,
+          "rate": 29.565217971801758
+        },
+        "3": {
+          "frames": 69,
+          "rate": 29.565217971801758
+        }
+      },
+      "tracks": [],
+      "frames": 285,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/fury.pose": {
+      "format": "AIApose2",
+      "joints": 51,
+      "roles": {
+        "0": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        },
+        "1": {
+          "frames": 121,
+          "rate": 29.752065658569336
+        },
+        "3": {
+          "frames": 31,
+          "rate": 29.032258987426758
+        }
+      },
+      "tracks": [],
+      "frames": 213,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/grinder.pose": {
+      "format": "AIApose2",
+      "joints": 32,
+      "roles": {
+        "0": {
+          "frames": 181,
+          "rate": 29.83425521850586
+        },
+        "1": {
+          "frames": 31,
+          "rate": 29.032258987426758
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 273,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/havoc.pose": {
+      "format": "AIApose2",
+      "joints": 91,
+      "roles": {
+        "0": {
+          "frames": 301,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 27,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 81,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 409,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/hound.pose": {
+      "format": "AIApose2",
+      "joints": 103,
+      "roles": {
+        "0": {
+          "frames": 43,
+          "rate": 29.302326202392578
+        },
+        "1": {
+          "frames": 33,
+          "rate": 29.09090805053711
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 137,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/houndless.pose": {
+      "format": "AIApose2",
+      "joints": 57,
+      "roles": {
+        "0": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        },
+        "1": {
+          "frames": 33,
+          "rate": 29.09090805053711
+        },
+        "3": {
+          "frames": 51,
+          "rate": 29.41176414489746
+        }
+      },
+      "tracks": [],
+      "frames": 145,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/keeper.pose": {
+      "format": "AIApose2",
+      "joints": 105,
+      "roles": {
+        "0": {
+          "frames": 131,
+          "rate": 29.770992279052734
+        },
+        "1": {
+          "frames": 49,
+          "rate": 29.387754440307617
+        },
+        "2": {
+          "frames": 51,
+          "rate": 29.41176414489746
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 292,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/khherald.pose": {
+      "format": "AIApose2",
+      "joints": 45,
+      "roles": {
+        "0": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        },
+        "1": {
+          "frames": 33,
+          "rate": 29.09090805053711
+        },
+        "3": {
+          "frames": 31,
+          "rate": 29.032258987426758
+        }
+      },
+      "tracks": [],
+      "frames": 125,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lord.pose": {
+      "format": "AIApose2",
+      "joints": 31,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 249,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_brass.pose": {
+      "format": "AIApose2",
+      "joints": 38,
+      "roles": {
+        "0": {
+          "frames": 262,
+          "rate": 45.0
+        },
+        "1": {
+          "frames": 93,
+          "rate": 45.09803771972656
+        },
+        "2": {
+          "frames": 107,
+          "rate": 60.227272033691406
+        },
+        "3": {
+          "frames": 122,
+          "rate": 59.9009895324707
+        }
+      },
+      "tracks": [],
+      "frames": 584,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_crowned.pose": {
+      "format": "AIApose2",
+      "joints": 88,
+      "roles": {
+        "0": {
+          "frames": 784,
+          "rate": 60.0
+        },
+        "1": {
+          "frames": 91,
+          "rate": 60.0
+        },
+        "2": {
+          "frames": 145,
+          "rate": 60.0
+        },
+        "3": {
+          "frames": 379,
+          "rate": 60.0
+        }
+      },
+      "tracks": [],
+      "frames": 1399,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_fulgrim.pose": {
+      "format": "AIApose2",
+      "joints": 127,
+      "roles": {
+        "0": {
+          "frames": 165,
+          "rate": 40.0
+        },
+        "1": {
+          "frames": 43,
+          "rate": 40.0
+        },
+        "2": {
+          "frames": 89,
+          "rate": 40.0
+        },
+        "3": {
+          "frames": 331,
+          "rate": 100.0
+        }
+      },
+      "tracks": [],
+      "frames": 628,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_mire.pose": {
+      "format": "AIApose2",
+      "joints": 30,
+      "roles": {
+        "0": {
+          "frames": 280,
+          "rate": 45.0
+        },
+        "1": {
+          "frames": 93,
+          "rate": 45.09803771972656
+        },
+        "2": {
+          "frames": 111,
+          "rate": 59.78260803222656
+        },
+        "3": {
+          "frames": 134,
+          "rate": 59.909908294677734
+        }
+      },
+      "tracks": [],
+      "frames": 618,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_myrmidon.pose": {
+      "format": "AIApose2",
+      "joints": 114,
+      "roles": {
+        "0": {
+          "frames": 45,
+          "rate": 35.77235794067383
+        },
+        "1": {
+          "frames": 77,
+          "rate": 40.0
+        },
+        "2": {
+          "frames": 66,
+          "rate": 36.11111068725586
+        },
+        "3": {
+          "frames": 149,
+          "rate": 35.92232894897461
+        }
+      },
+      "tracks": [],
+      "frames": 337,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_oracle.pose": {
+      "format": "AIApose3",
+      "joints": 163,
+      "roles": {
+        "0": {
+          "frames": 1081,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 1090,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 91,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 2353,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_siege.pose": {
+      "format": "AIApose4",
+      "joints": 220,
+      "roles": {
+        "0": {
+          "frames": 141,
+          "rate": 25.0
+        },
+        "1": {
+          "frames": 61,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 109,
+          "rate": 60.0
+        }
+      },
+      "tracks": [
+        {
+          "first": 8,
+          "bones": 60,
+          "steps": 2048
+        },
+        {
+          "first": 68,
+          "bones": 60,
+          "steps": 2048
+        },
+        {
+          "first": 128,
+          "bones": 45,
+          "steps": 2048
+        },
+        {
+          "first": 174,
+          "bones": 45,
+          "steps": 2048
+        }
+      ],
+      "frames": 311,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/magister.pose": {
+      "format": "AIApose3",
+      "joints": 29,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 249,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/marine.pose": {
+      "format": "AIApose2",
+      "joints": 91,
+      "roles": {
+        "0": {
+          "frames": 475,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 27,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 61,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 563,
+      "maxNormError": 1.7881393432617188e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/mutilator.pose": {
+      "format": "AIApose2",
+      "joints": 26,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "1": {
+          "frames": 27,
+          "rate": 28.88888931274414
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 179,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/noise.pose": {
+      "format": "AIApose2",
+      "joints": 36,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 203,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/nuherald.pose": {
+      "format": "AIApose2",
+      "joints": 23,
+      "roles": {
+        "0": {
+          "frames": 89,
+          "rate": 29.662921905517578
+        },
+        "1": {
+          "frames": 25,
+          "rate": 28.80000114440918
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 175,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/nurglings.pose": {
+      "format": "AIApose2",
+      "joints": 24,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "1": {
+          "frames": 19,
+          "rate": 28.421052932739258
+        },
+        "2": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 262,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/obliterator.pose": {
+      "format": "AIApose2",
+      "joints": 21,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 249,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/pink.pose": {
+      "format": "AIApose2",
+      "joints": 39,
+      "roles": {
+        "0": {
+          "frames": 211,
+          "rate": 29.857820510864258
+        },
+        "1": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "2": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 454,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/plague.pose": {
+      "format": "AIApose2",
+      "joints": 49,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 203,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/possessed.pose": {
+      "format": "AIApose2",
+      "joints": 30,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "1": {
+          "frames": 19,
+          "rate": 28.421052932739258
+        },
+        "2": {
+          "frames": 31,
+          "rate": 29.032258987426758
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 202,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/predator.pose": {
+      "format": "AIApose4",
+      "joints": 126,
+      "roles": {
+        "0": {
+          "frames": 61,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        }
+      },
+      "tracks": [
+        {
+          "first": 10,
+          "bones": 58,
+          "steps": 1024
+        },
+        {
+          "first": 68,
+          "bones": 58,
+          "steps": 1024
+        }
+      ],
+      "frames": 173,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince.pose": {
+      "format": "AIApose2",
+      "joints": 29,
+      "roles": {
+        "0": {
+          "frames": 151,
+          "rate": 29.80132484436035
+        },
+        "1": {
+          "frames": 31,
+          "rate": 29.032258987426758
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 243,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince_khorne.pose": {
+      "format": "AIApose2",
+      "joints": 50,
+      "roles": {
+        "0": {
+          "frames": 151,
+          "rate": 29.80132484436035
+        },
+        "1": {
+          "frames": 31,
+          "rate": 29.032258987426758
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 243,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince_nurgle.pose": {
+      "format": "AIApose2",
+      "joints": 28,
+      "roles": {
+        "0": {
+          "frames": 151,
+          "rate": 29.80132484436035
+        },
+        "1": {
+          "frames": 31,
+          "rate": 29.032258987426758
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 243,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince_slaanesh.pose": {
+      "format": "AIApose2",
+      "joints": 35,
+      "roles": {
+        "0": {
+          "frames": 151,
+          "rate": 29.80132484436035
+        },
+        "1": {
+          "frames": 31,
+          "rate": 29.032258987426758
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 243,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince_tzeentch.pose": {
+      "format": "AIApose2",
+      "joints": 40,
+      "roles": {
+        "0": {
+          "frames": 151,
+          "rate": 29.80132484436035
+        },
+        "1": {
+          "frames": 31,
+          "rate": 29.032258987426758
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 243,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/raider.pose": {
+      "format": "AIApose4",
+      "joints": 155,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        }
+      },
+      "tracks": [
+        {
+          "first": 11,
+          "bones": 72,
+          "steps": 1024
+        },
+        {
+          "first": 83,
+          "bones": 72,
+          "steps": 1024
+        }
+      ],
+      "frames": 203,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/raptor.pose": {
+      "format": "AIApose2",
+      "joints": 19,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 158,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/rhino.pose": {
+      "format": "AIApose4",
+      "joints": 142,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        }
+      },
+      "tracks": [
+        {
+          "first": 18,
+          "bones": 62,
+          "steps": 1024
+        },
+        {
+          "first": 80,
+          "bones": 62,
+          "steps": 1024
+        }
+      ],
+      "frames": 203,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/rider.pose": {
+      "format": "AIApose2",
+      "joints": 70,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "1": {
+          "frames": 31,
+          "rate": 29.032258987426758
+        },
+        "3": {
+          "frames": 22,
+          "rate": 28.636362075805664
+        }
+      },
+      "tracks": [],
+      "frames": 144,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/rubric.pose": {
+      "format": "AIApose2",
+      "joints": 76,
+      "roles": {
+        "0": {
+          "frames": 434,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 33,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 11,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 98,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 576,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/scarab.pose": {
+      "format": "AIApose2",
+      "joints": 69,
+      "roles": {
+        "0": {
+          "frames": 521,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 47,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 11,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 78,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 657,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/scorpion.pose": {
+      "format": "AIApose3",
+      "joints": 39,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 91,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 294,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/screamer.pose": {
+      "format": "AIApose2",
+      "joints": 10,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "1": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 243,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/seer.pose": {
+      "format": "AIApose2",
+      "joints": 209,
+      "roles": {
+        "0": {
+          "frames": 61,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 41,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 11,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 113,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/shadow.pose": {
+      "format": "AIApose2",
+      "joints": 39,
+      "roles": {
+        "0": {
+          "frames": 211,
+          "rate": 29.857820510864258
+        },
+        "1": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "2": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 454,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/skull.pose": {
+      "format": "AIApose2",
+      "joints": 5,
+      "roles": {
+        "0": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        },
+        "1": {
+          "frames": 15,
+          "rate": 28.0
+        }
+      },
+      "tracks": [],
+      "frames": 76,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/slherald.pose": {
+      "format": "AIApose2",
+      "joints": 53,
+      "roles": {
+        "0": {
+          "frames": 81,
+          "rate": 29.629629135131836
+        },
+        "1": {
+          "frames": 25,
+          "rate": 28.80000114440918
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 167,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/spawn.pose": {
+      "format": "AIApose2",
+      "joints": 95,
+      "roles": {
+        "0": {
+          "frames": 101,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 30,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 116,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 247,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/talon.pose": {
+      "format": "AIApose2",
+      "joints": 6,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "1": {
+          "frames": 46,
+          "rate": 29.34782600402832
+        },
+        "2": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 198,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/terminator.pose": {
+      "format": "AIApose2",
+      "joints": 37,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 249,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/thirster.pose": {
+      "format": "AIApose2",
+      "joints": 69,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 29.670330047607422
+        },
+        "1": {
+          "frames": 31,
+          "rate": 29.032258987426758
+        },
+        "2": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 244,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/thunderhawk.pose": {
+      "format": "AIApose3",
+      "joints": 49,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 203,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/tzherald.pose": {
+      "format": "AIApose2",
+      "joints": 67,
+      "roles": {
+        "0": {
+          "frames": 176,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 29,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 107,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 100,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 412,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/unclean.pose": {
+      "format": "AIApose2",
+      "joints": 62,
+      "roles": {
+        "0": {
+          "frames": 141,
+          "rate": 29.787235260009766
+        },
+        "1": {
+          "frames": 51,
+          "rate": 29.41176414489746
+        },
+        "2": {
+          "frames": 163,
+          "rate": 29.815950393676758
+        },
+        "3": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        }
+      },
+      "tracks": [],
+      "frames": 416,
+      "maxNormError": 1.7881393432617188e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/undivided.pose": {
+      "format": "AIApose2",
+      "joints": 36,
+      "roles": {
+        "0": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 66,
+          "rate": 29.999998092651367
+        },
+        "3": {
+          "frames": 46,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 224,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/vindicator.pose": {
+      "format": "AIApose4",
+      "joints": 116,
+      "roles": {
+        "0": {
+          "frames": 2,
+          "rate": 1.0
+        },
+        "1": {
+          "frames": 21,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        }
+      },
+      "tracks": [
+        {
+          "first": 4,
+          "bones": 56,
+          "steps": 1024
+        },
+        {
+          "first": 60,
+          "bones": 56,
+          "steps": 1024
+        }
+      ],
+      "frames": 114,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Bodies/wheel.pose": {
+      "format": "AIApose4",
+      "joints": 7,
+      "roles": {
+        "0": {
+          "frames": 61,
+          "rate": 29.508197784423828
+        },
+        "1": {
+          "frames": 31,
+          "rate": 29.032258987426758
+        }
+      },
+      "tracks": [
+        {
+          "first": 2,
+          "bones": 1,
+          "steps": 0
+        }
+      ],
+      "frames": 92,
+      "maxNormError": 0.0
+    },
+    "AIA/GameAssets/plugins/AIA.Chaos/Legion/Detail/Oracle.pose": {
+      "format": "AIApose3",
+      "joints": 163,
+      "roles": {
+        "0": {
+          "frames": 2,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 91,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 91,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 184,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/Standalone/Demeisen.Heldrake/Bodies/drake.pose": {
+      "format": "AIApose2",
+      "joints": 193,
+      "roles": {
+        "0": {
+          "frames": 501,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 129,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 61,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 691,
+      "maxNormError": 1.1920928955078125e-07
+    },
+    "AIA/Standalone/Demeisen.LordOfChange/Bodies/change.pose": {
+      "format": "AIApose2",
+      "joints": 304,
+      "roles": {
+        "0": {
+          "frames": 401,
+          "rate": 30.0
+        },
+        "1": {
+          "frames": 401,
+          "rate": 30.0
+        },
+        "2": {
+          "frames": 339,
+          "rate": 30.0
+        },
+        "3": {
+          "frames": 92,
+          "rate": 30.0
+        }
+      },
+      "tracks": [],
+      "frames": 1233,
+      "maxNormError": 1.7881393432617188e-07
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "schema": 2,
+ "id": "w26-local-blood",
+ "version": "0.1.0",
+ "gameBuilds": [
+  "6938.118397",
+  "6968.118629"
+ ],
+ "requires": [
+  "setGoreFx"
+ ],
+ "ops": [
+  {
+   "op": "setGoreFx",
+   "units": [
+    "unit_spm_intercessor_boltrifle_default",
+    "unit_imp_guardsman_lasgun_default",
+    "unit_am_guardsmen",
+    "unit_am_conscripts",
+    "unit_am_kasrkin",
+    "unit_am_stormtrooper",
+    "unit_am_guardsmen_specialweapons",
+    "unit_am_commissar_cadet"
+   ],
+   "onHit": true,
+   "onDeath": true,
+   "splatter": "burst.png",
+   "bloodDecal": "pool.png",
+   "decalMask": "pool-mask.png",
+   "colour": "#FFFFFF"
+  }
+ ]
+}

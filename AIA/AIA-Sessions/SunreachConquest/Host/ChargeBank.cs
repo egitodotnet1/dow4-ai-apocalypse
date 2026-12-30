@@ -1,0 +1,1 @@
+namespace Princeps.Ground; internal static class ChargeBank { internal static System.IO.Stream Open()=>Princeps.Sunreach.District.Checked(Princeps.Ground.SunreachPlugin.Asset("Kit/SmallArms.pcm"),"47d6ed6ff23410abe189fcaabe189f18a3cf9a923c8224801fe5b584cf9ddfa3"); }

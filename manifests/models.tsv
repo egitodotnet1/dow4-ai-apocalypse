@@ -104,7 +104,7 @@ Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/lucius.
 Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/movario.glb	77759340	14	0	0	workshop
 Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/reaver.glb	16757880	8	0	0	workshop
 Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/sinister.glb	67921412	17	0	0	workshop
-Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/titania.glb	75559304	14	0	0	workshop
+Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/titania.glb	75559304	14	0	0	reference
 Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/warhound.glb	24659836	8	0	0	workshop
 Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/warlord.glb	25789920	8	0	0	workshop
 Imperial	AIA-Models-Imperial-01.zip	AIA/AIA-Sessions/ModelTransfer/files/warmaster.glb	87290244	17	0	0	workshop
@@ -121,7 +121,7 @@ Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/bellum/bellu
 Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/movario/movario.glb	70541636	14	0	0	workshop
 Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/reaver/reaver.glb	5673788	8	0	0	workshop
 Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/sinister/sinister.glb	51672536	17	0	0	workshop
-Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/titania/titania.glb	68129316	14	0	0	workshop
+Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/titania/titania.glb	68129316	14	0	0	reference
 Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/warhound/warhound.glb	3800352	8	0	0	workshop
 Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/warlord/warlord.glb	6218520	8	0	0	workshop
 Imperial	AIA-Models-Imperial-02.zip	AIA/AIA-Sessions/QA/TitanReview/warmaster/warmaster.glb	61240036	17	0	0	workshop
@@ -224,7 +224,7 @@ Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Fulgrim-Ascended-v2.glb	18129142
 Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Fulgrim-Ascended.glb	180586584	9	0	0	workshop
 Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Horned-Walker-Ultra.glb	186213652	1	0	0	workshop
 Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Imperator-Titan.glb	182173256	7	0	0	workshop
-Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Keeper-of-Secrets.glb	135200440	1	0	0	workshop
+Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Keeper-of-Secrets.glb	135200440	1	0	0	reference
 Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Krork-Commando.glb	75402112	15	0	0	workshop
 Originals	AIA-Models-Originals-04.zip	AIA/Meshy/Krork-Marine.glb	162183112	1	0	0	workshop
 Originals	AIA-Models-Originals-05.zip	AIA/Meshy/Krork-Warlord.glb	158473140	48	0	0	workshop
@@ -232,28 +232,28 @@ Originals	AIA-Models-Originals-05.zip	AIA/Meshy/Looted-Ork-Knight.glb	274019808	
 Originals	AIA-Models-Originals-05.zip	AIA/Meshy/Nurgle-Warlord-Titan.glb	293011620	1	0	0	workshop
 Originals	AIA-Models-Originals-05.zip	AIA/Meshy/Ordo-Sinister/Psi-Titan-low-poly.glb	9477832	1	0	0	workshop
 Originals	AIA-Models-Originals-05.zip	AIA/Meshy/Ordo-Sinister/Psi-Titan.blend	453079471				workshop
-Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Ordo-Sinister/Psi-Titan.glb	284099844	89	0	0	workshop
-Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Primork.glb	157649192	12	0	0	workshop
-Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Red-Gobbo.glb	229628028	8	0	0	workshop
-Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Slaaneshi-Centaur-Lancer.glb	277647896	28	0	0	workshop
-Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Titan.glb	244768916	1	0	0	workshop
-Orks	AIA-Models-Orks-01.zip	Orks/Krork-Commando/Neutral02/Krork-Commando-Neutral02.blend	76372478				workshop
+Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Ordo-Sinister/Psi-Titan.glb	284094180	89	0	0	workshop
+Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Primork.glb	157649200	12	0	0	workshop
+Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Red-Gobbo.glb	229628120	8	0	0	workshop
+Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Slaaneshi-Centaur-Lancer.glb	277647988	28	0	0	workshop
+Originals	AIA-Models-Originals-06.zip	AIA/Meshy/Titan.glb	244769008	1	0	0	workshop
+Orks	AIA-Models-Orks-01.zip	Orks/Krork-Commando/Neutral02/Krork-Commando-Neutral02.blend	76372463				workshop
 Orks	AIA-Models-Orks-01.zip	Orks/Krork-Marine/Edge04/Krork-Marine-Edge04.blend	250466251				workshop
 Orks	AIA-Models-Orks-01.zip	Orks/Krork-Marine/MarchFar06/Krork-Marine-MarchFar06.blend	83760509				workshop
 Orks	AIA-Models-Orks-01.zip	Orks/Krork-Marine/MarchMid04/Krork-Marine-MarchMid04.blend	106325889				workshop
 Orks	AIA-Models-Orks-01.zip	Orks/Krork-Marine/Rake06/Krork-Marine-Rake06.blend	250690332				workshop
-Orks	AIA-Models-Orks-01.zip	Orks/Krork-Warlord/Neutral02/Krork-Warlord-Neutral02.blend	194305236				workshop
+Orks	AIA-Models-Orks-01.zip	Orks/Krork-Warlord/Neutral02/Krork-Warlord-Neutral02.blend	194305213				workshop
 Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Builds/Caldera80-Bastion/pair/stage-qa.blend	7869252				workshop
 Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Builds/Caldera80-Bastion/stage-qa.blend	7819179				workshop
 Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Builds/Caldera80-Obsidian/stage-qa.blend	9666218				workshop
 Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Builds/Caldera80-Seated/stage-qa.blend	2117816				workshop
-Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/Map-Unreal/North-Vandea/Survey/North-Vandea.glb	119274384	118	0	0	workshop
-Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/Map-Unreal/North-Vandea/Survey/Review/Original-3353/North-Vandea.glb	72809752	116	0	0	workshop
-Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/Map-Unreal/North-Vandea/Survey/Review/Ridge-1211/North-Vandea.glb	73488976	116	0	0	workshop
-Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/VandeaFront/North-Vandea/Survey/North-Vandea.glb	119274384	118	0	0	workshop
-Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/VandeaFront/North-Vandea/Survey/Review/Original-3353/North-Vandea.glb	72809752	116	0	0	workshop
-Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/VandeaFront/North-Vandea/Survey/Review/Ridge-1211/North-Vandea.glb	73488976	116	0	0	workshop
-Terrain	AIA-Models-Terrain-01.zip	AIA/DoW4-UA-Port/staging/ua8_objects/glb/spd_04_psychertower_01.glb	1500788	1	1	0	workshop
-Terrain	AIA-Models-Terrain-01.zip	AIA/DoW4-UA-Port/staging/ua8_objects/glb/spd_04_psychertower_arch_01.glb	947192	1	1	0	workshop
-Terrain	AIA-Models-Terrain-01.zip	AIA/DoW4-UA-Port/staging/ua8_objects/glb/spd_04_trenchbridge_01.glb	611984	1	1	0	workshop
-Terrain	AIA-Models-Terrain-01.zip	AIA/DoW4-UA-Port/staging/ua8_objects/glb/titan_cannon_main.glb	1284956	1	1	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/Map-Unreal/North-Vandea/Survey/North-Vandea.glb	119274476	118	0	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/Map-Unreal/North-Vandea/Survey/Review/Original-3353/North-Vandea.glb	72809844	116	0	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/Map-Unreal/North-Vandea/Survey/Review/Ridge-1211/North-Vandea.glb	73489068	116	0	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/VandeaFront/North-Vandea/Survey/North-Vandea.glb	119274476	118	0	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/VandeaFront/North-Vandea/Survey/Review/Original-3353/North-Vandea.glb	72809844	116	0	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/AIA-Sessions/VandeaFront/North-Vandea/Survey/Review/Ridge-1211/North-Vandea.glb	73489068	116	0	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/DoW4-UA-Port/staging/ua8_objects/glb/spd_04_psychertower_01.glb	1500880	1	1	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/DoW4-UA-Port/staging/ua8_objects/glb/spd_04_psychertower_arch_01.glb	947284	1	1	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/DoW4-UA-Port/staging/ua8_objects/glb/spd_04_trenchbridge_01.glb	612076	1	1	0	workshop
+Terrain	AIA-Models-Terrain-01.zip	AIA/DoW4-UA-Port/staging/ua8_objects/glb/titan_cannon_main.glb	1285048	1	1	0	workshop

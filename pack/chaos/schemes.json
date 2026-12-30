@@ -1,0 +1,92 @@
+{
+  "painter": "Chaos chapter selection and custom painter values",
+  "presets": [
+    {
+      "key": "blacklegion",
+      "name": "Black Legion",
+      "colours": [
+        "#2a2a2a",
+        "#2a2a2a",
+        "#d09b45"
+      ]
+    },
+    {
+      "key": "alphalegion",
+      "name": "Alpha Legion",
+      "colours": [
+        "#001f2e",
+        "#024674",
+        "#bdbdbd"
+      ]
+    },
+    {
+      "key": "deathguard",
+      "name": "Death Guard",
+      "colours": [
+        "#78846c",
+        "#78846c",
+        "#b7b7b7"
+      ]
+    },
+    {
+      "key": "emperorschildren",
+      "name": "Emperor’s Children",
+      "colours": [
+        "#212121",
+        "#f37bb6",
+        "#414141"
+      ]
+    },
+    {
+      "key": "ironwarriors",
+      "name": "Iron Warriors",
+      "colours": [
+        "#8d8d8d",
+        "#3a3a3a",
+        "#caa037"
+      ]
+    },
+    {
+      "key": "nightlords",
+      "name": "Night Lords",
+      "colours": [
+        "#181a44",
+        "#181a44",
+        "#b7872f"
+      ]
+    },
+    {
+      "key": "thousandsons",
+      "name": "Thousand Sons",
+      "colours": [
+        "#0e4e7a",
+        "#14688c",
+        "#deac3e"
+      ]
+    },
+    {
+      "key": "wordbearers",
+      "name": "Word Bearers",
+      "colours": [
+        "#7a1a1c",
+        "#7a1a1c",
+        "#d0d0d0"
+      ]
+    },
+    {
+      "key": "worldeaters",
+      "name": "World Eaters",
+      "colours": [
+        "#aa000a",
+        "#aa000a",
+        "#caad2f"
+      ]
+    }
+  ],
+  "colourOrder": [
+    "primary",
+    "secondary",
+    "trim"
+  ],
+  "bootstrap": "blacktemplars"
+}

@@ -1,0 +1,56 @@
+{
+  "topics": {},
+  "menus": [
+    {
+      "op": "setResearch",
+      "structure": "bdg_am_barracks_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": []
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_am_depot_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": []
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_am_armored_command_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": []
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_am_mars_pattern_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": []
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_am_industry_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": []
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_am_armory_s1",
+      "donor": "bdg_spm_researchcenter_s1",
+      "research": [
+        "res_spm_resistance_meleedamage_1",
+        "res_spm_conquerspeed_1"
+      ]
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_am_mx_astartes_annex_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": []
+    },
+    {
+      "op": "setResearch",
+      "structure": "bdg_am_mx_forge_annex_s1",
+      "donor": "bdg_spm_production2_s1",
+      "research": []
+    }
+  ]
+}

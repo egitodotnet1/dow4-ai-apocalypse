@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>10.0</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="InputChecks.cs" />
+    <Compile Include="LobbyProbe.cs" />
+    <Compile Include="../Plugin/Controls.cs" />
+    <Compile Include="../Plugin/ConquestLobby.cs" />
+    <Compile Include="../Plugin/Preset.cs" />
+    <Compile Include="../Host/Kit/Desktop.cs" />
+    <Compile Include="../../PrincepsInterior/Unity/Pad.cs" />
+  </ItemGroup>
+</Project>

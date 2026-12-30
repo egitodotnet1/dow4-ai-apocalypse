@@ -1,0 +1,38 @@
+{
+  "name": "Chaos",
+  "title": "Chaos · converted unit voices and effects",
+  "archive": "AIA-Audio-Chaos-01.zip",
+  "download": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Audio-Chaos-01.zip",
+  "index": {
+    "audio": "AIA/GameAssets/plugins/AIA.Chaos/Audio/chaos.pcm",
+    "bankHash": "46ded6ae8c3e81af70c85a55b35a6c9f17db7ff9bd0196aa3aaa6bb3dab09ec7",
+    "bytes": 1041294336,
+    "route": "AIA/GameAssets/plugins/AIA.Chaos/Audio/events.tsv",
+    "routeHash": "aea2ce0c9d43e88a99661f8aa04a02431ab10d776e9812e18b5496ccc2596215",
+    "clips": "Workshop/Audio/Chaos/Clips.tsv",
+    "clipHash": "dcda23abe3a827970b4964de6021b7c3c99b6b6b90b2c27bb11295accdd8a943",
+    "roles": "Workshop/Audio/Chaos/Events.tsv",
+    "roleHash": "edeea9b10fa1187d6f0455bd013a2ef14ab83c43c00a97fd7dbb33595e75e0df"
+  },
+  "unitIDs": 98,
+  "events": 1360,
+  "assignments": 4862,
+  "samples": 2714,
+  "seconds": 8126.427,
+  "sources": {
+    "DXP2": 135,
+    "DXP2+UA": 36,
+    "DXP2+UA+W40k": 3,
+    "UA": 2069,
+    "UA+W40k": 113,
+    "W40k": 358
+  },
+  "format": "signed 16-bit little-endian PCM",
+  "rate": [
+    44100
+  ],
+  "channels": [
+    1,
+    2
+  ]
+}

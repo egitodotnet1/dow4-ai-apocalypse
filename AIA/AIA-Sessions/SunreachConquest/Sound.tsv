@@ -1,0 +1,76 @@
+Bank	Index	Cue	Credit	Effect	Hz	Samples	PCM_SHA256
+Kit/Transit.sfx	0	Turbine	Invictus 2.4	vehicle/Valkyrie/Engine/fx_hover_seg0/valk_hover_seg0.wav	32000	155968	99ad8e863fc8dde17f957894d25e9ec0f55e7656eeee6e184687ed5cac78c8b7
+Kit/Transit.sfx	1	Thrust	Invictus 2.4	vehicle/Valkyrie/Engine/fly_loop.wav	32000	46682	4c972eda1a0630e6fb213f5a1515d541dce47ad9a59e8d829f7847125fce8c95
+Kit/Transit.sfx	2	Stream	Invictus 2.4	vehicle/engine/landspeeder/wind.wav	32000	56768	097b5ca6c814c2d83d5499ac00f8de7776b4a69cd5f74493c15df2b124d8a0f3
+Kit/Transit.sfx	3	Idle	Invictus 2.4	vehicle/engine/baneblade/idle/idle.wav	32000	130368	0eac6bc3b332d06df877829730c80162575f3271b7dbd0a65d2bb0f2a3d29e60
+Kit/Transit.sfx	4	Road	Invictus 2.4	vehicle/engine/baneblade/full/full_01.wav	32000	168768	fb1eb4331d9196e09b96e785fc9035eb595431f8e44d32b799bf5c1bf0325a36
+Kit/Transit.sfx	5	Track	Invictus 2.4	vehicle/tracks/ig_crassus/tracks_01.wav	32000	149568	22304bc2671f2ceae77ec9c3ddb236fb51b784bc2ca6c898b242f290be4eb242
+Kit/Transit.sfx	6	Gear	Invictus 2.4	vehicle/turret/ig_crassus/traverse.wav	32000	131520	f8e593452f8f6dc2c63809edd20bcc8b2d442c349a9db90592e4018f80adeef7
+Kit/Transit.sfx	7	OrkIdle	Invictus 2.4	vehicle/engine/ig_crassus/idle/idle.wav	32000	123968	d1847a13f011929be3f835064beeeb5a51f5f4719dd11de4029dc74791529b44
+Kit/Transit.sfx	8	OrkRoad	Invictus 2.4	vehicle/engine/ig_crassus/full.wav	32000	123968	db1bb62baa671e6bb40f96b1c936d508a3d7c0e1d6c60aef039b5410588ed62b
+Kit/Transit.sfx	9	Fan	Invictus 2.4	vehicle/engine/landspeeder/idle.wav	32000	94156	987af82bc15d7247cade2eaf910fc79479af8a88946554fdde344d282b9845e1
+Kit/Transit.sfx	10	Rotor	Invictus 2.4	vehicle/engine/landspeeder/fly_loop.wav	32000	141888	14e47ee46f3d2480b80abaf9e76b36503cdb913dc24be092612f4536da5f0478
+Kit/Transit.sfx	11	Depart	Invictus 2.4	vehicle/Valkyrie/Engine/valkyrie_takeoff.wav	32000	144000	3e9244d651edef686dcf1b7f7e248e88c54c7a2aaef02ef0b810ba771aed8470
+Kit/Transit.sfx	12	Settle	Invictus 2.4	vehicle/Valkyrie/Engine/valkyrie_landing.wav	32000	108800	e9de1f384b4012273f3cf34b6c20498691238c77b525b279ecc64cacdd4bcf94
+Kit/Transit.sfx	13	Dash	Invictus 2.4	vehicle/Valkyrie/Engine/fx_dash/valk_dash.wav	32000	128000	aeca4d6ad0be0d5a1d02974af8a659db169271bf9b899330d548eb2d1da71c54
+Kit/Transit.sfx	14	Pass	Invictus 2.4	vehicle/Valkyrie/Engine/fx_flyby/valk_flyby.wav	32000	79360	90abca42d1362fe7aa69c33319eca5aedbef12475be89fac51b720bdded459fc
+Kit/Transit.sfx	15	Ignition	Invictus 2.4	vehicle/engine/baneblade/start.wav	32000	115867	f5e1705152ffd10b3c7011ec5e834306b8d22c528f9d4dcb61c2036e35d860f7
+Kit/Transit.sfx	16	Brake	Invictus 2.4	vehicle/engine/ig_crassus/brake/brake_01.wav	32000	37700	415b7437c674b604d52b7d632ab9091e22c08d51eeb900d8aa28fdda0556b5f8
+Kit/Transit.sfx	17	Open	Invictus 2.4	vehicle/mech/cab_open/cab_open_02.wav	32000	33600	28d237a0fe526d847676ab75e90968b3b537cc0657cd9c3e93cf6641dc4c4c65
+Kit/Transit.sfx	18	Shut	Invictus 2.4	vehicle/mech/cab_shut/cab_shut_02.wav	32000	27520	af111c653fb8ed383f745ec54301153b731c6b3ce0afe0512e6fe26a0e508e9d
+Kit/Transit.sfx	19	Ram	Invictus 2.4	vehicle/mech/ram/ram_01.wav	32000	41254	93c1e19a2101ae9d5f2ba86d89c9187bc2360d238d9067c78abf3dade8f74d07
+Kit/Transit.sfx	20	Return	Invictus 2.4	vehicle/mech/return/return_01.wav	32000	15552	ab6a4e752d0e83f8593ca8090ea68d0a74270faa8161963b76806b8043cfe813
+Kit/Transit.sfx	21	Stop	Invictus 2.4	vehicle/mech/ramp_stop/ramp_stop_01.wav	32000	22080	d2fd1ca5d6864a2c9d09dda30f4d1c7232325b1e15953b10abe110b11ddcd05b
+Kit/Transit.sfx	22	Lock	Invictus 2.4	vehicle/mech/latch/latch_01.wav	32000	13005	ae09d24bbf655cd68c09439591e9b116020066599c254817bb701344122ef295
+Kit/Transit.sfx	23	Hit	Invictus 2.4	vehicle/mech/spring/spring_04.wav	32000	9544	4f8810e2047fd74ef36986734e95d46629f1ccaec92881e49bebe2d83f2f0cee
+Kit/Transit.sfx	24	LaserA	Invictus 2.4	weapon/shot/smallarms/s2/3p/multilaser_sm2/ml_3p_1.wav	32000	8000	bb6bd5625556e0e668633988e519f9129c84a728dd3c094d5c7ca5f972d44e6a
+Kit/Transit.sfx	25	LaserB	Invictus 2.4	weapon/shot/smallarms/s2/3p/multilaser_sm2/ml_3p_3.wav	32000	8000	2fd17970c3510757db92319d5ef8b9bfc340d4418fdd6bc99bb972f59079a7da
+Kit/Transit.sfx	26	Rocket	Invictus 2.4	weapon/shot/reactive/rocket_burst_small/rocket_burst_01.wav	32000	50560	e43016b36dbc983a42d6e1c9bd1176007db7bbf573fa952ce7daeeb9ccfd4e2d
+Kit/Transit.sfx	27	ShellA	Invictus 2.4	weapon/shot/cannon/s6/3p/quake_cannon/quake_cannon_3p_01.wav	32000	86400	39051196f07b44025290c2fb117cea909d8d793bac57918aee199fb706429b12
+Kit/Transit.sfx	28	ShellB	Invictus 2.4	weapon/shot/cannon/s6/3p/quake_cannon/quake_cannon_3p_03.wav	32000	86400	d3697c2975557654f2d21e5fa7ac2c804ac7f1d28636282272fdb54bcc18a728
+Kit/Transit.sfx	29	Siege	Invictus 2.4	weapon/shot/cannon/s5/3p/ryza_nova/nova_1.wav	32000	84800	117697a9b69a3fdcdb06a586f0a2a9fda5fd4dc0a20ff26ca25aed2eaa915503
+Kit/Transit.sfx	30	BolterA	Invictus 2.4	weapon/shot/smallarms/s3/3p/heavybolter_sm2/hb_3p_2.wav	32000	21440	20d5de3926210f62a591c8b463666e1d5167669b832401856b18be7d529781f8
+Kit/Transit.sfx	31	BolterB	Invictus 2.4	weapon/shot/smallarms/s3/3p/heavybolter_sm2/hb_3p_4.wav	32000	20094	1ed631109198ffffccad2a2d6eff738edfc04f9ca7e0e5254353ad04984829b9
+Kit/Transit.sfx	32	Rearm	Invictus 2.4	weapon/shot/cannon/s3/recoil/shared/cannon/shot_cannon_s3_recoil_shared_cannon_01.wav	32000	155565	94abd7838d03aa582c944cd9e27d1f39feff3afc18bc94c0aa518d9f2b166670
+Kit/Transit.sfx	33	RadioA	Invictus 2.4	vehicle/Valkyrie/Move/Move (1).wav	32000	38961	e4994ebf85346aa13808ee03f8c56d64c5981ce9da272e2c21f61babe8d15255
+Kit/Transit.sfx	34	RadioB	Invictus 2.4	vehicle/Valkyrie/Move/Move (2).wav	32000	49426	9b07f42c078c8333df093b5660856925ab98e31e5c71df79fb987635084c945d
+Kit/Transit.sfx	35	RadioC	Invictus 2.4	vehicle/Valkyrie/Move/Move (3).wav	32000	69448	d46909ca4ad9805e99973b702b091e98ddcece3c5a28b3eeb4e81370f1283431
+Kit/Transit.sfx	36	BayA	Invictus 2.4	talk/human/ig/idle/v1/idle (22).wav	32000	71341	58a0dab9b041a3b98e8c31402f9235472b0a667c80f9db0096859c201b8e7f62
+Kit/Transit.sfx	37	BayB	Invictus 2.4	talk/human/ig/idle/v1/idle (23).wav	32000	90433	323dbcf98d0baeffc1bc7bd0ecfd5075fb3be0ebf5d70f4923296b716ca14073
+Kit/Transit.sfx	38	BayC	Invictus 2.4	talk/human/ig/idle/v1/idle (24).wav	32000	71485	f5fea8da0b2b1f516212485ccf4a6cbf284322ded95d45c7510e90976ac65563
+Kit/Transit.sfx	39	BayD	Invictus 2.4	talk/human/ig/idle/v1/idle (25).wav	32000	80669	f37a97f31ff2e9a5593ba9c1bf04d2a85e664c4fd6132c42d02a48c7381891ad
+Kit/Transit.sfx	40	KommandoIn	The Crucible	The_Crucible_Mod_v2/data/sound/speech/races/orks/Kommandoz/loadtransport/load_transport1.fda	32000	99172	606f7fb80ab5c8ded5a91adf2552338e92b4a28970944db26c0d2eee33d84c47
+Kit/Transit.sfx	41	KommandoOut	The Crucible	The_Crucible_Mod_v2/data/sound/speech/races/orks/Kommandoz/unloadtransport/exit_transport2.fda	32000	89713	393c84d4abc509c34ae61ae7911149ad0b9b963be80d630ad85818ba1672bc3c
+Kit/Transit.sfx	42	FlyA	Titanium Wars	Data/sound/speech/races/orks/fightabomma/move/5000140.fda	32000	54741	4923673010fffb984d7c6938f6c807c6352a2006fa566882cd900336ce207bc7
+Kit/Transit.sfx	43	FlyB	Titanium Wars	Data/sound/speech/races/orks/fightabomma/move/5000141.fda	32000	48428	8eb81eeea4ac3f27cccc79e5f6e9c399147162d9826db84b4702e04546b9ef38
+Kit/Transit.sfx	44	BurstaA	The Crucible	The_Crucible_Mod_v2/data/sound/speech/races/orks/kill_krusha/move/move-1.fda	32000	96720	2bc6f82c669a978ed834949456fdb817dae5260817af2b389445786d3bcb6d21
+Kit/Transit.sfx	45	BurstaB	The Crucible	The_Crucible_Mod_v2/data/sound/speech/races/orks/kill_krusha/move/move-4b.fda	32000	61699	12fb81de5085b4f859064426d6ebbd61883811446ebfd58a46f9f7f6d8ea2d5c
+Kit/Transit.sfx	46	ArmourA	Invictus 2.4	talk/tank/ig/executing_an_order/v1/execute (6).wav	32000	52172	ab51ed7973645798451a598fd74f9ffa4af43387f14812897cecc1703a39f416
+Kit/Transit.sfx	47	ArmourB	Invictus 2.4	talk/tank/ig/executing_an_order/v1/execute (10).wav	32000	93519	a7752b75d2cc7ce5635f986759bcceaa0ea5800e58020d37d98fa403a2bf9be3
+Kit/Thunder.sfx	0	Duct	Invictus 2.4	vehicle/Valkyrie/Engine/fx_swoop/valk_swoop.wav	32000	125039	4565264bb255b6653b281a635eb3e75452daf2dff39dbe284024ebd71be02e64
+Kit/Thunder.sfx	1	Close	Invictus 2.4	weapon/shot/cannon/s2/3p/twinlascannon/twin_linked_las_cannon_1.wav	32000	107732	598c388119b0f863367ddb197adb9588c8ac300766a683bb356a3482748fedc4
+Kit/Thunder.sfx	2	Distant	Invictus 2.4	weapon/shot/cannon/s2/d2/twinlascannon/twin_linked_las_cannon_1.wav	32000	107734	d222d9ac943ced23e73ed78f8e76db62941e20f7149aea456a928cb750a70e97
+Kit/SmallArms.pcm	0	Big shoota	Ultimate Apocalypse	races/legio_metallica/gtl/big_shoota_1.fda	48000	21721	3392b0ec017163e21388402d83aa7326b782109e03c52449a11674d8df3f221d
+Kit/SmallArms.pcm	1	Dual shoota	Ultimate Apocalypse	races/legio_metallica/vmb/shoota_dual_1.fda	48000	39591	345894d116c142154750be2dfdd19a63e4c03da031fde57e7a8d3b2ec81c4962
+Kit/SmallArms.pcm	2	weapon/shot/smallarms/s2/3p/hotshot/1.wav	Invictus 2.4	weapon/shot/smallarms/s2/3p/hotshot/1.wav	48000	36780	0b012b9564830a28f48857d6d45b3c9305aea0738da577fd4433af1dc9b7e8e1
+Kit/SmallArms.pcm	3	weapon/shot/smallarms/s2/3p/hotshot/2.wav	Invictus 2.4	weapon/shot/smallarms/s2/3p/hotshot/2.wav	48000	35666	19d2ef1512de93a93a4d5258c0dd0b2cbe0d6a2f93c1d78d3281d47f88f9e996
+Kit/SmallArms.pcm	4	weapon/shot/smallarms/s2/3p/hotshot/3.wav	Invictus 2.4	weapon/shot/smallarms/s2/3p/hotshot/3.wav	48000	35666	7956e4475ca046fe6a90068ad2b9f03f6c4a96a2ee19f2ff281d4551463969f4
+Kit/SmallArms.pcm	5	weapon/shot/smallarms/s3/3p/exitus/1.wav	Invictus 2.4	weapon/shot/smallarms/s3/3p/exitus/1.wav	48000	224014	d6d6fdff884c3c8a089f0964748d9522db2036c1ebdde4d0dd1258fc839d1810
+Kit/SmallArms.pcm	6	weapon/shot/smallarms/s3/3p/exitus/2.wav	Invictus 2.4	weapon/shot/smallarms/s3/3p/exitus/2.wav	48000	207467	e63d66f97b95c0b482d73b31da07b29d5c8bec0fada501ca638c09821e727659
+Kit/SmallArms.pcm	7	weapon/shot/smallarms/s1/3p/stub_revolver/stub_revolver_1.wav	Invictus 2.4	weapon/shot/smallarms/s1/3p/stub_revolver/stub_revolver_1.wav	48000	47756	f6b5e76b942317f530487aa4a2cb6cedac867b14da5220fbe234c3ead0c4ef2a
+Kit/SmallArms.pcm	8	weapon/shot/smallarms/s1/3p/stub_revolver/stub_revolver_10.wav	Invictus 2.4	weapon/shot/smallarms/s1/3p/stub_revolver/stub_revolver_10.wav	48000	46150	7fe916e2c8a37964d4801b7311d0a51d9e9c002dc986b015d2b792d96b722ed2
+Kit/SmallArms.pcm	9	weapon/shot/smallarms/s1/3p/stub_revolver/stub_revolver_11.wav	Invictus 2.4	weapon/shot/smallarms/s1/3p/stub_revolver/stub_revolver_11.wav	48000	53619	337f3b33e5b961482367d326ab8d9a7b900ebf6ae2b1ddf7bf88ccb355ae9253
+Kit/SmallArms.pcm	10	weapon/shot/smallarms/s1/3p/stub_revolver/stub_revolver_12.wav	Invictus 2.4	weapon/shot/smallarms/s1/3p/stub_revolver/stub_revolver_12.wav	48000	55190	784f3eb091a655727a087348a9120d7f501e588194c1a09378470d5636b124a5
+Kit/Rail.sfx	0	Charge	AIA / Invictus 2.4	Arm, Bank, Break, Catch, Coil, Kicker	48000	230400	c947d1df948c8f8907d139014ad7bfcecd9996652fdce2328fe33f5219ea099e
+Kit/Rail.sfx	1	Report	AIA / Invictus 2.4	Arm, Blow, Break, Catch, Distant, Fly, Hull, Weight	48000	200112	23c5610e00597c9ae86891a56f487c33f27f8f1b5dc5ff3f1fc8f5b760bba99c
+Kit/Rail.sfx	2	Sonic	AIA / Invictus 2.4	Break, Catch, Fly, Weight	48000	66720	70b34c0a404e40629449913623b2fc33d56110897d6691ebf628e46e45052b50
+Kit/Rail.sfx	3	Earth	AIA / Invictus 2.4	Blow, Distant, Hull, Weight	48000	166080	09c147bbbea561b6a2c1ebc7d60d06bee34fd9ca6115b26c279e6c3968ee5228
+Kit/Rail.sfx	4	Metal	AIA / Invictus 2.4	Arm, Blow, Break, Catch, Distant, Hull, Weight	48000	186720	8ecba116da89499217b2b85585679c8c5e0e13308f74e81496e01e8e772c28d1
+City/Transfer.bank	0	LeftOut	AIA / Invictus 2.4	Arm, Catch, Hull, Weight	48000	105120	8b3660d7a18a47ee3926ee48c0b2011217eff4654a8b9de160ff3712a602098d
+City/Transfer.bank	1	LeftIn	AIA / Invictus 2.4	Arm, Catch, Hull, Weight	48000	105120	f3bbb4ac05f4503536d040d234ec4604ca738e67ea74601cb4b9c157d65b8f8b
+City/Transfer.bank	2	RightOut	AIA / Invictus 2.4	Arm, Catch, Hull, Weight	48000	105120	c98b661dc982ff2649032da791eb9574fe7f8be8aaccb3cc8f37ca91d3c42be3
+City/Transfer.bank	3	RightIn	AIA / Invictus 2.4	Arm, Catch, Hull, Weight	48000	105120	722ffc14bc04abb45251365da07e304d12fdd244d08844554d7e6a03ef2343c5
+City/Transfer.bank	4	PistonOut	AIA / Invictus 2.4	Arm, Catch, Fly, Weight	48000	72480	61ac4f1c0611776db93a0eb1a41df6501c7482fe05a56d195124094cff94f65c
+City/Transfer.bank	5	PistonIn	AIA / Invictus 2.4	Arm, Catch, Fly, Weight	48000	72480	ce254c35a3673fd282757f98c6c39fab98d8640fcc2e240454799e92dfd032e6
+City/Transfer.bank	6	RailgunOut	AIA / Invictus 2.4	Arm, Blow, Break, Catch, Distant, Fly, Hull, Weight	48000	196704	7ce59bf9f75dfcd1b02a207bc5b0106dbbc331b1b30ea3121b3fd54135c91b57
+City/Transfer.bank	7	RailgunIn	AIA / Invictus 2.4	Arm, Blow, Break, Catch, Distant, Fly, Hull, Weight	48000	196704	974e4bfa3bb43f1533a29b6aeff394ecd3d2d4829804faf5a68d4070d6698a7a

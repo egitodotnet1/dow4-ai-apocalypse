@@ -1,0 +1,2945 @@
+{
+  "mounts": [
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_defiler",
+      "mounts": [
+        {
+          "name": "Battle cannon",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "1d1e02bb-f464-5602-b78f-4153bc062461",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.00094,
+            -1.44356
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 35.0,
+          "aimRight": 35.0
+        },
+        {
+          "name": "Reaper autocannon",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "3023914d-4db1-5857-ab0e-ca53d5796f02",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            1.511,
+            -1.4612
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 48.0,
+          "aimRight": 48.0
+        },
+        {
+          "name": "Heavy flamer",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "a0611cfa-34d1-5c97-bdcd-ae5256cb2870",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -1.35497,
+            -0.70236
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 40.0,
+          "aimRight": 40.0
+        },
+        {
+          "name": "Power claws",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "a8eec63f-6079-533d-899f-e7936bd56f0f",
+          "main": false,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90,
+          "aimRight": 90
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_dae_defiler_khorne",
+      "mounts": [
+        {
+          "name": "Reaper autocannon",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "62b08da8-f071-5941-bda0-03966831e603",
+          "main": true,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            1.511,
+            -1.4612
+          ],
+          "mountYaw": 0,
+          "aimLeft": 48,
+          "aimRight": 48
+        },
+        {
+          "name": "Heavy flamer",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "3d8cfee3-2d34-5a66-8840-168e6932efdc",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -1.35497,
+            -0.70236
+          ],
+          "mountYaw": 0,
+          "aimLeft": 40,
+          "aimRight": 40
+        },
+        {
+          "name": "Power claws",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "5178ac0e-7b59-56b2-9636-8bbba048c388",
+          "main": false,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90,
+          "aimRight": 90
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_dae_defiler_nurgle",
+      "mounts": [
+        {
+          "name": "Battle cannon",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "6ae8495d-3080-53fb-8e73-7813a689eb77",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.00094,
+            -1.44356
+          ],
+          "mountYaw": 0,
+          "aimLeft": 35,
+          "aimRight": 35
+        },
+        {
+          "name": "Reaper autocannon",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "4d5401db-bfe2-5041-acb7-cd140d4f269c",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            1.511,
+            -1.4612
+          ],
+          "mountYaw": 0,
+          "aimLeft": 48,
+          "aimRight": 48
+        },
+        {
+          "name": "Heavy flamer",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "70dbd12a-a901-536a-820f-94f35a4e9825",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -1.35497,
+            -0.70236
+          ],
+          "mountYaw": 0,
+          "aimLeft": 40,
+          "aimRight": 40
+        },
+        {
+          "name": "Power claws",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "18c60ce8-cbf0-5578-9b7a-fd27c558c486",
+          "main": false,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90,
+          "aimRight": 90
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_dae_defiler_slaanesh",
+      "mounts": [
+        {
+          "name": "Twin blastmaster",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "fa2f56ff-408f-5408-89a0-931e401e6ff7",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.00094,
+            -1.44356
+          ],
+          "mountYaw": 0,
+          "aimLeft": 35,
+          "aimRight": 35
+        },
+        {
+          "name": "Sonic blaster R",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "2eaab3e7-8569-5ef1-98e3-c2d5a7329e0e",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            1.29567,
+            -1.38024
+          ],
+          "mountYaw": 0,
+          "aimLeft": 48,
+          "aimRight": 48
+        },
+        {
+          "name": "Sonic blaster L",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "d32180ad-6e9c-55d1-ad26-3c20a4bb404f",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -1.43774,
+            -1.30013
+          ],
+          "mountYaw": 0,
+          "aimLeft": 48,
+          "aimRight": 48
+        },
+        {
+          "name": "Power claws",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "8e44a60b-2ac9-5cff-997b-0ceca1dd11a7",
+          "main": false,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90,
+          "aimRight": 90
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_dae_defiler_tzeentch",
+      "mounts": [
+        {
+          "name": "Warp flamer centre",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "620df32d-5579-5aac-a059-39a8af2081b0",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.00094,
+            -1.44356
+          ],
+          "mountYaw": 0,
+          "aimLeft": 35,
+          "aimRight": 35
+        },
+        {
+          "name": "Warp flamer R",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "7b8fa8a6-5202-57c5-bf9a-fdf92ebf5a19",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            1.28922,
+            -0.84314
+          ],
+          "mountYaw": 0,
+          "aimLeft": 40,
+          "aimRight": 40
+        },
+        {
+          "name": "Warp flamer L",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "aab14f37-5754-5271-b560-b262066edad6",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -1.3937,
+            -0.78976
+          ],
+          "mountYaw": 0,
+          "aimLeft": 40,
+          "aimRight": 40
+        },
+        {
+          "name": "Power claws",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "7e844db9-c64b-5f8b-bb56-bf5bec62e0e2",
+          "main": false,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90,
+          "aimRight": 90
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_brass_scorpion",
+      "mounts": [
+        {
+          "name": "Battle cannon",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "3a9fe9d5-4e18-5905-bfcf-377c4bed2fa7",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.01007,
+            -1.58768
+          ],
+          "mountYaw": 0,
+          "aimLeft": 35,
+          "aimRight": 35
+        },
+        {
+          "name": "Reaper autocannon",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "f4d0277f-7e9d-52b0-a74f-bfd3ed7b6297",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -0.24985,
+            -1.07948
+          ],
+          "mountYaw": 0,
+          "aimLeft": 48,
+          "aimRight": 48
+        },
+        {
+          "name": "Heavy flamer",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "88e98187-d015-599d-a790-e3dcef5799b3",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -0.00206,
+            -1.46633
+          ],
+          "mountYaw": 0,
+          "aimLeft": 40,
+          "aimRight": 40
+        },
+        {
+          "name": "Brass pincers",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "b2fce977-69f8-51e4-9a58-6f6390435d7a",
+          "main": false,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90,
+          "aimRight": 90
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_dae_greater_brass_scorpion",
+      "mounts": [
+        {
+          "name": "Demolisher cannon",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "7087e8f0-970f-541b-99e3-a2368df069b7",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.01007,
+            -1.58768
+          ],
+          "mountYaw": 0,
+          "aimLeft": 35,
+          "aimRight": 35
+        },
+        {
+          "name": "Reaper autocannon",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "86090239-f41f-5c91-a0bd-af1ffe3c910d",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -0.24985,
+            -1.07948
+          ],
+          "mountYaw": 0,
+          "aimLeft": 48,
+          "aimRight": 48
+        },
+        {
+          "name": "Brass pincers",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "12869466-390d-5b2f-bfea-30227de3334a",
+          "main": false,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90,
+          "aimRight": 90
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_dae_soul_grinder",
+      "mounts": [
+        {
+          "name": "Grinder talons",
+          "mount": "Eradication Beamer",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "ef81f81a-2560-50ce-988f-0b4a56a2a33f",
+          "main": true,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90,
+          "aimRight": 90
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_lord_of_change",
+      "mounts": [
+        {
+          "name": "Staff of change",
+          "mount": "Volcano Lance",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "ad623e92-98da-5e33-b9f0-2f97fac3b605",
+          "main": true,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90,
+          "aimRight": 90
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_dae_lord_of_change",
+      "mounts": [
+        {
+          "name": "Staff of change",
+          "mount": "Volcano Lance",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "1847ffe1-309c-5b03-8076-fe2563e0bb6d",
+          "main": true,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90,
+          "aimRight": 90
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_hell_talon",
+      "mounts": [
+        {
+          "name": "Twin lascannon",
+          "mount": "Rokkit",
+          "weapon": "wpn_ork_deffkopta_koptarokkit",
+          "guid": "a68a52d9-2502-52e4-b98b-4278241ab024",
+          "main": true,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            0.19335,
+            -2.30053
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 38.0,
+          "aimRight": 38.0
+        },
+        {
+          "name": "Autocannon",
+          "mount": "Slugga",
+          "weapon": "wpn_ork_deffkopta_slugga",
+          "guid": "16103d98-0fbd-5a06-a4ab-3960f89a3335",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.14712,
+            -2.69609
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 56.0,
+          "aimRight": 56.0
+        },
+        {
+          "name": "Incendiary bomb",
+          "mount": "Rokkit",
+          "weapon": "wpn_imp_ordnance_bombast",
+          "guid": "bf1271a5-5b9e-5740-9e91-6ae24789cc9d",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.00157,
+            -0.32507
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 80.0,
+          "aimRight": 80.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_vindicator",
+      "mounts": [
+        {
+          "name": "Demolisher cannon",
+          "mount": "Twin Heavy Onslaught Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "82c44060-f6bb-5894-abf7-11664a92623e",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.46202,
+            -3.75752
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 8.0,
+          "aimRight": 8.0
+        },
+        {
+          "name": "Twin heavy bolter",
+          "mount": "Tempest Bolter R",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "02ee618c-4af1-5558-8035-a51d0482dfcc",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            0.5592,
+            -1.27658
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 48.0,
+          "aimRight": 48.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_dae_rift_portal",
+      "mounts": []
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_rise_dreadnought",
+      "mounts": [
+        {
+          "name": "Autocannon pair I",
+          "mount": "Heavy Onslaught Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "a0c64ede-9182-5bf1-b4fb-ecd5a5f3c2dd",
+          "main": true,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            1.86279,
+            -2.57559
+          ],
+          "mountYaw": 0,
+          "aimLeft": 48,
+          "aimRight": 48
+        },
+        {
+          "name": "Dreadnought claw",
+          "mount": "CoDi Melee DPS",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_melee_codi",
+          "guid": "bcd02214-2ee5-5feb-8088-efa9516e8f7a",
+          "main": false,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90,
+          "aimRight": 90
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_rise_butcher",
+      "mounts": [
+        {
+          "name": "Twin chainblades",
+          "mount": "CoDi Melee DPS",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_melee_codi",
+          "guid": "44f898ab-5556-5ec7-8110-cf8db07bbc83",
+          "main": true,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90,
+          "aimRight": 90
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_rise_leviathan",
+      "mounts": [
+        {
+          "name": "Autocannon pair I",
+          "mount": "Heavy Onslaught Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "e611347d-02a4-52d5-8839-7d9f01adf0b8",
+          "main": true,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            2.96957,
+            -2.98126
+          ],
+          "mountYaw": 0,
+          "aimLeft": 48,
+          "aimRight": 48
+        },
+        {
+          "name": "Autocannon pair II",
+          "mount": "Heavy Flamer",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "c5bfcdd7-c43d-5dc7-ab81-eb08f01d6571",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            2.96957,
+            -2.98126
+          ],
+          "mountYaw": 0,
+          "aimLeft": 48,
+          "aimRight": 48
+        },
+        {
+          "name": "Dreadnought claw",
+          "mount": "CoDi Melee DPS",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_melee_codi",
+          "guid": "5d558d1b-542e-56ab-8cba-79d76ffe80f6",
+          "main": false,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90,
+          "aimRight": 90
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_rise_red_leviathan",
+      "mounts": [
+        {
+          "name": "Autocannon pair I",
+          "mount": "Heavy Onslaught Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "086255ca-eb6d-5816-81df-0859e5679ed9",
+          "main": true,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            2.96957,
+            -2.98126
+          ],
+          "mountYaw": 0,
+          "aimLeft": 48,
+          "aimRight": 48
+        },
+        {
+          "name": "Autocannon pair II",
+          "mount": "Heavy Flamer",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "d8999044-f797-57e6-8c02-9ce64d668fae",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            2.96957,
+            -2.98126
+          ],
+          "mountYaw": 0,
+          "aimLeft": 48,
+          "aimRight": 48
+        },
+        {
+          "name": "Dreadnought claw",
+          "mount": "CoDi Melee DPS",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_melee_codi",
+          "guid": "c03e3bd5-9141-5997-835c-2934ef2361da",
+          "main": false,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90,
+          "aimRight": 90
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_titan_oracle",
+      "mounts": [
+        {
+          "name": "Storm Lance",
+          "mount": "Volcano Lance",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "0ae24980-86e2-5dc2-82a6-b52db0c90c01",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            9.15417,
+            -6.52343
+          ],
+          "mountYaw": 0,
+          "aimLeft": 42.0,
+          "aimRight": 42.0
+        },
+        {
+          "name": "Prism Volley",
+          "mount": "Plasma Decimator",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "e18bbdf3-e40c-544c-8b77-91f9905beb91",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -10.89664,
+            -6.26841
+          ],
+          "mountYaw": 0,
+          "aimLeft": 53.0,
+          "aimRight": 53.0
+        },
+        {
+          "name": "Pyre Spiral",
+          "mount": "Plasma Decimator Supercharged",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "5bd9d2d3-c921-58f8-b76b-90874bdd13b8",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -7.83916,
+            -1.73351
+          ],
+          "mountYaw": 0,
+          "aimLeft": 44.0,
+          "aimRight": 44.0
+        },
+        {
+          "name": "Rift Talons",
+          "mount": "Volcano Lance",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "11b8b52d-313f-569a-b812-8dddf853bd48",
+          "main": false,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_knight_myrmidon",
+      "mounts": [
+        {
+          "name": "Siege lance",
+          "mount": "Volcano Lance",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "20077c2c-9a55-59c9-a8a3-7c4fc26b969a",
+          "main": true,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_knight_despoiler",
+      "mounts": [
+        {
+          "name": "Battle cannon",
+          "mount": "Volcano Lance",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "f52ced81-6711-56ef-a475-e9f97bece3de",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -6.07607,
+            -4.87887
+          ],
+          "mountYaw": 0,
+          "aimLeft": 35.0,
+          "aimRight": 35.0
+        },
+        {
+          "name": "Fist flamer",
+          "mount": "Plasma Decimator",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "032511b3-d052-5424-85f0-be93d8d16a93",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            6.10372,
+            -4.98117
+          ],
+          "mountYaw": 0,
+          "aimLeft": 41.0,
+          "aimRight": 41.0
+        },
+        {
+          "name": "Twin autocannon",
+          "mount": "Plasma Decimator Supercharged",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "b295184a-d67f-5a7d-9153-2ff91cdc64a8",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            0.6143,
+            -2.13128
+          ],
+          "mountYaw": 0,
+          "aimLeft": 51.0,
+          "aimRight": 51.0
+        },
+        {
+          "name": "Rending claw",
+          "mount": "Volcano Lance",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "f02375e0-b9cf-5a01-b277-2cbd25b3791a",
+          "main": false,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_knight_nurglite",
+      "mounts": [
+        {
+          "name": "Plague cannon",
+          "mount": "Volcano Lance",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "28c38b00-a157-5137-8b45-60d07e699d96",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -6.48944,
+            -7.30697
+          ],
+          "mountYaw": 0,
+          "aimLeft": 39.0,
+          "aimRight": 39.0
+        },
+        {
+          "name": "Hooked cleaver",
+          "mount": "Volcano Lance",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "27761f1f-971b-5d9e-bd33-89c975b95dae",
+          "main": false,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_primarch_fulgrim",
+      "mounts": [
+        {
+          "name": "Duelling blades",
+          "mount": "Volcano Lance",
+          "weapon": "wpn_adm_knightcastellan_standard_melee_codi",
+          "guid": "165c65b3-e633-5ef7-bb36-3ebaba80d61c",
+          "main": true,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            0,
+            0
+          ],
+          "mountYaw": 0,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_cha_siege_howitzer",
+      "mounts": [
+        {
+          "name": "Siege shell",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_adm_skorpius_belleroscannon_artillery",
+          "guid": "f4aacf36-0fb3-509e-aa37-29ace0453248",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -4.36408
+          ],
+          "mountYaw": 0,
+          "aimLeft": 36.0,
+          "aimRight": 36.0
+        },
+        {
+          "name": "Port heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "ad4f192b-2acb-5456-8f38-44120ef984e0",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.72719,
+            -3.4299
+          ],
+          "mountYaw": 0,
+          "aimLeft": 53.0,
+          "aimRight": 53.0
+        },
+        {
+          "name": "Starboard heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "99698286-6c6d-535a-9895-6edde01d3977",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            2.72719,
+            -3.4299
+          ],
+          "mountYaw": 0,
+          "aimLeft": 53.0,
+          "aimRight": 53.0
+        }
+      ]
+    }
+  ],
+  "weapons": {
+    "stock_grenade": "abi_spm_general_grenade_throw",
+    "leader_swap": {
+      "spm_intercessorsgt_boltrifle": {
+        "pistol": "upg_spm_intercessorsgt_hmrplasma",
+        "melee": "upg_spm_intercessorsgt_pwrflame"
+      },
+      "spm_asintercessorsgt_chainswdbolt": {
+        "pistol": "upg_spm_asintercessorsgt_hmrplasma",
+        "melee": "upg_spm_asintercessorsgt_pwrflame"
+      },
+      "spm_asintjumppack_chainswd": {
+        "melee": "upg_spm_asintjumppacksgt_pwrflame"
+      }
+    },
+    "slots": {
+      "unit_cha_havoc_marine": {
+        "base": 1
+      },
+      "unit_cha_marine_bike": {
+        "base": 1
+      },
+      "unit_cha_marine": {
+        "base": 1
+      },
+      "unit_cha_noise_marine": {
+        "base": 1
+      },
+      "unit_cha_plague_marine": {
+        "base": 2
+      },
+      "unit_cha_rubric_marine": {
+        "base": 2
+      },
+      "unit_cha_cultist": {
+        "base": 3
+      },
+      "unit_cha_defiler": {
+        "base": 2
+      },
+      "unit_cha_dreadnought": {
+        "base": 1
+      },
+      "unit_cha_lord_undivided": {
+        "base": 150
+      },
+      "unit_cha_raptor": {
+        "base": 1
+      },
+      "unit_cha_renegades": {
+        "base": 3
+      },
+      "unit_cha_terminator_khorne": {
+        "base": 2
+      },
+      "unit_cha_terminator": {
+        "base": 1
+      },
+      "unit_dae_blue_horror": {
+        "base": 6
+      },
+      "unit_dae_pink_horror": {
+        "base": 6
+      },
+      "unit_dae_pink_horror_minions": {
+        "base": 8
+      },
+      "unit_dae_plague_bearers": {
+        "base": 4
+      }
+    },
+    "stock_locked": [
+      "abi_ork_squighogboy_stikka_throw"
+    ],
+    "swap_sets": {
+      "spm_intercessorsgt_boltrifle": {
+        "pistol": "upg_spm_intercessorsgt_hmrplasma",
+        "melee": "upg_spm_intercessorsgt_pwrflame"
+      },
+      "spm_asintercessorsgt_chainswdbolt": {
+        "pistol": "upg_spm_asintercessorsgt_hmrplasma",
+        "melee": "upg_spm_asintercessorsgt_pwrflame"
+      },
+      "spm_terminator_stormbolter_tls": {
+        "heavy_flamer": "upg_spm_terminator_hvyflamer",
+        "assault_cannon": "upg_spm_terminator_assaultcannon"
+      }
+    },
+    "swaps": [
+      {
+        "topic": "res_cha_champion_melee_research_1",
+        "set": "melee",
+        "units": [
+          "unit_cha_havoc_marine",
+          "unit_cha_khorne_berserker",
+          "unit_cha_marine",
+          "unit_cha_noise_marine",
+          "unit_cha_plague_marine"
+        ],
+        "entities": [
+          "chaos_aspiring_champion",
+          "chaos_aspiring_champion_cultist",
+          "chaos_khorne_berserker_champion",
+          "chaos_marine_noise_champion",
+          "chaos_marine_plague_champion",
+          "chaos_renegade_champion"
+        ],
+        "leaders": [
+          "upg_cha_havoc_marine_l1_champion",
+          "upg_cha_havoc_marine_l2_champion",
+          "upg_cha_khorne_berserker_l1_champion",
+          "upg_cha_khorne_berserker_l2_champion",
+          "upg_cha_marine_l1_champion",
+          "upg_cha_marine_l2_champion",
+          "upg_cha_noise_marine_l1_champion",
+          "upg_cha_noise_marine_l2_champion",
+          "upg_cha_plague_marine_l1_champion",
+          "upg_cha_plague_marine_l2_champion"
+        ]
+      },
+      {
+        "topic": "res_cha_champion_melee_research_2",
+        "set": "melee",
+        "units": [
+          "unit_cha_havoc_marine",
+          "unit_cha_marine",
+          "unit_cha_noise_marine",
+          "unit_cha_plague_marine"
+        ],
+        "entities": [
+          "chaos_aspiring_champion",
+          "chaos_aspiring_champion_cultist",
+          "chaos_marine_noise_champion",
+          "chaos_marine_plague_champion",
+          "chaos_renegade_champion"
+        ],
+        "leaders": [
+          "upg_cha_havoc_marine_l1_champion",
+          "upg_cha_havoc_marine_l2_champion",
+          "upg_cha_marine_l1_champion",
+          "upg_cha_marine_l2_champion",
+          "upg_cha_noise_marine_l1_champion",
+          "upg_cha_noise_marine_l2_champion",
+          "upg_cha_plague_marine_l1_champion",
+          "upg_cha_plague_marine_l2_champion"
+        ]
+      },
+      {
+        "topic": "res_cha_plasma_pistol_research",
+        "set": "pistol",
+        "units": [
+          "unit_cha_havoc_marine",
+          "unit_cha_khorne_berserker",
+          "unit_cha_marine",
+          "unit_cha_noise_marine",
+          "unit_cha_plague_marine",
+          "unit_cha_rubric_marine"
+        ],
+        "entities": [
+          "chaos_aspiring_champion",
+          "chaos_aspiring_champion_cultist",
+          "chaos_aspiring_sorcerer",
+          "chaos_khorne_berserker_champion",
+          "chaos_marine_noise_champion",
+          "chaos_marine_plague_champion"
+        ],
+        "leaders": [
+          "upg_cha_havoc_marine_l1_champion",
+          "upg_cha_havoc_marine_l2_champion",
+          "upg_cha_khorne_berserker_l1_champion",
+          "upg_cha_khorne_berserker_l2_champion",
+          "upg_cha_marine_l1_champion",
+          "upg_cha_marine_l2_champion",
+          "upg_cha_noise_marine_l1_champion",
+          "upg_cha_noise_marine_l2_champion",
+          "upg_cha_plague_marine_l1_champion",
+          "upg_cha_plague_marine_l2_champion",
+          "upg_cha_rubric_marine_l1_sorcerer",
+          "upg_cha_rubric_marine_l2_sorcerer"
+        ]
+      },
+      {
+        "topic": "res_cha_possessed_daemon_fire_research",
+        "set": "melee",
+        "units": [
+          "unit_cha_possessed_marine"
+        ],
+        "row": "spm_asintercessorsgt_chainswdbolt",
+        "any_squad": true
+      },
+      {
+        "topic": "res_cha_lord_flamer_combo_addon",
+        "set": "heavy_flamer",
+        "units": [
+          "unit_cha_lord_terminator"
+        ],
+        "row": "spm_terminator_stormbolter_tls",
+        "any_squad": true
+      },
+      {
+        "topic": "res_cha_lord_reapercannon_addon",
+        "set": "assault_cannon",
+        "units": [
+          "unit_cha_lord_terminator"
+        ],
+        "row": "spm_terminator_stormbolter_tls",
+        "any_squad": true
+      }
+    ]
+  },
+  "options": {
+    "upg_cha_marine_w1_o1": {
+      "unit": "unit_cha_marine",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_marine_w1_o2": {
+      "unit": "unit_cha_marine",
+      "name": "Heavy Bolter",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2705
+    },
+    "upg_cha_marine_w1_o3": {
+      "unit": "unit_cha_marine",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1112
+    },
+    "upg_cha_marine_w1_o4": {
+      "unit": "unit_cha_marine",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.164
+    },
+    "upg_cha_marine_w1_o5": {
+      "unit": "unit_cha_marine",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_marine_w1_o6": {
+      "unit": "unit_cha_marine",
+      "name": "Volkite Caliver",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_marine_w2_o1": {
+      "unit": "unit_cha_marine",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_marine_w2_o2": {
+      "unit": "unit_cha_marine",
+      "name": "Heavy Bolter",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2705
+    },
+    "upg_cha_marine_w2_o3": {
+      "unit": "unit_cha_marine",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1112
+    },
+    "upg_cha_marine_w2_o4": {
+      "unit": "unit_cha_marine",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.164
+    },
+    "upg_cha_marine_w2_o5": {
+      "unit": "unit_cha_marine",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_marine_w2_o6": {
+      "unit": "unit_cha_marine",
+      "name": "Volkite Caliver",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_marine_w3_o1": {
+      "unit": "unit_cha_marine",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_marine_w3_o2": {
+      "unit": "unit_cha_marine",
+      "name": "Heavy Bolter",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2705
+    },
+    "upg_cha_marine_w3_o3": {
+      "unit": "unit_cha_marine",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1112
+    },
+    "upg_cha_marine_w3_o4": {
+      "unit": "unit_cha_marine",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.164
+    },
+    "upg_cha_marine_w3_o5": {
+      "unit": "unit_cha_marine",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_marine_w3_o6": {
+      "unit": "unit_cha_marine",
+      "name": "Volkite Caliver",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_marine_w4_o1": {
+      "unit": "unit_cha_marine",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_marine_w4_o2": {
+      "unit": "unit_cha_marine",
+      "name": "Heavy Bolter",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2705
+    },
+    "upg_cha_marine_w4_o3": {
+      "unit": "unit_cha_marine",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1112
+    },
+    "upg_cha_marine_w4_o4": {
+      "unit": "unit_cha_marine",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.164
+    },
+    "upg_cha_marine_w4_o5": {
+      "unit": "unit_cha_marine",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_marine_w4_o6": {
+      "unit": "unit_cha_marine",
+      "name": "Volkite Caliver",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_havoc_marine_w1_o1": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2471
+    },
+    "upg_cha_havoc_marine_w1_o2": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Autocannon",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2321
+    },
+    "upg_cha_havoc_marine_w1_o3": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Lascannon",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.3774
+    },
+    "upg_cha_havoc_marine_w1_o4": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Volkite Culverin",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_havoc_marine_w2_o1": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2471
+    },
+    "upg_cha_havoc_marine_w2_o2": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Autocannon",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2321
+    },
+    "upg_cha_havoc_marine_w2_o3": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Lascannon",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.3774
+    },
+    "upg_cha_havoc_marine_w2_o4": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Volkite Culverin",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_havoc_marine_w3_o1": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2471
+    },
+    "upg_cha_havoc_marine_w3_o2": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Autocannon",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2321
+    },
+    "upg_cha_havoc_marine_w3_o3": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Lascannon",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.3774
+    },
+    "upg_cha_havoc_marine_w3_o4": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Volkite Culverin",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_havoc_marine_w4_o1": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2471
+    },
+    "upg_cha_havoc_marine_w4_o2": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Autocannon",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2321
+    },
+    "upg_cha_havoc_marine_w4_o3": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Lascannon",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.3774
+    },
+    "upg_cha_havoc_marine_w4_o4": {
+      "unit": "unit_cha_havoc_marine",
+      "name": "Volkite Culverin",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_noise_marine_w1_o1": {
+      "unit": "unit_cha_noise_marine",
+      "name": "Blast Master Heavy",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2733
+    },
+    "upg_cha_noise_marine_w2_o1": {
+      "unit": "unit_cha_noise_marine",
+      "name": "Blast Master Heavy",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2733
+    },
+    "upg_cha_noise_marine_w3_o1": {
+      "unit": "unit_cha_noise_marine",
+      "name": "Blast Master Heavy",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2733
+    },
+    "upg_cha_noise_marine_w4_o1": {
+      "unit": "unit_cha_noise_marine",
+      "name": "Blast Master Heavy",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2733
+    },
+    "upg_cha_plague_marine_w1_o1": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0558
+    },
+    "upg_cha_plague_marine_w1_o2": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1112
+    },
+    "upg_cha_plague_marine_w1_o3": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.164
+    },
+    "upg_cha_plague_marine_w1_o4": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Rad Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0718
+    },
+    "upg_cha_plague_marine_w2_o1": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0558
+    },
+    "upg_cha_plague_marine_w2_o2": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1112
+    },
+    "upg_cha_plague_marine_w2_o3": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.164
+    },
+    "upg_cha_plague_marine_w2_o4": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Rad Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0718
+    },
+    "upg_cha_plague_marine_w3_o1": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0558
+    },
+    "upg_cha_plague_marine_w3_o2": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1112
+    },
+    "upg_cha_plague_marine_w3_o3": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.164
+    },
+    "upg_cha_plague_marine_w3_o4": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Rad Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0718
+    },
+    "upg_cha_plague_marine_w4_o1": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0558
+    },
+    "upg_cha_plague_marine_w4_o2": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1112
+    },
+    "upg_cha_plague_marine_w4_o3": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.164
+    },
+    "upg_cha_plague_marine_w4_o4": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Rad Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0718
+    },
+    "upg_cha_plague_marine_w5_o1": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0558
+    },
+    "upg_cha_plague_marine_w5_o2": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1112
+    },
+    "upg_cha_plague_marine_w5_o3": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.164
+    },
+    "upg_cha_plague_marine_w5_o4": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Rad Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0718
+    },
+    "upg_cha_plague_marine_w6_o1": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0558
+    },
+    "upg_cha_plague_marine_w6_o2": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1112
+    },
+    "upg_cha_plague_marine_w6_o3": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.164
+    },
+    "upg_cha_plague_marine_w6_o4": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Rad Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0718
+    },
+    "upg_cha_plague_marine_w7_o1": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0558
+    },
+    "upg_cha_plague_marine_w7_o2": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1112
+    },
+    "upg_cha_plague_marine_w7_o3": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.164
+    },
+    "upg_cha_plague_marine_w7_o4": {
+      "unit": "unit_cha_plague_marine",
+      "name": "Rad Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0718
+    },
+    "upg_cha_rubric_marine_w1_o1": {
+      "unit": "unit_cha_rubric_marine",
+      "name": "Bolter Inferno",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0307
+    },
+    "upg_cha_rubric_marine_w2_o1": {
+      "unit": "unit_cha_rubric_marine",
+      "name": "Bolter Inferno",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0307
+    },
+    "upg_cha_rubric_marine_w3_o1": {
+      "unit": "unit_cha_rubric_marine",
+      "name": "Bolter Inferno",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0307
+    },
+    "upg_cha_rubric_marine_w4_o1": {
+      "unit": "unit_cha_rubric_marine",
+      "name": "Bolter Inferno",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0307
+    },
+    "upg_cha_rubric_marine_w5_o1": {
+      "unit": "unit_cha_rubric_marine",
+      "name": "Bolter Inferno",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0307
+    },
+    "upg_cha_rubric_marine_w6_o1": {
+      "unit": "unit_cha_rubric_marine",
+      "name": "Bolter Inferno",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0307
+    },
+    "upg_cha_rubric_marine_w7_o1": {
+      "unit": "unit_cha_rubric_marine",
+      "name": "Bolter Inferno",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0307
+    },
+    "upg_cha_rubric_marine_w8_o1": {
+      "unit": "unit_cha_rubric_marine",
+      "name": "Bolter Inferno",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0307
+    },
+    "upg_cha_cultist_w1_o1": {
+      "unit": "unit_cha_cultist",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_cultist_w1_o2": {
+      "unit": "unit_cha_cultist",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.391
+    },
+    "upg_cha_cultist_w2_o1": {
+      "unit": "unit_cha_cultist",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_cultist_w2_o2": {
+      "unit": "unit_cha_cultist",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.391
+    },
+    "upg_cha_cultist_w3_o1": {
+      "unit": "unit_cha_cultist",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_cultist_w3_o2": {
+      "unit": "unit_cha_cultist",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.391
+    },
+    "upg_cha_cultist_w4_o1": {
+      "unit": "unit_cha_cultist",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_cultist_w4_o2": {
+      "unit": "unit_cha_cultist",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.391
+    },
+    "upg_cha_cultist_w5_o1": {
+      "unit": "unit_cha_cultist",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_cultist_w5_o2": {
+      "unit": "unit_cha_cultist",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.391
+    },
+    "upg_cha_cultist_w6_o1": {
+      "unit": "unit_cha_cultist",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_cultist_w6_o2": {
+      "unit": "unit_cha_cultist",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.391
+    },
+    "upg_cha_cultist_w7_o1": {
+      "unit": "unit_cha_cultist",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_cultist_w7_o2": {
+      "unit": "unit_cha_cultist",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.391
+    },
+    "upg_cha_cultist_w8_o1": {
+      "unit": "unit_cha_cultist",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_cultist_w8_o2": {
+      "unit": "unit_cha_cultist",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.391
+    },
+    "upg_cha_cultist_w9_o1": {
+      "unit": "unit_cha_cultist",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_cultist_w9_o2": {
+      "unit": "unit_cha_cultist",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.391
+    },
+    "upg_cha_renegades_w1_o1": {
+      "unit": "unit_cha_renegades",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_renegades_w1_o2": {
+      "unit": "unit_cha_renegades",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.093
+    },
+    "upg_cha_renegades_w1_o3": {
+      "unit": "unit_cha_renegades",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.34
+    },
+    "upg_cha_renegades_w1_o4": {
+      "unit": "unit_cha_renegades",
+      "name": "Melta",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1731
+    },
+    "upg_cha_renegades_w1_o5": {
+      "unit": "unit_cha_renegades",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4217
+    },
+    "upg_cha_renegades_w1_o6": {
+      "unit": "unit_cha_renegades",
+      "name": "Mortar",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4774
+    },
+    "upg_cha_renegades_w2_o1": {
+      "unit": "unit_cha_renegades",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_renegades_w2_o2": {
+      "unit": "unit_cha_renegades",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.093
+    },
+    "upg_cha_renegades_w2_o3": {
+      "unit": "unit_cha_renegades",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.34
+    },
+    "upg_cha_renegades_w2_o4": {
+      "unit": "unit_cha_renegades",
+      "name": "Melta",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1731
+    },
+    "upg_cha_renegades_w2_o5": {
+      "unit": "unit_cha_renegades",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4217
+    },
+    "upg_cha_renegades_w2_o6": {
+      "unit": "unit_cha_renegades",
+      "name": "Mortar",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4774
+    },
+    "upg_cha_renegades_w3_o1": {
+      "unit": "unit_cha_renegades",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_renegades_w3_o2": {
+      "unit": "unit_cha_renegades",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.093
+    },
+    "upg_cha_renegades_w3_o3": {
+      "unit": "unit_cha_renegades",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.34
+    },
+    "upg_cha_renegades_w3_o4": {
+      "unit": "unit_cha_renegades",
+      "name": "Melta",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1731
+    },
+    "upg_cha_renegades_w3_o5": {
+      "unit": "unit_cha_renegades",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4217
+    },
+    "upg_cha_renegades_w3_o6": {
+      "unit": "unit_cha_renegades",
+      "name": "Mortar",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4774
+    },
+    "upg_cha_renegades_w4_o1": {
+      "unit": "unit_cha_renegades",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_renegades_w4_o2": {
+      "unit": "unit_cha_renegades",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.093
+    },
+    "upg_cha_renegades_w4_o3": {
+      "unit": "unit_cha_renegades",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.34
+    },
+    "upg_cha_renegades_w4_o4": {
+      "unit": "unit_cha_renegades",
+      "name": "Melta",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1731
+    },
+    "upg_cha_renegades_w4_o5": {
+      "unit": "unit_cha_renegades",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4217
+    },
+    "upg_cha_renegades_w4_o6": {
+      "unit": "unit_cha_renegades",
+      "name": "Mortar",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4774
+    },
+    "upg_cha_renegades_w5_o1": {
+      "unit": "unit_cha_renegades",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_renegades_w5_o2": {
+      "unit": "unit_cha_renegades",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.093
+    },
+    "upg_cha_renegades_w5_o3": {
+      "unit": "unit_cha_renegades",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.34
+    },
+    "upg_cha_renegades_w5_o4": {
+      "unit": "unit_cha_renegades",
+      "name": "Melta",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1731
+    },
+    "upg_cha_renegades_w5_o5": {
+      "unit": "unit_cha_renegades",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4217
+    },
+    "upg_cha_renegades_w5_o6": {
+      "unit": "unit_cha_renegades",
+      "name": "Mortar",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4774
+    },
+    "upg_cha_renegades_w6_o1": {
+      "unit": "unit_cha_renegades",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_renegades_w6_o2": {
+      "unit": "unit_cha_renegades",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.093
+    },
+    "upg_cha_renegades_w6_o3": {
+      "unit": "unit_cha_renegades",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.34
+    },
+    "upg_cha_renegades_w6_o4": {
+      "unit": "unit_cha_renegades",
+      "name": "Melta",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1731
+    },
+    "upg_cha_renegades_w6_o5": {
+      "unit": "unit_cha_renegades",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4217
+    },
+    "upg_cha_renegades_w6_o6": {
+      "unit": "unit_cha_renegades",
+      "name": "Mortar",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4774
+    },
+    "upg_cha_renegades_w7_o1": {
+      "unit": "unit_cha_renegades",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_renegades_w7_o2": {
+      "unit": "unit_cha_renegades",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.093
+    },
+    "upg_cha_renegades_w7_o3": {
+      "unit": "unit_cha_renegades",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.34
+    },
+    "upg_cha_renegades_w7_o4": {
+      "unit": "unit_cha_renegades",
+      "name": "Melta",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1731
+    },
+    "upg_cha_renegades_w7_o5": {
+      "unit": "unit_cha_renegades",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4217
+    },
+    "upg_cha_renegades_w7_o6": {
+      "unit": "unit_cha_renegades",
+      "name": "Mortar",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4774
+    },
+    "upg_cha_renegades_w8_o1": {
+      "unit": "unit_cha_renegades",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_renegades_w8_o2": {
+      "unit": "unit_cha_renegades",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.093
+    },
+    "upg_cha_renegades_w8_o3": {
+      "unit": "unit_cha_renegades",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.34
+    },
+    "upg_cha_renegades_w8_o4": {
+      "unit": "unit_cha_renegades",
+      "name": "Melta",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1731
+    },
+    "upg_cha_renegades_w8_o5": {
+      "unit": "unit_cha_renegades",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4217
+    },
+    "upg_cha_renegades_w8_o6": {
+      "unit": "unit_cha_renegades",
+      "name": "Mortar",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4774
+    },
+    "upg_cha_renegades_w9_o1": {
+      "unit": "unit_cha_renegades",
+      "name": "Grenade Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_renegades_w9_o2": {
+      "unit": "unit_cha_renegades",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.093
+    },
+    "upg_cha_renegades_w9_o3": {
+      "unit": "unit_cha_renegades",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.34
+    },
+    "upg_cha_renegades_w9_o4": {
+      "unit": "unit_cha_renegades",
+      "name": "Melta",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1731
+    },
+    "upg_cha_renegades_w9_o5": {
+      "unit": "unit_cha_renegades",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4217
+    },
+    "upg_cha_renegades_w9_o6": {
+      "unit": "unit_cha_renegades",
+      "name": "Mortar",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.4774
+    },
+    "upg_cha_raptor_w1_o1": {
+      "unit": "unit_cha_raptor",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_raptor_w1_o2": {
+      "unit": "unit_cha_raptor",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_raptor_w2_o1": {
+      "unit": "unit_cha_raptor",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_raptor_w2_o2": {
+      "unit": "unit_cha_raptor",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_raptor_w3_o1": {
+      "unit": "unit_cha_raptor",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_raptor_w3_o2": {
+      "unit": "unit_cha_raptor",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_raptor_w4_o1": {
+      "unit": "unit_cha_raptor",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_raptor_w4_o2": {
+      "unit": "unit_cha_raptor",
+      "name": "Meltagun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_terminator_w1_o1": {
+      "unit": "unit_cha_terminator",
+      "name": "Heavy Flamer",
+      "route": "stock",
+      "stock": "upg_spm_terminator_hvyflamer",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_terminator_w1_o2": {
+      "unit": "unit_cha_terminator",
+      "name": "Reaper",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_terminator_w1_o3": {
+      "unit": "unit_cha_terminator",
+      "name": "Plasma Cannon",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_terminator_w1_o4": {
+      "unit": "unit_cha_terminator",
+      "name": "Volkite Charger",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_terminator_w2_o1": {
+      "unit": "unit_cha_terminator",
+      "name": "Heavy Flamer",
+      "route": "stock",
+      "stock": "upg_spm_terminator_hvyflamer",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_terminator_w2_o2": {
+      "unit": "unit_cha_terminator",
+      "name": "Reaper",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_terminator_w2_o3": {
+      "unit": "unit_cha_terminator",
+      "name": "Plasma Cannon",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_terminator_w2_o4": {
+      "unit": "unit_cha_terminator",
+      "name": "Volkite Charger",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_terminator_w3_o1": {
+      "unit": "unit_cha_terminator",
+      "name": "Heavy Flamer",
+      "route": "stock",
+      "stock": "upg_spm_terminator_hvyflamer",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_terminator_w3_o2": {
+      "unit": "unit_cha_terminator",
+      "name": "Reaper",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_terminator_w3_o3": {
+      "unit": "unit_cha_terminator",
+      "name": "Plasma Cannon",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_terminator_w3_o4": {
+      "unit": "unit_cha_terminator",
+      "name": "Volkite Charger",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_terminator_w4_o1": {
+      "unit": "unit_cha_terminator",
+      "name": "Heavy Flamer",
+      "route": "stock",
+      "stock": "upg_spm_terminator_hvyflamer",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_terminator_w4_o2": {
+      "unit": "unit_cha_terminator",
+      "name": "Reaper",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_terminator_w4_o3": {
+      "unit": "unit_cha_terminator",
+      "name": "Plasma Cannon",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_terminator_w4_o4": {
+      "unit": "unit_cha_terminator",
+      "name": "Volkite Charger",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_terminator_khorne_w1_o1": {
+      "unit": "unit_cha_terminator_khorne",
+      "name": "Volkite",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_terminator_khorne_w2_o1": {
+      "unit": "unit_cha_terminator_khorne",
+      "name": "Volkite",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_marine_bike_w1_o1": {
+      "unit": "unit_cha_marine_bike",
+      "name": "Flamer",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.1801
+    },
+    "upg_cha_marine_bike_w1_o2": {
+      "unit": "unit_cha_marine_bike",
+      "name": "Plasma Gun",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_dae_pink_horror_w1_o1": {
+      "unit": "unit_dae_pink_horror",
+      "name": "Fire Tzeentch Bolt",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2024
+    },
+    "upg_dae_pink_horror_w2_o1": {
+      "unit": "unit_dae_pink_horror",
+      "name": "Fire Tzeentch Bolt",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2024
+    },
+    "upg_dae_pink_horror_w3_o1": {
+      "unit": "unit_dae_pink_horror",
+      "name": "Fire Tzeentch Bolt",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2024
+    },
+    "upg_dae_pink_horror_w4_o1": {
+      "unit": "unit_dae_pink_horror",
+      "name": "Fire Tzeentch Bolt",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2024
+    },
+    "upg_dae_pink_horror_w5_o1": {
+      "unit": "unit_dae_pink_horror",
+      "name": "Fire Tzeentch Bolt",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2024
+    },
+    "upg_dae_pink_horror_w6_o1": {
+      "unit": "unit_dae_pink_horror",
+      "name": "Fire Tzeentch Bolt",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2024
+    },
+    "upg_dae_pink_horror_minions_w1_o1": {
+      "unit": "unit_dae_pink_horror_minions",
+      "name": "Fire Tzeentch Bolt",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2024
+    },
+    "upg_dae_pink_horror_minions_w2_o1": {
+      "unit": "unit_dae_pink_horror_minions",
+      "name": "Fire Tzeentch Bolt",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2024
+    },
+    "upg_dae_pink_horror_minions_w3_o1": {
+      "unit": "unit_dae_pink_horror_minions",
+      "name": "Fire Tzeentch Bolt",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2024
+    },
+    "upg_dae_pink_horror_minions_w4_o1": {
+      "unit": "unit_dae_pink_horror_minions",
+      "name": "Fire Tzeentch Bolt",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2024
+    },
+    "upg_dae_pink_horror_minions_w5_o1": {
+      "unit": "unit_dae_pink_horror_minions",
+      "name": "Fire Tzeentch Bolt",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2024
+    },
+    "upg_dae_pink_horror_minions_w6_o1": {
+      "unit": "unit_dae_pink_horror_minions",
+      "name": "Fire Tzeentch Bolt",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2024
+    },
+    "upg_dae_pink_horror_minions_w7_o1": {
+      "unit": "unit_dae_pink_horror_minions",
+      "name": "Fire Tzeentch Bolt",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2024
+    },
+    "upg_dae_pink_horror_minions_w8_o1": {
+      "unit": "unit_dae_pink_horror_minions",
+      "name": "Fire Tzeentch Bolt",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.2024
+    },
+    "upg_dae_plague_bearers_w1_o1": {
+      "unit": "unit_dae_plague_bearers",
+      "name": "Sword Noxius Touch",
+      "route": "factor",
+      "stock": "",
+      "kind": "melee",
+      "factor": 1.3017
+    },
+    "upg_dae_plague_bearers_w2_o1": {
+      "unit": "unit_dae_plague_bearers",
+      "name": "Sword Noxius Touch",
+      "route": "factor",
+      "stock": "",
+      "kind": "melee",
+      "factor": 1.3017
+    },
+    "upg_dae_plague_bearers_w3_o1": {
+      "unit": "unit_dae_plague_bearers",
+      "name": "Sword Noxius Touch",
+      "route": "factor",
+      "stock": "",
+      "kind": "melee",
+      "factor": 1.3017
+    },
+    "upg_dae_plague_bearers_w4_o1": {
+      "unit": "unit_dae_plague_bearers",
+      "name": "Sword Noxius Touch",
+      "route": "factor",
+      "stock": "",
+      "kind": "melee",
+      "factor": 1.3017
+    },
+    "upg_cha_defiler_w1_o1": {
+      "unit": "unit_cha_defiler",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_defiler_w1_o2": {
+      "unit": "unit_cha_defiler",
+      "name": "Lascannon Twin",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0702
+    },
+    "upg_cha_defiler_w1_o3": {
+      "unit": "unit_cha_defiler",
+      "name": "Battlecannon Desecration",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_defiler_w2_o1": {
+      "unit": "unit_cha_defiler",
+      "name": "Missile Launcher",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_defiler_w2_o2": {
+      "unit": "unit_cha_defiler",
+      "name": "Lascannon Twin",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0702
+    },
+    "upg_cha_defiler_w2_o3": {
+      "unit": "unit_cha_defiler",
+      "name": "Battlecannon Desecration",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_dreadnought_w1_o1": {
+      "unit": "unit_cha_dreadnought",
+      "name": "Heavy Bolter",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.5
+    },
+    "upg_cha_dreadnought_w1_o2": {
+      "unit": "unit_cha_dreadnought",
+      "name": "Multi Melta",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    },
+    "upg_cha_dreadnought_w1_o3": {
+      "unit": "unit_cha_dreadnought",
+      "name": "Autocannon Twin",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.3406
+    },
+    "upg_cha_dreadnought_w1_o4": {
+      "unit": "unit_cha_dreadnought",
+      "name": "Lascannon Twin",
+      "route": "factor",
+      "stock": "",
+      "kind": "ranged",
+      "factor": 1.0
+    }
+  }
+}

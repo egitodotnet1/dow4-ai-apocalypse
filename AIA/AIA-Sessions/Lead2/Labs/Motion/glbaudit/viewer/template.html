@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src '@@SCRIPT_HASH@@'; style-src '@@STYLE_HASH@@'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@@TITLE@@</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<svg id="icons" width="0" height="0" aria-hidden="true"></svg>
+<header>
+  <div id="overall" title="Overall verdict of the audit"></div>
+  <div id="heading"><h1 id="title">Motion audit</h1><p id="subtitle"></p></div>
+  <div id="counts" role="group" aria-label="Number of results by verdict"></div>
+  <button id="coverage-open" type="button"></button>
+  <button id="compare-open" type="button" hidden></button>
+  <span class="space"></span>
+  <button id="theme" type="button" title="Light, dark, or as the system"></button>
+  <button id="help-open" type="button">Help and keys <kbd>?</kbd></button>
+</header>
+<details id="notice"></details>
+<main>
+  <section id="parts" aria-labelledby="parts-title">
+    <h2 id="parts-title">Parts <span id="part-count" class="hint"></span></h2>
+    <input id="part-search" type="search" placeholder="Search name or role" aria-label="Search parts by name or role">
+    <label class="toggle"><input id="part-problems" type="checkbox">Only parts with problems</label>
+    <div class="columns hint" aria-hidden="true"><span>Name and role</span><span title="Number of problems, worst result in this clip, worst result over all clips">problems, clip, all</span></div>
+    <div id="part-list" class="list" role="listbox" aria-multiselectable="true" aria-label="Parts" tabindex="0"></div>
+    <p id="part-none" class="hint" hidden>No part matches.</p>
+  </section>
+  <section id="work" aria-label="Views, time and graphs">
+    <div id="stage-bar">
+      <p id="schematic"><strong>Schematic, not a rendering.</strong> Lines, dots and bones; it does not show what a player sees.</p>
+      <div id="stage-tools" class="line"></div>
+      <p id="stage-note" class="warning" hidden></p>
+    </div>
+    <div id="views"></div>
+    <div id="transport" class="line"></div>
+    <div id="timeline" role="slider" tabindex="0" aria-label="Time in the clip" aria-valuemin="0"></div>
+    <p id="time-line"><output id="time"></output> <span id="timeline-note" class="hint"></span></p>
+    <div id="grip" role="separator" aria-orientation="horizontal" aria-label="Height of the graphs" tabindex="0" title="Drag to change the height of the graphs"></div>
+    <div id="tabs" role="tablist" aria-label="Graphs and tables"></div>
+    <div id="dock" role="tabpanel" tabindex="0"></div>
+  </section>
+  <section id="findings" aria-labelledby="findings-title">
+    <h2 id="findings-title">Findings <span id="finding-count" class="hint"></span></h2>
+    <div id="finding-filters"></div>
+    <div id="finding-list" class="list" role="listbox" aria-label="Findings" tabindex="0"></div>
+    <p id="finding-none" class="hint" hidden></p>
+    <div id="finding-detail" tabindex="0" role="region" aria-label="Details of the finding"></div>
+  </section>
+</main>
+<dialog id="help" aria-labelledby="help-title"></dialog>
+<div id="tip" role="tooltip" hidden></div>
+<div id="live" aria-live="polite"></div>
+<noscript><p>This page needs JavaScript. It runs offline and loads nothing. The same findings are in report.md and report.json.</p></noscript>
+<script type="application/json" id="data">@@DATA@@</script>
+@@BLOCKS@@<script>@@SCRIPT@@</script>
+</body>
+</html>

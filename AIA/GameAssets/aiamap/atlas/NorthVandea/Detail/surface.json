@@ -1,0 +1,171 @@
+{
+  "status": "North Vandea optional isolated HDRP/Lit material",
+  "entry": "AIA_NorthVandea_mp_4p_01",
+  "field_metres": 3765.1171052299596,
+  "tile_metres": 16.0,
+  "tile_repeats": 235.31981907687248,
+  "texels_per_m": 128.0,
+  "base_texels_per_m": 2.175762339137035,
+  "scale": {
+    "albedo": 0.69,
+    "normal": 0.89,
+    "smoothness": 0.4
+  },
+  "reference": {
+    "layout": "Highlands Prism Site",
+    "observed": {
+      "16 x 16 m / 2048 x 2048 px": 14
+    },
+    "inventory_sha256": "5e2cd1a0323018f46fffaf52bf828d9613003427c42240fe3fdf591b1197ea4f"
+  },
+  "native_sha256": "92d876ef15b791991973b6128da106e1cda6b2cedcb82dec85d46a21565be251",
+  "layout": "Linear RGBA32. First texel at southwest. UV0, repeating detail, clamped mask. Full mips to 1 px.",
+  "detail": {
+    "file": "Wind-snow.rgba",
+    "size": 2048,
+    "bytes": 22369620,
+    "labels": [
+      "desaturated albedo",
+      "normal Y",
+      "smoothness",
+      "normal X"
+    ],
+    "sha256": "3f1153ff568ffb3fd75af8aeed8c4db1b4220786b4d51742a5dc3c27f85e9718",
+    "mean": [
+      131.3399,
+      127.5001,
+      130.0165,
+      127.5009
+    ],
+    "stdev": [
+      34.2176,
+      30.9517,
+      39.2402,
+      29.7407
+    ],
+    "source": "2d5eb9d12ced6ab5a2f9daff5213277e5623fee3a8040386e7c3d81f6358a9b7",
+    "weights": [
+      {
+        "size": 2048,
+        "weight": 1.0,
+        "spread": [
+          34.218,
+          34.218
+        ]
+      },
+      {
+        "size": 1024,
+        "weight": 1.0,
+        "spread": [
+          29.31,
+          29.31
+        ]
+      },
+      {
+        "size": 512,
+        "weight": 0.97,
+        "spread": [
+          27.415,
+          26.597
+        ]
+      },
+      {
+        "size": 256,
+        "weight": 0.84,
+        "spread": [
+          25.423,
+          21.356
+        ]
+      },
+      {
+        "size": 128,
+        "weight": 0.52,
+        "spread": [
+          21.587,
+          11.229
+        ]
+      },
+      {
+        "size": 64,
+        "weight": 0.235,
+        "spread": [
+          15.886,
+          3.733
+        ]
+      },
+      {
+        "size": 32,
+        "weight": 0.079,
+        "spread": [
+          10.389,
+          0.867
+        ]
+      },
+      {
+        "size": 16,
+        "weight": 0.017,
+        "spread": [
+          5.357,
+          0.393
+        ]
+      },
+      {
+        "size": 8,
+        "weight": 0.0,
+        "spread": [
+          2.662,
+          0.0
+        ]
+      },
+      {
+        "size": 4,
+        "weight": 0.0,
+        "spread": [
+          1.317,
+          0.0
+        ]
+      },
+      {
+        "size": 2,
+        "weight": 0.0,
+        "spread": [
+          0.433,
+          0.0
+        ]
+      },
+      {
+        "size": 1,
+        "weight": 0.0,
+        "spread": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "mask": {
+    "file": "Surface.rgba",
+    "size": 1024,
+    "bytes": 5592404,
+    "labels": [
+      "metallic",
+      "ambient occlusion",
+      "detail weight",
+      "smoothness"
+    ],
+    "sha256": "d4adae73e5f192ba53ab47b2a3abecd81264138a6cf8862a6fe3bbfdac897c53",
+    "mean": [
+      0.0,
+      251.4708,
+      151.0436,
+      46.0994
+    ],
+    "stdev": [
+      0.0,
+      5.949,
+      62.9744,
+      11.8118
+    ]
+  },
+  "gpu_bytes_with_mips": 27962024
+}

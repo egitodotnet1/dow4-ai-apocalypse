@@ -1,0 +1,3223 @@
+{
+  "abilities": [
+    {
+      "ua": "chaos_personalteleporters (squad teleport)",
+      "topic": "res_cha_personalteleporters",
+      "stock": "abi_nec_wraith_teleportjump",
+      "type": 2,
+      "holders": [
+        "unit_cha_terminator",
+        "unit_cha_terminator_khorne",
+        "unit_cha_obliterator",
+        "unit_cha_mutilator"
+      ],
+      "requires": []
+    },
+    {
+      "ua": "daemon_fury squad jump (gift4)",
+      "topic": "res_dae_research_gift4",
+      "stock": "abi_spm_asintercessor_rocketjump",
+      "type": 2,
+      "holders": [
+        "unit_dae_fury"
+      ],
+      "requires": []
+    },
+    {
+      "ua": "chaos_daemon_prince squad jump (Apocalypse)",
+      "topic": "res_cha_apocalypse_research",
+      "stock": "abi_spm_asintercessor_rocketjump",
+      "type": 2,
+      "holders": [
+        "unit_cha_daemon_prince"
+      ],
+      "requires": []
+    },
+    {
+      "ua": "daemon_lord squad jump (Wings of Daemonhood)",
+      "topic": "res_dae_wargear10",
+      "stock": "abi_spm_asintercessor_rocketjump",
+      "type": 2,
+      "holders": [
+        "unit_dae_lord",
+        "unit_dae_lord_khorne",
+        "unit_dae_lord_nurgle",
+        "unit_dae_lord_slaanesh",
+        "unit_dae_lord_tzeentch"
+      ],
+      "requires": []
+    }
+  ],
+  "spells": [
+    {
+      "unit": "unit_cha_possess_bloodthirster",
+      "name": "Daemonic Possession: Bloodthirster",
+      "at": "bdg_cha_hq_s1",
+      "kind": "transform",
+      "from": [
+        "unit_cha_lord_khorne"
+      ],
+      "to": "unit_cha_bloodthirster",
+      "cap": 1,
+      "requires": "chaos_gd_research",
+      "R": 6.25,
+      "P": 0,
+      "t": 8,
+      "squads": [],
+      "near": []
+    },
+    {
+      "unit": "unit_cha_possess_guo",
+      "name": "Daemonic Possession: Great Unclean One",
+      "at": "bdg_cha_hq_s1",
+      "kind": "transform",
+      "from": [
+        "unit_cha_lord_nurgle"
+      ],
+      "to": "unit_cha_guo",
+      "cap": 1,
+      "requires": "chaos_gd_research",
+      "R": 6.25,
+      "P": 0,
+      "t": 8,
+      "squads": [],
+      "near": []
+    },
+    {
+      "unit": "unit_cha_possess_keeper",
+      "name": "Daemonic Possession: Keeper of Secrets",
+      "at": "bdg_cha_hq_s1",
+      "kind": "transform",
+      "from": [
+        "unit_cha_lord_slaanesh"
+      ],
+      "to": "unit_cha_keeper_of_secrets",
+      "cap": 1,
+      "requires": "chaos_gd_research",
+      "R": 6.25,
+      "P": 0,
+      "t": 8,
+      "squads": [],
+      "near": []
+    },
+    {
+      "unit": "unit_cha_ascend_daemon_prince",
+      "name": "Daemonic Ascension",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "kind": "transform",
+      "from": [
+        "unit_cha_sorcerer"
+      ],
+      "to": "unit_cha_daemon_prince",
+      "cap": 1,
+      "requires": "chaos_daemon_prince_research",
+      "R": 6.25,
+      "P": 0,
+      "t": 8,
+      "squads": [],
+      "near": []
+    },
+    {
+      "unit": "unit_dae_great_transformation",
+      "name": "Great Transformation",
+      "at": "bdg_dae_hq_s1",
+      "kind": "transform",
+      "from": [
+        "unit_dae_lord",
+        "unit_dae_lord_khorne",
+        "unit_dae_lord_nurgle",
+        "unit_dae_lord_slaanesh",
+        "unit_dae_lord_tzeentch"
+      ],
+      "to_by_from": {
+        "unit_dae_lord": "unit_dae_daemon_prince",
+        "unit_dae_lord_khorne": "unit_dae_daemon_prince_khorne",
+        "unit_dae_lord_nurgle": "unit_dae_daemon_prince_nurgle",
+        "unit_dae_lord_slaanesh": "unit_dae_daemon_prince_slaanesh",
+        "unit_dae_lord_tzeentch": "unit_dae_daemon_prince_tzeentch"
+      },
+      "cap": 0,
+      "requires": "daemons_transform_research",
+      "R": 6.25,
+      "P": 0,
+      "t": 7,
+      "squads": [],
+      "near": []
+    },
+    {
+      "unit": "unit_cha_catastrophic_power",
+      "name": "Catastrophic Power",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "kind": "summon",
+      "near": [
+        "unit_cha_sorcerer"
+      ],
+      "squads": [
+        "unit_cha_horror",
+        "unit_cha_plague_bearers",
+        "unit_cha_daemonettes",
+        "unit_cha_screamers",
+        "unit_cha_bloodletters"
+      ],
+      "requires": "chaos_commander_level4_research",
+      "R": 75,
+      "P": 75,
+      "t": 10,
+      "from": []
+    },
+    {
+      "unit": "unit_cha_catastrophic_power_prince",
+      "name": "Catastrophic Power (Daemon Prince)",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "kind": "summon",
+      "near": [
+        "unit_cha_daemon_prince"
+      ],
+      "squads": [
+        "unit_cha_horror",
+        "unit_cha_plague_bearers",
+        "unit_cha_daemonettes",
+        "unit_cha_screamers",
+        "unit_cha_bloodletters"
+      ],
+      "requires": "chaos_commander_level4_research",
+      "R": 75,
+      "P": 75,
+      "t": 10,
+      "from": []
+    },
+    {
+      "unit": "unit_cha_summon_gate",
+      "name": "Summon Gate",
+      "at": "bdg_cha_hq_s1",
+      "kind": "stages",
+      "aim": "caster",
+      "near": [
+        "unit_cha_sorcerer",
+        "unit_cha_daemon_prince"
+      ],
+      "minvet": 7,
+      "range": 30,
+      "recharge": 500,
+      "stages": [
+        {
+          "name": "chaos_summon_gate",
+          "only": "",
+          "delay": 1.4,
+          "dur": 3.0,
+          "refresh": 3.0,
+          "radius": 40.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_summon_gate2",
+          "only": "",
+          "delay": 3.4,
+          "dur": 0.0,
+          "refresh": 1.0,
+          "radius": 10.0,
+          "dmg": [
+            100000.0,
+            100000.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_warpgate.rgd",
+          "mods": [],
+          "spawn_sid": "bdg_cha_warpgate_s1"
+        }
+      ],
+      "requires": "chaos_commander_level7_research",
+      "R": 392.5,
+      "P": 85,
+      "t": 6,
+      "from": [],
+      "squads": []
+    },
+    {
+      "unit": "unit_dae_rift_summon",
+      "name": "Summon Infernal Rift Portal",
+      "at": "bdg_dae_hq_s1",
+      "kind": "portal",
+      "to": "unit_dae_rift_portal",
+      "rally": true,
+      "range": 150,
+      "recharge": 10,
+      "decay": 3.2,
+      "requires": "daemons_research_gift9",
+      "R": 52.5,
+      "P": 11.25,
+      "t": 2,
+      "from": [],
+      "squads": [],
+      "near": []
+    },
+    {
+      "unit": "unit_dae_rift_lord",
+      "name": "Infernal Rift Portal (Daemon Lord)",
+      "at": "bdg_dae_hq_s1",
+      "kind": "portal",
+      "to": "unit_dae_rift_portal",
+      "near": [
+        "unit_dae_lord",
+        "unit_dae_daemon_prince",
+        "unit_dae_daemon_prince_khorne",
+        "unit_dae_daemon_prince_nurgle",
+        "unit_dae_daemon_prince_slaanesh",
+        "unit_dae_daemon_prince_tzeentch",
+        "unit_dae_lord_khorne",
+        "unit_dae_lord_nurgle",
+        "unit_dae_lord_slaanesh",
+        "unit_dae_lord_tzeentch"
+      ],
+      "range": 10,
+      "recharge": 90,
+      "decay": 3.2,
+      "requires": "daemons_research_gift9",
+      "R": 12.5,
+      "P": 2.5,
+      "t": 2,
+      "from": [],
+      "squads": []
+    },
+    {
+      "unit": "unit_dae_rift_hellspawn",
+      "name": "Infernal Rift Portal (Hell Spawn)",
+      "at": "bdg_dae_hq_s1",
+      "kind": "portal",
+      "to": "unit_dae_rift_portal",
+      "near": [
+        "unit_dae_hell_spawn"
+      ],
+      "range": 18,
+      "recharge": 90,
+      "decay": 3.2,
+      "requires": "daemons_research_gift9",
+      "R": 12.5,
+      "P": 2.5,
+      "t": 2,
+      "from": [],
+      "squads": []
+    },
+    {
+      "unit": "unit_dae_rift_release",
+      "name": "Release from the Infernal Rift",
+      "at": "bdg_dae_hq_s1",
+      "kind": "rift_release",
+      "requires": "daemons_research_gift9",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "from": [],
+      "squads": [],
+      "near": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_doombolt",
+      "name": "Doombolt",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "near": [
+        "unit_cha_sorcerer"
+      ],
+      "range": 35,
+      "radius": 10,
+      "dmg": [
+        200,
+        200
+      ],
+      "delays": [
+        1.8,
+        1.9,
+        2.1,
+        2.5,
+        2.7,
+        2.9
+      ],
+      "filter": "enemy",
+      "minvet": 3,
+      "recharge": 120,
+      "requires": "chaos_commander_level3_research",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_doombolt_prince",
+      "name": "Doombolt (Daemon Prince)",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "near": [
+        "unit_cha_daemon_prince"
+      ],
+      "range": 40,
+      "radius": 10,
+      "dmg": [
+        600,
+        600
+      ],
+      "delays": [
+        1.8,
+        1.9,
+        2.1,
+        2.5,
+        2.7,
+        2.9
+      ],
+      "filter": "enemy",
+      "minvet": 3,
+      "recharge": 120,
+      "requires": "chaos_commander_level3_research",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_doombolt_psyker",
+      "name": "Doombolt (Psyker)",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "near": [
+        "unit_cha_psyker"
+      ],
+      "range": 35,
+      "radius": 10,
+      "dmg": [
+        150,
+        150
+      ],
+      "delays": [
+        1.8,
+        1.9,
+        2.1,
+        2.5,
+        2.7,
+        2.9
+      ],
+      "filter": "enemy",
+      "minvet": 0,
+      "recharge": 120,
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_meteors",
+      "name": "Meteors",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "near": [
+        "unit_cha_sorcerer",
+        "unit_cha_daemon_prince"
+      ],
+      "range": 45,
+      "radius": 15,
+      "dmg": [
+        375,
+        170
+      ],
+      "delays": [
+        3.8,
+        4.3,
+        4.8,
+        5.8,
+        5.8,
+        7.3
+      ],
+      "scatter": 8,
+      "filter": "all",
+      "minvet": 5,
+      "recharge": 180,
+      "requires": "chaos_commander_level5_research",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_warp_storm",
+      "name": "Warp Storm (Lord of Change)",
+      "at": "bdg_cha_greater_sacrificial_circle_s1",
+      "near": [
+        "unit_cha_lord_of_change"
+      ],
+      "range": 90,
+      "radius": 18,
+      "dmg": [
+        213,
+        121
+      ],
+      "delays": [
+        0.8,
+        4.8,
+        8.8,
+        12.8,
+        16.8
+      ],
+      "filter": "all",
+      "minvet": 0,
+      "recharge": 200,
+      "requires": "chaos_sorcerer_research_2",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_dae_warp_storm",
+      "name": "Warp Storm (Daemon Lord)",
+      "at": "bdg_dae_hq_s1",
+      "near": [
+        "unit_dae_lord",
+        "unit_dae_daemon_prince",
+        "unit_dae_daemon_prince_khorne",
+        "unit_dae_daemon_prince_nurgle",
+        "unit_dae_daemon_prince_slaanesh",
+        "unit_dae_daemon_prince_tzeentch",
+        "unit_dae_lord_khorne",
+        "unit_dae_lord_nurgle",
+        "unit_dae_lord_slaanesh",
+        "unit_dae_lord_tzeentch"
+      ],
+      "range": 90,
+      "radius": 18,
+      "dmg": [
+        213,
+        121
+      ],
+      "delays": [
+        0.8,
+        4.8,
+        8.8,
+        12.8,
+        16.8
+      ],
+      "filter": "all",
+      "minvet": 8,
+      "recharge": 200,
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_dae_warp_storm_spawn",
+      "name": "Warp Storm (Warp Spawn)",
+      "at": "bdg_dae_daemon_pit_s1",
+      "near": [
+        "unit_dae_warp_spawn"
+      ],
+      "range": 35,
+      "radius": 18,
+      "dmg": [
+        213,
+        121
+      ],
+      "delays": [
+        0.8,
+        4.8,
+        8.8,
+        12.8,
+        16.8
+      ],
+      "filter": "all",
+      "minvet": 0,
+      "recharge": 200,
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "eye",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_eye_of_warp",
+      "name": "Eye of the Warp",
+      "at": "bdg_cha_hq_s1",
+      "range": 2000,
+      "radius": 15,
+      "duration": 20,
+      "recharge": 40,
+      "from": [],
+      "squads": [],
+      "near": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_dae_wall_of_fire",
+      "name": "Wall of Fire",
+      "at": "bdg_dae_maledictum_s1",
+      "near": [
+        "unit_dae_hell_spawn"
+      ],
+      "self": true,
+      "range": 10,
+      "radius": 50,
+      "dmg": [
+        550,
+        300
+      ],
+      "delays": [
+        0.9
+      ],
+      "filter": "enemy",
+      "minvet": 0,
+      "recharge": 60,
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_dae_wall_of_fire_lord",
+      "name": "Wall of Fire (Daemon Lord)",
+      "at": "bdg_dae_hq_s1",
+      "near": [
+        "unit_dae_lord",
+        "unit_dae_lord_khorne",
+        "unit_dae_lord_nurgle",
+        "unit_dae_lord_slaanesh",
+        "unit_dae_lord_tzeentch"
+      ],
+      "self": true,
+      "range": 10,
+      "radius": 50,
+      "dmg": [
+        350,
+        200
+      ],
+      "delays": [
+        1.5
+      ],
+      "filter": "enemy",
+      "minvet": 0,
+      "recharge": 90,
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_dae_wall_of_fire_prince",
+      "name": "Wall of Fire (Daemon Prince)",
+      "at": "bdg_dae_hq_s1",
+      "near": [
+        "unit_dae_daemon_prince"
+      ],
+      "self": true,
+      "range": 10,
+      "radius": 50,
+      "dmg": [
+        550,
+        300
+      ],
+      "delays": [
+        3.0
+      ],
+      "filter": "enemy",
+      "minvet": 0,
+      "recharge": 120,
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_dae_wall_of_fire_tzeentch",
+      "name": "Wall of Fire (Prince of Tzeentch)",
+      "at": "bdg_dae_daemon_pit_s1",
+      "near": [
+        "unit_dae_daemon_prince_tzeentch"
+      ],
+      "self": true,
+      "range": 10,
+      "radius": 50,
+      "dmg": [
+        1350,
+        750
+      ],
+      "delays": [
+        3.0
+      ],
+      "filter": "enemy",
+      "minvet": 0,
+      "recharge": 120,
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_dae_hellmouth",
+      "name": "Hellmouth",
+      "at": "bdg_dae_hq_s1",
+      "near": [
+        "unit_dae_daemon_prince"
+      ],
+      "range": 35,
+      "radius": 10,
+      "radii": [
+        10,
+        6,
+        6,
+        6
+      ],
+      "dmg": [
+        680,
+        475
+      ],
+      "delays": [
+        2.0,
+        2.5,
+        2.7,
+        2.9
+      ],
+      "filter": "enemy",
+      "minvet": 0,
+      "recharge": 80,
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_dae_doom",
+      "name": "Doom",
+      "at": "bdg_dae_hq_s1",
+      "near": [
+        "unit_dae_daemon_prince"
+      ],
+      "self": true,
+      "range": 0,
+      "radius": 12,
+      "dmg": [
+        1080,
+        820
+      ],
+      "delays": [
+        1.2
+      ],
+      "filter": "enemy",
+      "minvet": 0,
+      "recharge": 200,
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 261.25,
+      "P": 57.5,
+      "t": 2,
+      "unit": "unit_dae_doom_blast",
+      "name": "Doom Blast",
+      "at": "bdg_dae_maledictum_s1",
+      "near": [
+        "unit_dae_hell_spawn"
+      ],
+      "range": 200,
+      "radius": 9,
+      "dmg": [
+        1400,
+        800
+      ],
+      "delays": [
+        0.3
+      ],
+      "filter": "all",
+      "backfire": 600,
+      "minvet": 0,
+      "recharge": 20,
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "stages",
+      "R": 15690,
+      "P": 1710,
+      "t": 2,
+      "unit": "unit_cha_world_end",
+      "name": "Warp Storm of World End",
+      "at": "bdg_cha_hq_super_s1",
+      "stages": [
+        {
+          "name": "chaos_warp_storm_super_world_end",
+          "only": "",
+          "delay": 13.0,
+          "dur": 180.0,
+          "refresh": 10.0,
+          "radius": 8.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "eldar_storm_sight",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end_damage",
+          "only": "",
+          "delay": 13.0,
+          "dur": 90.0,
+          "refresh": 3.0,
+          "radius": 450.0,
+          "dmg": [
+            10030.0,
+            7655.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end1_spawnpillar",
+          "only": "",
+          "delay": 13.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end2_spawnpillar",
+          "only": "",
+          "delay": 15.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end3_spawnpillar",
+          "only": "",
+          "delay": 17.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end4_spawnpillar",
+          "only": "",
+          "delay": 19.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end5_spawnpillar",
+          "only": "",
+          "delay": 21.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end6_spawnpillar",
+          "only": "",
+          "delay": 23.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end7_spawnpillar",
+          "only": "",
+          "delay": 24.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end8_spawnpillar",
+          "only": "",
+          "delay": 25.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end9_spawnpillar",
+          "only": "",
+          "delay": 26.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end10_spawnpillar",
+          "only": "",
+          "delay": 28.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end11_spawnpillar",
+          "only": "",
+          "delay": 28.4,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end12_spawnpillar",
+          "only": "",
+          "delay": 28.6,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end13_spawnpillar",
+          "only": "",
+          "delay": 29.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end14_spawnpillar",
+          "only": "",
+          "delay": 29.3,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end15_spawnpillar",
+          "only": "",
+          "delay": 29.4,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end16_spawnpillar",
+          "only": "",
+          "delay": 29.4,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end17_spawnpillar",
+          "only": "",
+          "delay": 29.4,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end18_spawnpillar",
+          "only": "",
+          "delay": 29.6,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end19_spawnpillar",
+          "only": "",
+          "delay": 29.6,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end20_spawnpillar",
+          "only": "",
+          "delay": 29.6,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end21_spawnpillar",
+          "only": "",
+          "delay": 29.6,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end22_spawnpillar",
+          "only": "",
+          "delay": 29.8,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end23_spawnpillar",
+          "only": "",
+          "delay": 29.8,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end24_spawnpillar",
+          "only": "",
+          "delay": 29.8,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end25_spawnpillar",
+          "only": "",
+          "delay": 30.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end26_spawnpillar",
+          "only": "",
+          "delay": 30.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end27_spawnpillar",
+          "only": "",
+          "delay": 30.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end28_spawnpillar",
+          "only": "",
+          "delay": 30.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end29_spawnpillar",
+          "only": "",
+          "delay": 30.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super_world_end30_spawnpillar",
+          "only": "",
+          "delay": 30.0,
+          "dur": 3.0,
+          "refresh": 500.0,
+          "radius": 30.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "chaos_catastrophic_power_end",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super1_turn",
+          "only": "",
+          "delay": 0.2,
+          "dur": 10.0,
+          "refresh": 30.0,
+          "radius": 90.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "enemy",
+          "spawn": "",
+          "mods": [
+            "enable_attack_allies",
+            "lose_control"
+          ],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super2_blast",
+          "only": "",
+          "delay": 3.03,
+          "dur": 1.0,
+          "refresh": 4.0,
+          "radius": 13.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super3_whisper",
+          "only": "",
+          "delay": 3.03,
+          "dur": 11.0,
+          "refresh": 12.0,
+          "radius": 6.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super3_whisper_dmg",
+          "only": "",
+          "delay": 3.03,
+          "dur": 11.0,
+          "refresh": 1.0,
+          "radius": 6.0,
+          "dmg": [
+            777.0,
+            477.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super4_explode",
+          "only": "",
+          "delay": 12.031,
+          "dur": 1.0,
+          "refresh": 60.0,
+          "radius": 35.0,
+          "dmg": [
+            400.0,
+            200.0
+          ],
+          "filter": "all",
+          "spawn": "all_apoc_sight_180",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super4_explode2",
+          "only": "",
+          "delay": 12.03,
+          "dur": 1.0,
+          "refresh": 60.0,
+          "radius": 70.0,
+          "dmg": [
+            200.0,
+            100.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super5_storm",
+          "only": "",
+          "delay": 12.03,
+          "dur": 60.0,
+          "refresh": 6.0,
+          "radius": 90.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "own",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super6_strike1",
+          "only": "",
+          "delay": 12.05,
+          "dur": 50.0,
+          "refresh": 7.0,
+          "radius": 60.0,
+          "dmg": [
+            270.0,
+            150.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super6_strike2",
+          "only": "",
+          "delay": 12.05,
+          "dur": 50.0,
+          "refresh": 9.0,
+          "radius": 60.0,
+          "dmg": [
+            193.0,
+            121.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super7_errupt",
+          "only": "",
+          "delay": 14.03,
+          "dur": 5.0,
+          "refresh": 5.0,
+          "radius": 50.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "own",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super7_errupt_dmg",
+          "only": "",
+          "delay": 14.03,
+          "dur": 5.0,
+          "refresh": 0.35,
+          "radius": 50.0,
+          "dmg": [
+            690.0,
+            570.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "nuke_end",
+          "only": "",
+          "delay": 1.0,
+          "dur": 0.0,
+          "refresh": 1.0,
+          "radius": 2000.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "own",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "nuke_livingmetal",
+          "only": "",
+          "delay": 5.0,
+          "dur": 60.0,
+          "refresh": 1.0,
+          "radius": 100.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [
+            "health_maximum_modifier",
+            "health_regeneration_modifier"
+          ],
+          "spawn_sid": ""
+        }
+      ],
+      "pillar": "bdg_cha_warp_pillar_s1",
+      "recharge": 900,
+      "requires": "chaos_apocalypse_research",
+      "from": [],
+      "squads": [],
+      "near": []
+    },
+    {
+      "kind": "stages",
+      "R": 1830,
+      "P": 200,
+      "t": 2,
+      "unit": "unit_dae_superweapon_storm",
+      "name": "Superweapon: Warp Storm",
+      "at": "bdg_dae_maledictum_s1",
+      "stages": [
+        {
+          "name": "daemons_warp_storm",
+          "only": "",
+          "delay": 0.0,
+          "dur": 0.0,
+          "refresh": 500.0,
+          "radius": 8.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "eldar_storm_sight",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super1_turn",
+          "only": "",
+          "delay": 0.2,
+          "dur": 10.0,
+          "refresh": 30.0,
+          "radius": 90.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "enemy",
+          "spawn": "",
+          "mods": [
+            "enable_attack_allies",
+            "lose_control"
+          ],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super2_blast",
+          "only": "",
+          "delay": 3.03,
+          "dur": 1.0,
+          "refresh": 4.0,
+          "radius": 13.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super3_whisper",
+          "only": "",
+          "delay": 3.03,
+          "dur": 11.0,
+          "refresh": 12.0,
+          "radius": 6.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super3_whisper_dmg",
+          "only": "",
+          "delay": 3.03,
+          "dur": 11.0,
+          "refresh": 1.0,
+          "radius": 6.0,
+          "dmg": [
+            777.0,
+            477.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super4_explode",
+          "only": "",
+          "delay": 12.031,
+          "dur": 1.0,
+          "refresh": 60.0,
+          "radius": 35.0,
+          "dmg": [
+            400.0,
+            200.0
+          ],
+          "filter": "all",
+          "spawn": "all_apoc_sight_180",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super4_explode2",
+          "only": "",
+          "delay": 12.03,
+          "dur": 1.0,
+          "refresh": 60.0,
+          "radius": 70.0,
+          "dmg": [
+            200.0,
+            100.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super5_storm",
+          "only": "",
+          "delay": 12.03,
+          "dur": 60.0,
+          "refresh": 6.0,
+          "radius": 90.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "own",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super6_strike1",
+          "only": "",
+          "delay": 12.05,
+          "dur": 50.0,
+          "refresh": 7.0,
+          "radius": 60.0,
+          "dmg": [
+            270.0,
+            150.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super6_strike2",
+          "only": "",
+          "delay": 12.05,
+          "dur": 50.0,
+          "refresh": 9.0,
+          "radius": 60.0,
+          "dmg": [
+            193.0,
+            121.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super7_errupt",
+          "only": "",
+          "delay": 14.03,
+          "dur": 5.0,
+          "refresh": 5.0,
+          "radius": 50.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "own",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super7_errupt_dmg",
+          "only": "",
+          "delay": 14.03,
+          "dur": 5.0,
+          "refresh": 0.35,
+          "radius": 50.0,
+          "dmg": [
+            690.0,
+            570.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "nuke_end",
+          "only": "",
+          "delay": 1.0,
+          "dur": 0.0,
+          "refresh": 1.0,
+          "radius": 2000.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "own",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "nuke_livingmetal",
+          "only": "",
+          "delay": 5.0,
+          "dur": 60.0,
+          "refresh": 1.0,
+          "radius": 100.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [
+            "health_maximum_modifier",
+            "health_regeneration_modifier"
+          ],
+          "spawn_sid": ""
+        }
+      ],
+      "recharge": 600,
+      "from": [],
+      "squads": [],
+      "near": []
+    },
+    {
+      "kind": "stages",
+      "R": 1830,
+      "P": 200,
+      "t": 2,
+      "unit": "unit_cha_superweapon_storm",
+      "name": "Superweapon: Warp Storm",
+      "at": "bdg_cha_hq_super_s1",
+      "stages": [
+        {
+          "name": "chaos_nuke",
+          "only": "",
+          "delay": 0.0,
+          "dur": 0.0,
+          "refresh": 500.0,
+          "radius": 8.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "eldar_storm_sight",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super1_turn",
+          "only": "",
+          "delay": 0.2,
+          "dur": 10.0,
+          "refresh": 30.0,
+          "radius": 90.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "enemy",
+          "spawn": "",
+          "mods": [
+            "enable_attack_allies",
+            "lose_control"
+          ],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super2_blast",
+          "only": "",
+          "delay": 3.03,
+          "dur": 1.0,
+          "refresh": 4.0,
+          "radius": 13.0,
+          "dmg": [
+            3500.0,
+            2500.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super3_whisper",
+          "only": "",
+          "delay": 3.03,
+          "dur": 11.0,
+          "refresh": 12.0,
+          "radius": 6.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super3_whisper_dmg",
+          "only": "",
+          "delay": 3.03,
+          "dur": 11.0,
+          "refresh": 1.0,
+          "radius": 6.0,
+          "dmg": [
+            777.0,
+            477.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super4_explode",
+          "only": "",
+          "delay": 12.031,
+          "dur": 1.0,
+          "refresh": 60.0,
+          "radius": 35.0,
+          "dmg": [
+            400.0,
+            200.0
+          ],
+          "filter": "all",
+          "spawn": "all_apoc_sight_180",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super4_explode2",
+          "only": "",
+          "delay": 12.03,
+          "dur": 1.0,
+          "refresh": 60.0,
+          "radius": 70.0,
+          "dmg": [
+            200.0,
+            100.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super5_storm",
+          "only": "",
+          "delay": 12.03,
+          "dur": 60.0,
+          "refresh": 6.0,
+          "radius": 90.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "own",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super6_strike1",
+          "only": "",
+          "delay": 12.05,
+          "dur": 50.0,
+          "refresh": 7.0,
+          "radius": 60.0,
+          "dmg": [
+            270.0,
+            150.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super6_strike2",
+          "only": "",
+          "delay": 12.05,
+          "dur": 50.0,
+          "refresh": 9.0,
+          "radius": 60.0,
+          "dmg": [
+            193.0,
+            121.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super7_errupt",
+          "only": "",
+          "delay": 14.03,
+          "dur": 5.0,
+          "refresh": 5.0,
+          "radius": 50.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "own",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "chaos_warp_storm_super7_errupt_dmg",
+          "only": "",
+          "delay": 14.03,
+          "dur": 5.0,
+          "refresh": 0.35,
+          "radius": 50.0,
+          "dmg": [
+            690.0,
+            570.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "nuke_end",
+          "only": "",
+          "delay": 1.0,
+          "dur": 0.0,
+          "refresh": 1.0,
+          "radius": 2000.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "own",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "nuke_livingmetal",
+          "only": "",
+          "delay": 5.0,
+          "dur": 60.0,
+          "refresh": 1.0,
+          "radius": 100.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [
+            "health_maximum_modifier",
+            "health_regeneration_modifier"
+          ],
+          "spawn_sid": ""
+        }
+      ],
+      "recharge": 600,
+      "from": [],
+      "squads": [],
+      "near": []
+    },
+    {
+      "kind": "stages",
+      "R": 13597.5,
+      "P": 1482.5,
+      "t": 2,
+      "unit": "unit_dae_exterminator",
+      "name": "Planetary Exterminator",
+      "at": "bdg_dae_doom_pit_s1",
+      "aim": "building",
+      "stages": [
+        {
+          "name": "daemons_planetary_exterminator",
+          "only": "",
+          "delay": 1.1,
+          "dur": 3.6,
+          "refresh": 30.0,
+          "radius": 3.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "daemons_planetary_exterminator_fx1",
+          "only": "",
+          "delay": 2.2,
+          "dur": 3.6,
+          "refresh": 30.0,
+          "radius": 3.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "daemons_planetary_exterminator_fx2",
+          "only": "",
+          "delay": 4.4,
+          "dur": 3.6,
+          "refresh": 30.0,
+          "radius": 3.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "daemons_planetary_exterminator_fx3",
+          "only": "",
+          "delay": 6.6,
+          "dur": 3.6,
+          "refresh": 30.0,
+          "radius": 3.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "daemons_planetary_exterminator_fx4",
+          "only": "",
+          "delay": 4.4,
+          "dur": 1440.0,
+          "refresh": 60.0,
+          "radius": 3.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "daemons_planetary_exterminator_explode_infantry5",
+          "only": "infantry",
+          "delay": 8.8,
+          "dur": 1440.0,
+          "refresh": 60.0,
+          "radius": 1750.0,
+          "dmg": [
+            786.0,
+            459.0
+          ],
+          "filter": "enemy",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "daemons_planetary_exterminator_explode_noninfantry6",
+          "only": "vehicle",
+          "delay": 8.8,
+          "dur": 1440.0,
+          "refresh": 60.0,
+          "radius": 1750.0,
+          "dmg": [
+            1340.0,
+            750.0
+          ],
+          "filter": "enemy",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "daemons_planetary_exterminator_fx7",
+          "only": "",
+          "delay": 8.8,
+          "dur": 1440.0,
+          "refresh": 60.0,
+          "radius": 1750.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "own",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "daemons_planetary_exterminator_radiation8",
+          "only": "",
+          "delay": 8.8,
+          "dur": 1494.0,
+          "refresh": 1.2,
+          "radius": 1750.0,
+          "dmg": [
+            7.0,
+            4.0
+          ],
+          "filter": "enemy",
+          "spawn": "",
+          "mods": [
+            "health_regeneration_modifier",
+            "morale_maximum_squad_modifier",
+            "speed_maximum_modifier"
+          ],
+          "spawn_sid": ""
+        },
+        {
+          "name": "daemons_planetary_exterminator_bonus9",
+          "only": "",
+          "delay": 8.8,
+          "dur": 1494.0,
+          "refresh": 1.2,
+          "radius": 1750.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "own",
+          "spawn": "",
+          "mods": [
+            "health_maximum_modifier",
+            "health_regeneration_modifier"
+          ],
+          "spawn_sid": ""
+        },
+        {
+          "name": "nuke_end",
+          "only": "",
+          "delay": 1.0,
+          "dur": 0.0,
+          "refresh": 1.0,
+          "radius": 2000.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "own",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        },
+        {
+          "name": "nuke_livingmetal",
+          "only": "",
+          "delay": 5.0,
+          "dur": 60.0,
+          "refresh": 1.0,
+          "radius": 100.0,
+          "dmg": [
+            0.0,
+            0.0
+          ],
+          "filter": "all",
+          "spawn": "",
+          "mods": [
+            "health_maximum_modifier",
+            "health_regeneration_modifier"
+          ],
+          "spawn_sid": ""
+        }
+      ],
+      "recharge": 1500,
+      "requires": "daemons_research_planetary_exterminator",
+      "from": [],
+      "squads": [],
+      "near": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_corruption",
+      "name": "Corruption",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "near": [
+        "unit_cha_sorcerer"
+      ],
+      "range": 45,
+      "radius": 12,
+      "dmg": [
+        45,
+        30
+      ],
+      "delays": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0
+      ],
+      "filter": "enemy",
+      "minvet": 3,
+      "recharge": 120,
+      "requires": "chaos_commander_level3_research",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_corruption_prince",
+      "name": "Corruption (Daemon Prince)",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "near": [
+        "unit_cha_daemon_prince"
+      ],
+      "range": 45,
+      "radius": 12,
+      "dmg": [
+        60,
+        45
+      ],
+      "delays": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0
+      ],
+      "filter": "enemy",
+      "minvet": 0,
+      "recharge": 120,
+      "requires": "chaos_mark_tzeentch_research",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "buff",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_worship_khorne",
+      "name": "Worship of Khorne",
+      "at": "bdg_cha_hq_s1",
+      "near": [
+        "unit_cha_cultist"
+      ],
+      "requires": [
+        "chaos_mark_khorne_research",
+        "chaos_hq_addon_1"
+      ],
+      "ua": "chaos_cultist_worship_khorne",
+      "duration": 20,
+      "recharge": 60,
+      "radius": 50,
+      "filter": "own",
+      "area": "circle",
+      "fx": [
+        {
+          "type": "weapon_damage",
+          "kind": "all",
+          "factor": 1.15
+        }
+      ],
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "buff",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_worship_slaanesh",
+      "name": "Worship of Slaanesh",
+      "at": "bdg_cha_hq_s1",
+      "near": [
+        "unit_cha_cultist"
+      ],
+      "requires": [
+        "chaos_mark_slaanesh_research",
+        "chaos_hq_addon_1"
+      ],
+      "ua": "chaos_cultist_worship_slaanesh",
+      "duration": 20,
+      "recharge": 60,
+      "radius": 125,
+      "filter": "own",
+      "area": "circle",
+      "fx": [
+        {
+          "type": "weapon_damage",
+          "kind": "all",
+          "factor": 1.1111
+        }
+      ],
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "buff",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_warp_time",
+      "name": "Warp Time (Aspiring Sorcerer)",
+      "at": "bdg_cha_temple_s1",
+      "near": [
+        "unit_cha_rubric_marine"
+      ],
+      "leader_ua": "chaos_aspiring_sorcerer",
+      "requires": [
+        "chaos_mark_tzeentch_research",
+        "chaos_hq_addon_2"
+      ],
+      "ua": "chaos_warp_time_aspiringsorcerer",
+      "duration": 15,
+      "recharge": 80,
+      "radius": 0,
+      "filter": "own",
+      "area": "squad",
+      "acc_add": 0.2,
+      "fx": [
+        {
+          "type": "weapon_damage",
+          "kind": "ranged",
+          "factor": 1.3333
+        }
+      ],
+      "leaders": [
+        "upg_cha_rubric_marine_l1_sorcerer",
+        "upg_cha_rubric_marine_l2_sorcerer"
+      ],
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "buff",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_smoke_launchers",
+      "name": "Smoke Launchers",
+      "at": "bdg_cha_machine_pit_s1",
+      "near": [
+        "unit_cha_rhino",
+        "unit_cha_vindicator"
+      ],
+      "requires": [
+        "chaos_smoke_launcher_research"
+      ],
+      "ua": "chaos_smoke_launchers",
+      "duration": 15,
+      "recharge": 90,
+      "radius": 15,
+      "filter": "all",
+      "area": "circle",
+      "fx": [
+        {
+          "type": "taken",
+          "kind": "ranged",
+          "factor": 0.5
+        }
+      ],
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "buff",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_smoke_launchers_lr",
+      "name": "Smoke Launchers (Land Raider)",
+      "at": "bdg_cha_machine_pit_s1",
+      "near": [
+        "unit_cha_landraider"
+      ],
+      "requires": [
+        "chaos_smoke_launcher_research"
+      ],
+      "ua": "chaos_smoke_launchers_land_raider",
+      "duration": 30,
+      "recharge": 90,
+      "radius": 15,
+      "filter": "all",
+      "area": "circle",
+      "fx": [
+        {
+          "type": "taken",
+          "kind": "ranged",
+          "factor": 0.5
+        },
+        {
+          "type": "weapon_damage",
+          "kind": "all",
+          "factor": 0.5
+        }
+      ],
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "buff",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_dae_plane_shift",
+      "name": "Plane Shift",
+      "at": "bdg_dae_hq_s1",
+      "near": [
+        "unit_dae_lost_soul"
+      ],
+      "requires": [
+        "daemons_research_gift13"
+      ],
+      "ua": "daemons_lost_soul_plane_shift",
+      "duration": 15,
+      "recharge": 60,
+      "radius": 0,
+      "filter": "all",
+      "area": "squad",
+      "fx": [
+        {
+          "type": "taken",
+          "kind": "all",
+          "factor": 0.0
+        }
+      ],
+      "from": [],
+      "squads": []
+    },
+    {
+      "unit": "unit_dae_spawn_furies",
+      "name": "Furies (from a Hell Spawn)",
+      "at": "bdg_dae_maledictum_s1",
+      "kind": "summon",
+      "near": [
+        "unit_dae_hell_spawn"
+      ],
+      "squads": [
+        "unit_dae_fury"
+      ],
+      "recharge": 40,
+      "requires": null,
+      "R": 39,
+      "P": 0,
+      "t": 2,
+      "from": []
+    },
+    {
+      "unit": "unit_dae_spawn_nurglings",
+      "name": "Nurglings (from a Great Unclean One)",
+      "at": "bdg_dae_daemon_pit_s1",
+      "kind": "summon",
+      "near": [
+        "unit_dae_guo"
+      ],
+      "squads": [
+        "unit_dae_nurgling"
+      ],
+      "recharge": 40,
+      "requires": null,
+      "R": 23.75,
+      "P": 0,
+      "t": 2,
+      "from": []
+    },
+    {
+      "unit": "unit_cha_spawn_hell_talon",
+      "name": "Hell Talon (from a Heldrake)",
+      "at": "bdg_cha_warpgate_s1",
+      "kind": "summon",
+      "near": [
+        "unit_cha_heldrake"
+      ],
+      "squads": [
+        "unit_cha_hell_talon"
+      ],
+      "recharge": 10,
+      "requires": null,
+      "R": 98,
+      "P": 7.75,
+      "t": 2,
+      "from": []
+    },
+    {
+      "unit": "unit_dae_spawn_angron_bloodthirster",
+      "name": "Angron's Bloodthirster",
+      "at": "bdg_dae_doom_gateway_s1",
+      "kind": "summon",
+      "near": [
+        "unit_dae_primarch_angron"
+      ],
+      "squads": [
+        "unit_dae_bloodthirster_angron"
+      ],
+      "recharge": 200,
+      "requires": null,
+      "R": 314,
+      "P": 45.5,
+      "t": 2,
+      "from": []
+    },
+    {
+      "unit": "unit_cha_assaultpod",
+      "name": "Dreadclaw Assault Pod",
+      "at": "bdg_cha_warpforge_s1",
+      "kind": "deepstrike",
+      "squads": [
+        "unit_cha_dreadnought"
+      ],
+      "requires": "chaos_hq_addon_1",
+      "R": 54.75,
+      "P": 3.75,
+      "t": 39,
+      "from": [],
+      "near": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_bolt_of_change",
+      "name": "Bolt of Change",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "near": [
+        "unit_cha_sorcerer"
+      ],
+      "range": 40,
+      "radius": 5,
+      "dmg": [
+        400,
+        260
+      ],
+      "delays": [
+        1.8
+      ],
+      "filter": "enemy",
+      "minvet": 0,
+      "recharge": 60,
+      "requires": "chaos_commander_level2_research",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_bolt_of_change_improved",
+      "name": "Bolt of Change (improved)",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "near": [
+        "unit_cha_sorcerer"
+      ],
+      "range": 40,
+      "radius": 7,
+      "dmg": [
+        800,
+        520
+      ],
+      "delays": [
+        1.8
+      ],
+      "filter": "enemy",
+      "minvet": 0,
+      "recharge": 120,
+      "requires": "chaos_commander_level3_research",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_bolt_of_change_greater",
+      "name": "Bolt of Change (greater)",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "near": [
+        "unit_cha_sorcerer"
+      ],
+      "range": 40,
+      "radius": 4,
+      "dmg": [
+        600,
+        500
+      ],
+      "delays": [
+        1.8
+      ],
+      "filter": "enemy",
+      "minvet": 0,
+      "recharge": 100,
+      "requires": "chaos_commander_level4_research",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_chains_of_torment",
+      "name": "Chains of Torment",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "near": [
+        "unit_cha_sorcerer"
+      ],
+      "range": 35,
+      "radius": 3,
+      "dmg": [
+        30,
+        20
+      ],
+      "delays": [
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "filter": "enemy",
+      "minvet": 0,
+      "recharge": 120,
+      "follow": true,
+      "requires": "chaos_commander_level2_research",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_chains_of_torment_prince",
+      "name": "Chains of Torment (Daemon Prince)",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "near": [
+        "unit_cha_daemon_prince"
+      ],
+      "range": 45,
+      "radius": 3,
+      "dmg": [
+        30,
+        20
+      ],
+      "delays": [
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0
+      ],
+      "filter": "enemy",
+      "minvet": 0,
+      "recharge": 120,
+      "follow": true,
+      "requires": "chaos_commander_level2_research",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "barrage",
+      "R": 196.25,
+      "P": 42.75,
+      "t": 2,
+      "unit": "unit_cha_commander_bomb",
+      "name": "Commander Bomb",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "near": [
+        "unit_cha_lord",
+        "unit_cha_lord_khorne",
+        "unit_cha_lord_nurgle",
+        "unit_cha_lord_slaanesh",
+        "unit_cha_lord_undivided",
+        "unit_cha_lord_terminator"
+      ],
+      "range": 10,
+      "radius": 15,
+      "dmg": [
+        2400,
+        2000
+      ],
+      "delays": [
+        2.0
+      ],
+      "filter": "all",
+      "minvet": 0,
+      "recharge": 200,
+      "spare_caster": true,
+      "requires": "chaos_commander_level6_research",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "stages",
+      "R": 653.75,
+      "P": 57,
+      "t": 2,
+      "unit": "unit_cha_ritual_sacrifice",
+      "name": "Ritual: Sacrifice (Sorcerer)",
+      "at": "bdg_cha_hq_super_s1",
+      "stages": [
+        {
+          "name": "chaos_ritual_sacrifice_child",
+          "only": "infantry",
+          "delay": 25.0,
+          "dur": 30.0,
+          "refresh": 1.0,
+          "radius": 2000.0,
+          "dmg": [
+            6.0,
+            6.0
+          ],
+          "filter": "enemy",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        }
+      ],
+      "near": [
+        "unit_cha_sorcerer"
+      ],
+      "recharge": 800,
+      "requires": "chaos_ritual_sacrifice_addon",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "stages",
+      "R": 653.75,
+      "P": 57,
+      "t": 2,
+      "unit": "unit_cha_ritual_sacrifice_prince",
+      "name": "Ritual: Sacrifice (Daemon Prince)",
+      "at": "bdg_cha_hq_super_s1",
+      "stages": [
+        {
+          "name": "chaos_ritual_sacrifice_child",
+          "only": "infantry",
+          "delay": 25.0,
+          "dur": 30.0,
+          "refresh": 1.0,
+          "radius": 2000.0,
+          "dmg": [
+            6.0,
+            6.0
+          ],
+          "filter": "enemy",
+          "spawn": "",
+          "mods": [],
+          "spawn_sid": ""
+        }
+      ],
+      "near": [
+        "unit_cha_daemon_prince"
+      ],
+      "recharge": 500,
+      "requires": "chaos_ritual_sacrifice_addon",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "buff",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_cha_daemon_strength",
+      "name": "Daemon Strength",
+      "at": "bdg_cha_temple_s1",
+      "near": [
+        "unit_cha_lord"
+      ],
+      "requires": [
+        "chaos_lord_research_2",
+        "chaos_wargear01"
+      ],
+      "ua": "chaos_daemon_strength",
+      "duration": 30,
+      "recharge": 200,
+      "radius": 0,
+      "filter": "own",
+      "area": "squad",
+      "fx": [
+        {
+          "type": "weapon_damage",
+          "kind": "melee",
+          "factor": 1.5
+        }
+      ],
+      "from": [],
+      "squads": []
+    },
+    {
+      "unit": "unit_cha_grand_lord",
+      "name": "Grand Lord of Chaos",
+      "at": "bdg_cha_temple_s1",
+      "kind": "transform",
+      "from": [
+        "unit_cha_lord"
+      ],
+      "to": "unit_cha_lord_terminator",
+      "cap": 1,
+      "requires": "chaos_wargear10",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "squads": [],
+      "near": []
+    },
+    {
+      "kind": "barrage",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_dae_angron_catastrophic_powers",
+      "name": "Catastrophic Powers (Angron)",
+      "at": "bdg_dae_doom_gateway_s1",
+      "near": [
+        "unit_dae_primarch_angron"
+      ],
+      "range": 60,
+      "radius": 18,
+      "dmg": [
+        63,
+        25
+      ],
+      "delays": [
+        1.3,
+        4.3
+      ],
+      "filter": "all",
+      "minvet": 0,
+      "recharge": 60,
+      "requires": "daemons_wargear_angron4",
+      "from": [],
+      "squads": []
+    },
+    {
+      "kind": "buff",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "unit": "unit_dae_angron_daemonic_shroud",
+      "name": "Daemonic Shroud (Angron)",
+      "at": "bdg_dae_doom_gateway_s1",
+      "near": [
+        "unit_dae_primarch_angron"
+      ],
+      "requires": [
+        "daemons_wargear_angron4"
+      ],
+      "ua": "daemons_angron_daemonic_shroud",
+      "duration": 15,
+      "recharge": 300,
+      "radius": 25,
+      "filter": "allied",
+      "area": "circle",
+      "fx": [
+        {
+          "type": "taken",
+          "kind": "all",
+          "factor": 0.0
+        }
+      ],
+      "from": [],
+      "squads": []
+    },
+    {
+      "unit": "unit_dae_maledictum_protection",
+      "name": "Maledictum Protection",
+      "at": "bdg_dae_maledictum_s1",
+      "kind": "structure_summon",
+      "structure": "bdg_dae_turret_maledictum_s1",
+      "recharge": 250,
+      "requires": null,
+      "R": 65,
+      "P": 14.25,
+      "t": 2,
+      "from": [],
+      "squads": [],
+      "near": []
+    },
+    {
+      "unit": "unit_cha_summon_shrine",
+      "name": "Summon Chaos Shrine (Sorcerer)",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "kind": "structure_summon",
+      "structure": "bdg_cha_shrine_khorne_s1",
+      "near": [
+        "unit_cha_sorcerer"
+      ],
+      "recharge": 600,
+      "requires": "chaos_commander_level6_research",
+      "R": 392.5,
+      "P": 28.5,
+      "t": 2,
+      "from": [],
+      "squads": []
+    },
+    {
+      "unit": "unit_cha_summon_shrine_prince",
+      "name": "Summon Chaos Shrine (Daemon Prince)",
+      "at": "bdg_cha_sacrificial_circle_s1",
+      "kind": "structure_summon",
+      "structure": "bdg_cha_shrine_khorne_s1",
+      "near": [
+        "unit_cha_daemon_prince"
+      ],
+      "recharge": 600,
+      "requires": "chaos_commander_level6_research",
+      "R": 392.5,
+      "P": 28.5,
+      "t": 2,
+      "from": [],
+      "squads": []
+    },
+    {
+      "unit": "unit_dae_consecrate_khorne",
+      "name": "Mark the Daemon Lord • Khorne",
+      "at": "bdg_dae_hq_s1",
+      "kind": "transform",
+      "to": "unit_dae_lord_khorne",
+      "cap": 1,
+      "requires": "daemons_mark_khorne",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "squads": [],
+      "near": [],
+      "from": [
+        "unit_dae_lord"
+      ]
+    },
+    {
+      "unit": "unit_dae_consecrate_nurgle",
+      "name": "Mark the Daemon Lord • Nurgle",
+      "at": "bdg_dae_hq_s1",
+      "kind": "transform",
+      "to": "unit_dae_lord_nurgle",
+      "cap": 1,
+      "requires": "daemons_mark_nurgle",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "squads": [],
+      "near": [],
+      "from": [
+        "unit_dae_lord"
+      ]
+    },
+    {
+      "unit": "unit_dae_consecrate_slaanesh",
+      "name": "Mark the Daemon Lord • Slaanesh",
+      "at": "bdg_dae_hq_s1",
+      "kind": "transform",
+      "to": "unit_dae_lord_slaanesh",
+      "cap": 1,
+      "requires": "daemons_mark_slaanesh",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "squads": [],
+      "near": [],
+      "from": [
+        "unit_dae_lord"
+      ]
+    },
+    {
+      "unit": "unit_dae_consecrate_tzeentch",
+      "name": "Mark the Daemon Lord • Tzeentch",
+      "at": "bdg_dae_hq_s1",
+      "kind": "transform",
+      "to": "unit_dae_lord_tzeentch",
+      "cap": 1,
+      "requires": "daemons_mark_tzeentch",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "squads": [],
+      "near": [],
+      "from": [
+        "unit_dae_lord"
+      ]
+    },
+    {
+      "kind": "stages",
+      "unit": "unit_cha_ritual_confusion_prince",
+      "R": 653.75,
+      "P": 57,
+      "t": 2,
+      "name": "Ritual of Confusion (Daemon Prince)",
+      "at": "bdg_cha_hq_super_s1",
+      "near": [
+        "unit_cha_daemon_prince"
+      ],
+      "requires": "chaos_ritual_confusion_addon",
+      "recharge": 500,
+      "stages": [],
+      "squads": [],
+      "from": [],
+      "range": 2000
+    },
+    {
+      "kind": "stages",
+      "unit": "unit_cha_ritual_confusion",
+      "R": 653.75,
+      "P": 57,
+      "t": 2,
+      "name": "Ritual of Confusion (Sorcerer)",
+      "at": "bdg_cha_hq_super_s1",
+      "near": [
+        "unit_cha_sorcerer"
+      ],
+      "requires": "chaos_ritual_confusion_addon",
+      "recharge": 800,
+      "stages": [],
+      "squads": [],
+      "from": [],
+      "range": 2000
+    },
+    {
+      "kind": "stages",
+      "unit": "unit_cha_ritual_eye_prince",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "name": "Ritual of the All-Seeing Eye (Daemon Prince)",
+      "at": "bdg_cha_hq_super_s1",
+      "near": [
+        "unit_cha_daemon_prince"
+      ],
+      "requires": "chaos_ritual_eye_addon",
+      "recharge": 70,
+      "stages": [],
+      "squads": [],
+      "from": [],
+      "range": 2000
+    },
+    {
+      "kind": "stages",
+      "unit": "unit_cha_ritual_eye",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "name": "Ritual of the All-Seeing Eye (Sorcerer)",
+      "at": "bdg_cha_hq_super_s1",
+      "near": [
+        "unit_cha_sorcerer"
+      ],
+      "requires": "chaos_ritual_eye_addon",
+      "recharge": 70,
+      "stages": [],
+      "squads": [],
+      "from": [],
+      "range": 2000
+    },
+    {
+      "kind": "stages",
+      "unit": "unit_dae_gaze_of_murder",
+      "R": 0,
+      "P": 0,
+      "t": 2,
+      "name": "Gaze of Murder",
+      "at": "bdg_dae_hq_s1",
+      "near": [
+        "unit_dae_daemon_prince",
+        "unit_dae_lord",
+        "unit_dae_lord_khorne",
+        "unit_dae_lord_nurgle",
+        "unit_dae_lord_slaanesh",
+        "unit_dae_lord_tzeentch"
+      ],
+      "requires": "daemons_wargear11",
+      "recharge": 300,
+      "stages": [],
+      "squads": [],
+      "from": [],
+      "range": 30
+    }
+  ],
+  "auras": [
+    {
+      "name": "Radiation",
+      "buildings": [
+        "bdg_dae_hq",
+        "bdg_dae_daemon_pit",
+        "bdg_dae_doom_gateway",
+        "bdg_dae_gift_circle",
+        "bdg_dae_doom_pit"
+      ],
+      "radius": 12,
+      "dmg": [
+        7,
+        4
+      ],
+      "every": 1,
+      "research": "res_dae_research_gift1"
+    },
+    {
+      "name": "Radiation (turret)",
+      "buildings": [
+        "bdg_dae_turret_s1"
+      ],
+      "radius": 12,
+      "dmg": [
+        3,
+        2
+      ],
+      "every": 1,
+      "research": "res_dae_research_gift1"
+    },
+    {
+      "name": "Corruption (passive)",
+      "units": [
+        "unit_cha_sorcerer",
+        "unit_cha_daemon_prince"
+      ],
+      "minvet": 5,
+      "radius": 13,
+      "dmg": [
+        25,
+        15
+      ],
+      "every": 1,
+      "requires": [
+        "res_cha_commander_level5_research"
+      ]
+    },
+    {
+      "name": "Essence of Flame",
+      "units": [
+        "unit_dae_lord",
+        "unit_dae_daemon_prince",
+        "unit_dae_lord_khorne",
+        "unit_dae_lord_nurgle",
+        "unit_dae_lord_slaanesh",
+        "unit_dae_lord_tzeentch"
+      ],
+      "radius": 12,
+      "dmg": [
+        16,
+        8
+      ],
+      "every": 1,
+      "research": "res_dae_wargear04"
+    }
+  ]
+}

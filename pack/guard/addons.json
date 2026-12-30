@@ -1,0 +1,76 @@
+{
+  "operations": [
+    {
+      "op": "setUpgrades",
+      "unit": "unit_am_kasrkin",
+      "upgrades": [
+        "upg_imp_guardsman_plasmagun",
+        "upg_imp_guardsman_meltagun"
+      ]
+    },
+    {
+      "op": "setTransport",
+      "unit": "unit_am_chimera",
+      "fromDonor": "bdg_spm_redeployment_s1",
+      "capacity": 2,
+      "allowed": {
+        "unit_am_guardsmen": 1,
+        "unit_am_kasrkin": 1,
+        "unit_am_heavy_weapons_team_squad": 1,
+        "unit_am_heavy_weapons_team_support_squad": 1,
+        "unit_am_ogryns": 2,
+        "unit_am_conscripts": 1,
+        "unit_am_stormtrooper": 1,
+        "unit_am_guardsmen_specialweapons": 1
+      }
+    },
+    {
+      "op": "setTransport",
+      "unit": "unit_am_chimera_kronus",
+      "fromDonor": "bdg_spm_redeployment_s1",
+      "capacity": 1,
+      "allowed": {
+        "unit_am_guardsmen": 1,
+        "unit_am_kasrkin": 1,
+        "unit_am_heavy_weapons_team_squad": 1,
+        "unit_am_heavy_weapons_team_support_squad": 1,
+        "unit_am_conscripts": 1,
+        "unit_am_stormtrooper": 1,
+        "unit_am_guardsmen_specialweapons": 1
+      }
+    },
+    {
+      "op": "setTransport",
+      "unit": "unit_am_taurox",
+      "fromDonor": "bdg_spm_redeployment_s1",
+      "capacity": 3,
+      "allowed": {
+        "unit_am_guardsmen": 1,
+        "unit_am_kasrkin": 1,
+        "unit_am_heavy_weapons_team_squad": 1,
+        "unit_am_heavy_weapons_team_support_squad": 1,
+        "unit_am_ogryns": 2,
+        "unit_am_conscripts": 1,
+        "unit_am_stormtrooper": 1,
+        "unit_am_guardsmen_specialweapons": 1
+      }
+    },
+    {
+      "op": "setTransport",
+      "unit": "unit_am_valkyrie_transport",
+      "fromDonor": "bdg_spm_redeployment_s1",
+      "capacity": 3,
+      "allowed": {
+        "unit_am_guardsmen": 1,
+        "unit_am_kasrkin": 1,
+        "unit_am_heavy_weapons_team_squad": 1,
+        "unit_am_heavy_weapons_team_support_squad": 1,
+        "unit_am_ogryns": 2,
+        "unit_am_conscripts": 1,
+        "unit_am_stormtrooper": 1,
+        "unit_am_guardsmen_specialweapons": 1
+      }
+    }
+  ],
+  "leaders": {}
+}

@@ -1,0 +1,1974 @@
+[
+  {
+    "body": "angron",
+    "direct": true,
+    "units": [
+      "unit_dae_primarch_angron"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/angron.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 801568,
+      "sha256": "54d409f3996d22359718f804aa69c3c68bc69f1a0e382fb23b66f67bf0aaab31"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/angron.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 3344302,
+      "sha256": "465381e736dce23c63a939824f0776511e78d35b44b380d4ea7b7fc203559b46"
+    },
+    "kits": [
+      "angron.base",
+      "angron.chosen_sword",
+      "angron.doom_sickle",
+      "angron.fire_sword",
+      "angron.void_sword"
+    ]
+  },
+  {
+    "body": "baneblade",
+    "direct": true,
+    "units": [
+      "unit_cha_baneblade"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/baneblade.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 716432,
+      "sha256": "5db6b2b2c78c7ce05abb7ed78835f11c4c28c8505f6eb686ca7d5a2869d5b14f"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/baneblade.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1940831,
+      "sha256": "c50623570a9a93a3a7f106c4bbf0df648df54e2ced8da6dcd58f45606ff1d111"
+    },
+    "kits": [
+      "baneblade.battery"
+    ]
+  },
+  {
+    "body": "bearer",
+    "direct": true,
+    "units": [
+      "unit_cha_plague_bearers",
+      "unit_dae_plague_bearers"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/bearer.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 206020,
+      "sha256": "ee8ec541936f88092dcb9c2c2de60711022f34d9f1d16aa2c37c4363b550e1d4"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/bearer.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 788302,
+      "sha256": "9bcf9ef80b1c86ce6b882e597bb687d2ae5948214490f0ca629fbee86a5adef2"
+    },
+    "kits": [
+      "bearer.base"
+    ]
+  },
+  {
+    "body": "berserk",
+    "direct": false,
+    "units": [],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/berserk.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1200536,
+      "sha256": "10380c3a24d8c2e73f50c29ac3177ae1a50000f0942a361b56f1f8107a271176"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/berserk.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 4348326,
+      "sha256": "a5d059ff126073ff953a2b60dff0eb97c68302f4108123e261067f4434c6de4d"
+    },
+    "kits": []
+  },
+  {
+    "body": "bike",
+    "direct": true,
+    "units": [
+      "unit_cha_marine_bike"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/bike.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 260280,
+      "sha256": "485cfd537701129a6b35acadffac3bbc1de0cd292396d9fef83dc37517aaed4b"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/bike.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 2267982,
+      "sha256": "95512633119d81fc20678ea542bc4345dbf3964261a37e029c47d80e73b2ed3f"
+    },
+    "kits": [
+      "bike.base",
+      "bike.flamer",
+      "bike.plasma"
+    ]
+  },
+  {
+    "body": "bloodletter",
+    "direct": true,
+    "units": [
+      "unit_cha_bloodletters",
+      "unit_dae_bloodletters"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/bloodletter.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 140212,
+      "sha256": "e53dad3fc35b06a29dad4abd72040b7fceebd540c712d1f92f6f3da48f0953d1"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/bloodletter.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 759286,
+      "sha256": "c533653f75d9ae9154fd3bc7797253a924c1538e6cb72741f3636eeb5cc35311"
+    },
+    "kits": [
+      "bloodletter.base"
+    ]
+  },
+  {
+    "body": "blue",
+    "direct": true,
+    "units": [
+      "unit_dae_blue_horror"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/blue.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 495988,
+      "sha256": "34c4663a0dca6fcac0357f41a90516a7a7bf2155fe9010fb7c298c43e3a65f2c"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/blue.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 264190,
+      "sha256": "fc3e8a98d174187e8fc4a8cbdd52c289a0e4f3fff128e2f6b5c600ccf94fe457"
+    },
+    "kits": [
+      "blue.base"
+    ]
+  },
+  {
+    "body": "brute",
+    "direct": true,
+    "units": [
+      "unit_cha_dreadnought"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/brute.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 7315864,
+      "sha256": "a526222006b0a7823b15b226bae8b59bf03def7da6fd0504ee9b30c81e8d63cf"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/brute.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 10500135,
+      "sha256": "31f0925ada35344b6cdbe3c330b9627735d57fa6445e5b23067b9ae7ace04b15"
+    },
+    "kits": [
+      "brute.base",
+      "brute.heavy_bolter",
+      "brute.multi_melta",
+      "brute.twin_auto",
+      "brute.twin_las"
+    ]
+  },
+  {
+    "body": "change",
+    "direct": true,
+    "units": [
+      "unit_cha_lord_of_change",
+      "unit_dae_lord_of_change"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/change.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 10496576,
+      "sha256": "917ae21b11a91b4ac531fd5ad41dc5d0002cce5fc025523464bf782c200bd968"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/change.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 7039854,
+      "sha256": "44bc15f492bb19492103a3625dda974e7d7f976b19dd4a83f7cd42f66f4f5833"
+    },
+    "kits": [
+      "change.base"
+    ]
+  },
+  {
+    "body": "cr_berzerker_chainaxe",
+    "direct": true,
+    "units": [
+      "unit_cha_khorne_berserker"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_berzerker_chainaxe.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 505144,
+      "sha256": "b8473c06acbdaa33e5bb1a42c9abd15cb3102d8cff57841f9e49b73857bc23bd"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_berzerker_chainaxe.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1403918,
+      "sha256": "9852eddafc579095d18f15aa06cdb44bc4a579701f56bf9bcea02291484c33ec"
+    },
+    "kits": [
+      "cr_berzerker_chainaxe.base",
+      "cr_berzerker_chainaxe.plasma_pistol"
+    ]
+  },
+  {
+    "body": "cr_bzkdreadnought_cc",
+    "direct": true,
+    "units": [
+      "unit_cha_rise_butcher"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_bzkdreadnought_cc.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 127652,
+      "sha256": "e7a2ccb4ad3b7e285b86c945cd743890a20fbe83444e597c3a126792153a13b0"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_bzkdreadnought_cc.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1236094,
+      "sha256": "673e86ea88bb3f7d03e70e359bf57c3243083506b181f475794c9816d9278fb4"
+    },
+    "kits": [
+      "cr_bzkdreadnought_cc.base"
+    ]
+  },
+  {
+    "body": "cr_bzkleviathan_ad",
+    "direct": true,
+    "units": [
+      "unit_cha_rise_red_leviathan"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_bzkleviathan_ad.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 146344,
+      "sha256": "d38c607c6448490ce22a620d301a0affe99be7908cd21dce94533dfc0c98711b"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_bzkleviathan_ad.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1435258,
+      "sha256": "8852144ec03c46d78322c4596ff71980a7b07f57177fb32ca5da06153670875e"
+    },
+    "kits": [
+      "cr_bzkleviathan_ad.base"
+    ]
+  },
+  {
+    "body": "cr_bzkterminator_combi",
+    "direct": true,
+    "units": [
+      "unit_cha_terminator_khorne"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_bzkterminator_combi.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 450124,
+      "sha256": "89ff1fb18d1036927bde343177510beb1c85e44afa746ad8e0e820a394bd0f3f"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_bzkterminator_combi.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1713782,
+      "sha256": "c71c08c7db0cf456f4d999f7fccc6ec68948e66cdf392cd057a6a9de127b02bf"
+    },
+    "kits": [
+      "cr_bzkterminator_combi.base",
+      "cr_bzkterminator_combi.charger"
+    ]
+  },
+  {
+    "body": "cr_chaoslord",
+    "direct": true,
+    "units": [
+      "unit_cha_lord_terminator"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_chaoslord.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 828192,
+      "sha256": "d2df02d1d111ef0125be51f7f92abde33cb1d870baee89c4ed836dd237dbbc0a"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_chaoslord.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 2532598,
+      "sha256": "b265f29024ccacaf6c979e1628dffb545a01a735d7213b9964cea7384ce932c6"
+    },
+    "kits": [
+      "cr_chaoslord.base",
+      "cr_chaoslord.combi_flame",
+      "cr_chaoslord.combi_melta",
+      "cr_chaoslord.combi_plasma",
+      "cr_chaoslord.reaper"
+    ]
+  },
+  {
+    "body": "cr_chaosmarine_boltgun",
+    "direct": true,
+    "units": [
+      "unit_cha_marine"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_chaosmarine_boltgun.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 504244,
+      "sha256": "271345dae6e3f8ef763ab2d844deba912a8e326a41b2d3f1ff3076ee22f281b0"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_chaosmarine_boltgun.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1262806,
+      "sha256": "9f08e6bd794658667e46e240782e7a10164cbca2cf2775601ed3881f5c1cc2ec"
+    },
+    "kits": [
+      "cr_chaosmarine_boltgun.base",
+      "cr_chaosmarine_boltgun.caliver",
+      "cr_chaosmarine_boltgun.flamer",
+      "cr_chaosmarine_boltgun.heavy_bolter",
+      "cr_chaosmarine_boltgun.melta",
+      "cr_chaosmarine_boltgun.missile",
+      "cr_chaosmarine_boltgun.plasma",
+      "cr_chaosmarine_boltgun.plasma_pistol"
+    ]
+  },
+  {
+    "body": "cr_cultist_autogun",
+    "direct": true,
+    "units": [
+      "unit_cha_rise_rifles"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_cultist_autogun.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 420056,
+      "sha256": "9f6414d25b8df1ce92c20c3e1c66b0ef70962ffa704493b0930e37c2fc1332b1"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_cultist_autogun.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 261390,
+      "sha256": "99920a259cd7ed4b2cf30ea968eb27c5e5432755f555b93c4f8179abaf274f41"
+    },
+    "kits": [
+      "cr_cultist_autogun.base"
+    ]
+  },
+  {
+    "body": "cr_dreadnought_af",
+    "direct": true,
+    "units": [
+      "unit_cha_rise_dreadnought"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_dreadnought_af.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 146344,
+      "sha256": "d2e427a0db7039ceee049c46dc52921ff7577f54ca2e2287e5ea543772c1c878"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_dreadnought_af.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1617446,
+      "sha256": "d0acc0b3d13cb5a6bfeb50e21fc8b4bd655904fcb2ddba1aa0e5913ece437339"
+    },
+    "kits": [
+      "cr_dreadnought_af.base"
+    ]
+  },
+  {
+    "body": "cr_leviathan_ad",
+    "direct": true,
+    "units": [
+      "unit_cha_rise_leviathan"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_leviathan_ad.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 146344,
+      "sha256": "d38c607c6448490ce22a620d301a0affe99be7908cd21dce94533dfc0c98711b"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_leviathan_ad.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1564098,
+      "sha256": "62ee5e4ff4d20aef223c2cb3aa51072af1bda3b3acd7c4eea8682a94dbe43fa6"
+    },
+    "kits": [
+      "cr_leviathan_ad.base"
+    ]
+  },
+  {
+    "body": "cr_lordkhorne",
+    "direct": true,
+    "units": [
+      "unit_cha_lord_khorne"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_lordkhorne.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 828192,
+      "sha256": "d19608c191633fa24094d3adafe4a876594470322441fad1d4294909bdccf0af"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_lordkhorne.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 2589974,
+      "sha256": "e8cc73e606296518ba619349b448d7915f8035a7b64673d7e35e40a938f58dc0"
+    },
+    "kits": [
+      "cr_lordkhorne.pistol",
+      "cr_lordkhorne.plasma_pistol"
+    ]
+  },
+  {
+    "body": "cr_lordnurgle",
+    "direct": true,
+    "units": [
+      "unit_cha_lord_nurgle"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_lordnurgle.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 828192,
+      "sha256": "d2df02d1d111ef0125be51f7f92abde33cb1d870baee89c4ed836dd237dbbc0a"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_lordnurgle.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 2412442,
+      "sha256": "f9d3692916a66b2f67cbf30316ac681722ec0ea0d3dfe40d667c31149e934cd8"
+    },
+    "kits": [
+      "cr_lordnurgle.pistol",
+      "cr_lordnurgle.plasma_pistol"
+    ]
+  },
+  {
+    "body": "cr_lordslaanesh",
+    "direct": true,
+    "units": [
+      "unit_cha_lord_slaanesh"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_lordslaanesh.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 828192,
+      "sha256": "d2df02d1d111ef0125be51f7f92abde33cb1d870baee89c4ed836dd237dbbc0a"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_lordslaanesh.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 2491926,
+      "sha256": "831bbd778d19ea075d4f88683b87959154b646820682391826302ccc784736e9"
+    },
+    "kits": [
+      "cr_lordslaanesh.pistol",
+      "cr_lordslaanesh.plasma_pistol"
+    ]
+  },
+  {
+    "body": "cr_lordtzeentch",
+    "direct": true,
+    "units": [
+      "unit_cha_rise_tzeentch"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_lordtzeentch.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 828192,
+      "sha256": "d2df02d1d111ef0125be51f7f92abde33cb1d870baee89c4ed836dd237dbbc0a"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_lordtzeentch.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 2006454,
+      "sha256": "f0c5aacb381dd118ceef607c3e07ca1c5b7ff7586384364d321ed7d7b2696bb5"
+    },
+    "kits": [
+      "cr_lordtzeentch.base"
+    ]
+  },
+  {
+    "body": "cr_nurterminator_combi",
+    "direct": true,
+    "units": [
+      "unit_cha_rise_blightguard"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_nurterminator_combi.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 450124,
+      "sha256": "97716581870e8dd8e00fdbd2791170b5ea348e2770dd6aabb346653d4705ec13"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_nurterminator_combi.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1692682,
+      "sha256": "f6fb46f69c56f60d1167a4c2aa1f11797699dbaa94c26516ab6ad0286f355a11"
+    },
+    "kits": [
+      "cr_nurterminator_combi.base"
+    ]
+  },
+  {
+    "body": "cr_slaterminator_combi",
+    "direct": true,
+    "units": [
+      "unit_cha_rise_ecstatic_guard"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_slaterminator_combi.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 450124,
+      "sha256": "89ff1fb18d1036927bde343177510beb1c85e44afa746ad8e0e820a394bd0f3f"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_slaterminator_combi.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1673794,
+      "sha256": "3068d163084d0272eb447f4db38b70b8d3177e30cb7cdccfa9d4721bd1b16496"
+    },
+    "kits": [
+      "cr_slaterminator_combi.base"
+    ]
+  },
+  {
+    "body": "cr_sorcerer",
+    "direct": true,
+    "units": [
+      "unit_cha_sorcerer"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_sorcerer.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1197124,
+      "sha256": "3f9db8aeffe5f2a6e8c91072f5a3f56912fc071064faa9a72617ada1671e7e43"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_sorcerer.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 2858338,
+      "sha256": "1ed8c2a96495b740b4aa65d3db468dd9d499f63482e64b404b4d92b0f2e8bef6"
+    },
+    "kits": [
+      "cr_sorcerer.base"
+    ]
+  },
+  {
+    "body": "cr_terminator_combi",
+    "direct": true,
+    "units": [
+      "unit_cha_terminator"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_terminator_combi.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 450124,
+      "sha256": "89ff1fb18d1036927bde343177510beb1c85e44afa746ad8e0e820a394bd0f3f"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_terminator_combi.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1677494,
+      "sha256": "5cacc7e304de7b167ea8fc39cca0681c9e82a5945e23fa0795ba03d6d8b3197c"
+    },
+    "kits": [
+      "cr_terminator_combi.base",
+      "cr_terminator_combi.charger",
+      "cr_terminator_combi.heavy_flamer",
+      "cr_terminator_combi.plasma_cannon",
+      "cr_terminator_combi.reaper"
+    ]
+  },
+  {
+    "body": "cr_tzeterminator_combi",
+    "direct": true,
+    "units": [
+      "unit_cha_rise_coven_guard"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_tzeterminator_combi.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 450124,
+      "sha256": "602cc25f88c3dd4843b2852ec1652d7c12d7499a760c5a3ce72d6025afa0812e"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cr_tzeterminator_combi.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1706014,
+      "sha256": "d5c287bddb9e154b8b8aed6ff9ef9ab82c2ba0ac320303e9b6160338541244fc"
+    },
+    "kits": [
+      "cr_tzeterminator_combi.base"
+    ]
+  },
+  {
+    "body": "cultist",
+    "direct": true,
+    "units": [
+      "unit_cha_cultist",
+      "unit_cha_renegades",
+      "unit_cha_slave"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cultist.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 397204,
+      "sha256": "8b19b6f87d4fde39edf93962bb3c3c9a8896c48dc2c8e99c6c1bb08e57053597"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/cultist.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1026266,
+      "sha256": "89bdfba92dfdb0086f7db2ae284cbc40cac6dd3d1049f46a1f74c1550496089a"
+    },
+    "kits": [
+      "cultist.base",
+      "cultist.flamer",
+      "cultist.grenade",
+      "cultist.melta",
+      "cultist.missile",
+      "cultist.mortar",
+      "cultist.pistol",
+      "cultist.plasma"
+    ]
+  },
+  {
+    "body": "daemonette",
+    "direct": true,
+    "units": [
+      "unit_cha_daemonettes",
+      "unit_dae_daemonettes",
+      "unit_dae_daemonettes_greater"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/daemonette.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 164148,
+      "sha256": "10faa2f5ce87fd30c52ae00261aeeaa521b785667836b80961c4a74472e994c3"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/daemonette.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 749062,
+      "sha256": "49732fa5b1e4a0e04e3c68c2116bdcf24b9c314696aee7bf547cf27fa8758677"
+    },
+    "kits": [
+      "daemonette.base"
+    ]
+  },
+  {
+    "body": "defiler",
+    "direct": true,
+    "units": [
+      "unit_cha_defiler",
+      "unit_dae_defiler_khorne",
+      "unit_dae_defiler_nurgle",
+      "unit_dae_defiler_slaanesh",
+      "unit_dae_defiler_tzeentch"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/defiler.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 265152,
+      "sha256": "8f74db8afd8dad335a4d367e321c63a233dd2a0f140010f18565642d68ae2537"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/defiler.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1468698,
+      "sha256": "ef32a22527b395ca11c592fbba5e2691ffbbee8254e357b4bed42812634de050"
+    },
+    "kits": [
+      "defiler.base",
+      "defiler.missile",
+      "defiler.pair",
+      "defiler.sonic",
+      "defiler.twin_las",
+      "defiler.warp"
+    ]
+  },
+  {
+    "body": "drake",
+    "direct": true,
+    "units": [
+      "unit_cha_heldrake",
+      "unit_dae_hell_drake"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/drake.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1724700,
+      "sha256": "f4e467c60769593057d77297e8ce6c09999268adfaf96616308d32ed7ebdd1f8"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/drake.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 20728743,
+      "sha256": "36bb07efc73f6718ae44379b1bdbe3c6c2474827c932fd94420e1260c287f6c7"
+    },
+    "kits": [
+      "drake.base"
+    ]
+  },
+  {
+    "body": "drone",
+    "direct": true,
+    "units": [
+      "unit_dae_blight_drones"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/drone.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 40180,
+      "sha256": "d6430b1a2f8b689cf83c9b197d12fa36e75ce8606aa72b2bdeef492813f48c7e"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/drone.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 503968,
+      "sha256": "fbd4a3175e0c69daff1a3675d2df15b693b0d6123701349b9912936d4cbd5a6d"
+    },
+    "kits": [
+      "drone.base"
+    ]
+  },
+  {
+    "body": "flamer",
+    "direct": true,
+    "units": [
+      "unit_dae_flamers"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/flamer.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 175712,
+      "sha256": "fdeee49bb95086040518d9f23fc0a0be118293825e919fcb53151d64850adfe9"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/flamer.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 612406,
+      "sha256": "6ea642a0b735c7952ef6d25f1e5d0d79eecb7ac9fe788b4d5e16351b222d251f"
+    },
+    "kits": [
+      "flamer.base"
+    ]
+  },
+  {
+    "body": "fury",
+    "direct": true,
+    "units": [
+      "unit_dae_fury"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/fury.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 304420,
+      "sha256": "ee0b6e2ef95e62d5afcc6c600180e7d1ed64ebca2cdf9b336fd70a172215ad1f"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/fury.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 952382,
+      "sha256": "30d7b6058e913b450525a039846eca38741c42639cc7a5466361fa6e8213e33f"
+    },
+    "kits": [
+      "fury.base"
+    ]
+  },
+  {
+    "body": "grinder",
+    "direct": true,
+    "units": [
+      "unit_dae_soul_grinder"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/grinder.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 244788,
+      "sha256": "fd7ff882937d1514a63504b70bff43c4969608ea71e54701b0b1cb501219e05d"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/grinder.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 933302,
+      "sha256": "6eeeec40c18dacf76d1693b3ed93b961bdb54aab168d19823e244e5b1c07f17f"
+    },
+    "kits": [
+      "grinder.base"
+    ]
+  },
+  {
+    "body": "havoc",
+    "direct": true,
+    "units": [
+      "unit_cha_havoc_marine"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/havoc.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1042548,
+      "sha256": "37f754744d849b34b8cba1be70f4f583c7fa8a73b562786d69e3e4f81642e24a"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/havoc.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 3745022,
+      "sha256": "c6c23b7bf5a2fe23abe9e72c14646fef67d02fc43c4c94cd891f1d1c8ece29f8"
+    },
+    "kits": [
+      "havoc.autocannon",
+      "havoc.base",
+      "havoc.culverin",
+      "havoc.lascannon",
+      "havoc.missile",
+      "havoc.plasma_pistol"
+    ]
+  },
+  {
+    "body": "hound",
+    "direct": true,
+    "units": [
+      "unit_dae_flesh_hound"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/hound.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 395572,
+      "sha256": "86f35c89c331aac87f536c3a1196313c110690ce16c073b643538e4b9f579870"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/hound.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 3189949,
+      "sha256": "e0e56c18461141bf7ed55e2655883e8a4146b77dfe980fe0c1a2d57de71e140c"
+    },
+    "kits": [
+      "hound.base"
+    ]
+  },
+  {
+    "body": "houndless",
+    "direct": true,
+    "units": [
+      "unit_dae_fiends"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/houndless.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 231700,
+      "sha256": "b74e17965c01552055623a55d36d513568243bfb14d3eea2e735de7592d41429"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/houndless.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1150430,
+      "sha256": "71a003ed6acba47ae42c7bb3e40c02a4ba33294bd56c479abcfdcfc103080458"
+    },
+    "kits": [
+      "houndless.base"
+    ]
+  },
+  {
+    "body": "keeper",
+    "direct": false,
+    "units": [],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/keeper.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 858964,
+      "sha256": "c7add02a726f863ecfcbf89a00c10dd29ba5446c1487b064923b61662010af06"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/keeper.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 961091,
+      "sha256": "1f8fa5f82bb8aded1a079380851d8572731f238bfb38f2fb27bcaf78abcc8595"
+    },
+    "kits": []
+  },
+  {
+    "body": "khherald",
+    "direct": true,
+    "units": [
+      "unit_dae_khorne_herald"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/khherald.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 157732,
+      "sha256": "cc39d21f0d0e2ca024d04fa4ede7495becc662fe331753d190787c15f16c1845"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/khherald.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1465422,
+      "sha256": "9e7da8c819a34a07a095ef9432e2f0956dfb9940e56b03879ddae795e71bbde8"
+    },
+    "kits": [
+      "khherald.base"
+    ]
+  },
+  {
+    "body": "lord",
+    "direct": true,
+    "units": [
+      "unit_cha_lord",
+      "unit_cha_lord_undivided",
+      "unit_dae_lord",
+      "unit_dae_lord_khorne",
+      "unit_dae_lord_nurgle",
+      "unit_dae_lord_slaanesh"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lord.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 216320,
+      "sha256": "8e9458023c256bb6ee42f06fa48fd77ac363832ba31545b1b447cef1c536efc4"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lord.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1792686,
+      "sha256": "5a57c68c5d910f4e6368a84eef9ad25812b41043e05a10a7c1c4e62365a0fcb0"
+    },
+    "kits": [
+      "lord.base",
+      "lord.bolter",
+      "lord.melta",
+      "lord.pistol",
+      "lord.plasma_pistol"
+    ]
+  },
+  {
+    "body": "lw_brass",
+    "direct": true,
+    "units": [
+      "unit_cha_knight_despoiler"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_brass.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 621592,
+      "sha256": "068458eeb953c206706038b655d03f6e70c63d088543ff010bd0f5836739f8f4"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_brass.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 6117230,
+      "sha256": "458933c4b1051c0d110afee5f4b3f21d91d7be6e5d1396c82098fec52df20f64"
+    },
+    "kits": [
+      "lw_brass.base"
+    ]
+  },
+  {
+    "body": "lw_crowned",
+    "direct": true,
+    "units": [
+      "unit_cha_keeper_of_secrets",
+      "unit_dae_keeper_of_secrets"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_crowned.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 3447552,
+      "sha256": "1fe807c76ef5cfc674a1a139a133512bc7b578904bc217396fc15e69ee10d3ea"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_crowned.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 4385762,
+      "sha256": "40e92198a3b2f926a8980a482aaf30a429183d2ec8b2067ff6d630e0eb95ae64"
+    },
+    "kits": [
+      "lw_crowned.base"
+    ]
+  },
+  {
+    "body": "lw_fulgrim",
+    "direct": true,
+    "units": [
+      "unit_cha_primarch_fulgrim"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_fulgrim.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 2233740,
+      "sha256": "7c8bd6bebd5089c639f9944ce920033c64f86ecf1ca03ba887af3c8f2ef9dcfb"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_fulgrim.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 6221013,
+      "sha256": "b55a6fa604e1c58479d684a6310b5248a2ec3a830bdc5327972fc38f80555d4e"
+    },
+    "kits": [
+      "lw_fulgrim.base"
+    ]
+  },
+  {
+    "body": "lw_mire",
+    "direct": true,
+    "units": [
+      "unit_cha_knight_nurglite"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_mire.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 519304,
+      "sha256": "db16e2e776bfed17da0452d8003919e46313131988938cecd49ceb8cd6761e62"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_mire.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 7598662,
+      "sha256": "e23f93a74089896301a5462ebb3be8844577e8d5a2d481f0b2d98b61e71d4529"
+    },
+    "kits": [
+      "lw_mire.base"
+    ]
+  },
+  {
+    "body": "lw_myrmidon",
+    "direct": true,
+    "units": [
+      "unit_cha_knight_myrmidon"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_myrmidon.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1076224,
+      "sha256": "7653dd79318e4539c18f8bb08edaf37134d2427b61e6814ac3c1eed8f0879c6d"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_myrmidon.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 8151692,
+      "sha256": "78861a40c6475b1efc90a991e2aa1e89d3c164c269b34f26c542bb8c69c50568"
+    },
+    "kits": [
+      "lw_myrmidon.base"
+    ]
+  },
+  {
+    "body": "lw_oracle",
+    "direct": true,
+    "units": [
+      "unit_cha_titan_oracle"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_oracle.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 15342276,
+      "sha256": "2f12697a06c8703fcacdc95e3153607c473769d97427e846b2cf29455f5ae1df"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_oracle.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 7184617,
+      "sha256": "f188f32ca2c8c1ae478aafa85a08d55d9b7a8f33c6935d8e350c1312211f3caa"
+    },
+    "kits": [
+      "lw_oracle.base"
+    ]
+  },
+  {
+    "body": "lw_siege",
+    "direct": true,
+    "units": [
+      "unit_cha_siege_howitzer"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_siege.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 2047848,
+      "sha256": "81c5456cc584abb158768aa4e6b72eae889d9926761ee513e1c336895ef57281"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/lw_siege.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 12815310,
+      "sha256": "2da60c571bc480e39ba83caab0b69f4de7f73518c21a47aae879faa4657c0c02"
+    },
+    "kits": [
+      "lw_siege.base"
+    ]
+  },
+  {
+    "body": "magister",
+    "direct": true,
+    "units": [
+      "unit_dae_lord_tzeentch"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/magister.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 289020,
+      "sha256": "61db9b220b13d3ebc66d226b5fc075ed5a2420b31b000e7dd5b7b1e59482d48b"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/magister.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1808190,
+      "sha256": "2916e9ab69160442b1d78ed871fdc227c54c0218eb9bf1baa0e187268dd165bd"
+    },
+    "kits": [
+      "magister.base"
+    ]
+  },
+  {
+    "body": "marine",
+    "direct": true,
+    "units": [
+      "unit_cha_marine_icon_bearer"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/marine.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1434940,
+      "sha256": "fa0beadfd97c3f2cb2c26a8379e0daa643fb380896ef1369d05fc438843842e8"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/marine.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 3633210,
+      "sha256": "768b13c74c9cd89e3a76c9991e587577e2e8d8588dec171b67c61003ae562f5e"
+    },
+    "kits": [
+      "marine.base",
+      "marine.caliver",
+      "marine.flamer",
+      "marine.heavy_bolter",
+      "marine.melta",
+      "marine.missile",
+      "marine.pistol",
+      "marine.plasma",
+      "marine.plasma_pistol"
+    ]
+  },
+  {
+    "body": "mutilator",
+    "direct": true,
+    "units": [
+      "unit_cha_mutilator"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/mutilator.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 130468,
+      "sha256": "20656fa63e4609d8e5aeec3c75250a1ee0b7140f155bafc5108083a7953a0a84"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/mutilator.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1337886,
+      "sha256": "a690939ecf78badb3736fb1b3061540f49923f6f1f37c9a151a228a643ba87ed"
+    },
+    "kits": [
+      "mutilator.base"
+    ]
+  },
+  {
+    "body": "noise",
+    "direct": true,
+    "units": [
+      "unit_cha_noise_marine"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/noise.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 204820,
+      "sha256": "ca954d38953f41fe9333ed7206c42957d018f44553a82eeea02c09efbe62efe2"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/noise.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1144406,
+      "sha256": "51bf51ab49e4bcbd3a588e5b6b46e27453067609ab8a372b4799686fea359a83"
+    },
+    "kits": [
+      "noise.base",
+      "noise.blast",
+      "noise.plasma_pistol"
+    ]
+  },
+  {
+    "body": "nuherald",
+    "direct": true,
+    "units": [
+      "unit_dae_nurgle_herald"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/nuherald.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 112844,
+      "sha256": "6094c445159a15fd9d80c8000781c6a70483fb7138e324f8676f4af3458c09b3"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/nuherald.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1208414,
+      "sha256": "9ef621c27513a6ec5a8f2b5bbb948e30b2c595c36f28df6d781d09b04aa53876"
+    },
+    "kits": [
+      "nuherald.base"
+    ]
+  },
+  {
+    "body": "nurglings",
+    "direct": true,
+    "units": [
+      "unit_dae_nurgling"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/nurglings.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 176224,
+      "sha256": "472b3d5482daa1d5a08d985857445054a4d31d30a01d7de1a71910a27554ab87"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/nurglings.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 359606,
+      "sha256": "a3845e6a606f266e58d832583a6c5f0884dd7926b200ecb5a150445345d8c2e2"
+    },
+    "kits": [
+      "nurglings.base"
+    ]
+  },
+  {
+    "body": "obliterator",
+    "direct": true,
+    "units": [
+      "unit_cha_obliterator"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/obliterator.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 146560,
+      "sha256": "ecfaea49c62fe267fcb1b7e84a0775391c720191016a1d5f09ad7a9148f14361"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/obliterator.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1572646,
+      "sha256": "e8d762405bf7f52f80d297999030365030138b80bd11e3165804e10f7664f8e8"
+    },
+    "kits": [
+      "obliterator.base"
+    ]
+  },
+  {
+    "body": "pink",
+    "direct": true,
+    "units": [
+      "unit_cha_horror",
+      "unit_dae_pink_horror",
+      "unit_dae_pink_horror_minions"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/pink.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 495988,
+      "sha256": "5594a102d7521d76c06707bb5c6b351bd3e5ac5faf666d731cf7bdcdcf752772"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/pink.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 264190,
+      "sha256": "7325ed2a87506b5e8deba7dbce6b0d18b097ab945c22902c01446a0b854e8ee3"
+    },
+    "kits": [
+      "pink.base"
+    ]
+  },
+  {
+    "body": "plague",
+    "direct": true,
+    "units": [
+      "unit_cha_plague_marine"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/plague.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 278764,
+      "sha256": "554124929faa9ad2b5321c1cd1ce826bfd1c041cf5293741585cb1819b826003"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/plague.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1600454,
+      "sha256": "00df323ed38131afc40800ed96ab3dd8b1fd5a1bdd76e40172755163e60a36d6"
+    },
+    "kits": [
+      "plague.bolter",
+      "plague.flamer",
+      "plague.melta",
+      "plague.plasma",
+      "plague.plasma_pistol",
+      "plague.rad"
+    ]
+  },
+  {
+    "body": "possessed",
+    "direct": true,
+    "units": [
+      "unit_cha_possessed_marine"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/possessed.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 169864,
+      "sha256": "b0451d6d97c38f62e5863a671d22e185a080a1ae584b1132b59ed6d6758cd169"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/possessed.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 489086,
+      "sha256": "253ff68546035f9935efadded3776ca897fe696fc1287ea522510ca6252c301a"
+    },
+    "kits": [
+      "possessed.base"
+    ]
+  },
+  {
+    "body": "predator",
+    "direct": true,
+    "units": [
+      "unit_cha_predator"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/predator.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 643712,
+      "sha256": "92ca63d27d04aa4e38b4d5df9a800ddb99271f821c643b19f2699ed8c05f2289"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/predator.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1809424,
+      "sha256": "c6e591e106f3e5ce6dde2a73c353e79c41a54d51d1a3b312813800d1e0ed8174"
+    },
+    "kits": [
+      "predator.battery"
+    ]
+  },
+  {
+    "body": "prince",
+    "direct": true,
+    "units": [
+      "unit_cha_daemon_prince"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 197484,
+      "sha256": "d1dd2d393597cf7fd446b6bd503e946707a997463c33c625d5eabb8e9e48da26"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 2002334,
+      "sha256": "64c120128353c71c4beb465560c8e2be55b4a321d9c9d3c659d3f6766d8787be"
+    },
+    "kits": [
+      "prince.base"
+    ]
+  },
+  {
+    "body": "prince_khorne",
+    "direct": true,
+    "units": [
+      "unit_dae_daemon_prince_khorne"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince_khorne.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 340452,
+      "sha256": "33dce3c5a756b132ea3a5f98ef85ca6bd8a5bfe2e636fd585882960c3e5776c9"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince_khorne.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1955174,
+      "sha256": "fa7fe94f11a2f51c49d5dd4fc937a3d3b9d8db4ebc6211ef2bbdee899c2296c6"
+    },
+    "kits": [
+      "prince_khorne.base"
+    ]
+  },
+  {
+    "body": "prince_nurgle",
+    "direct": true,
+    "units": [
+      "unit_dae_daemon_prince_nurgle"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince_nurgle.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 190676,
+      "sha256": "f06e900c2e10cdb94c599065640b1d8ad88ba13cceb55893345158371e4bc8dd"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince_nurgle.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1162630,
+      "sha256": "be56132a377b183b504dd5db306719544028c16cffdc68b5ac5a5413aefb038b"
+    },
+    "kits": [
+      "prince_nurgle.base"
+    ]
+  },
+  {
+    "body": "prince_slaanesh",
+    "direct": true,
+    "units": [
+      "unit_dae_daemon_prince_slaanesh"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince_slaanesh.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 238332,
+      "sha256": "ad5a90b20f844c3814a5121bdbf58906ca5246eb2e57c5058e4aa09847e2b36c"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince_slaanesh.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 2349486,
+      "sha256": "e4e658bb7348818662ed8626c70421b4cfd20f3e057ed903e89a5dd954e31794"
+    },
+    "kits": [
+      "prince_slaanesh.base"
+    ]
+  },
+  {
+    "body": "prince_tzeentch",
+    "direct": true,
+    "units": [
+      "unit_dae_daemon_prince_tzeentch"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince_tzeentch.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 272372,
+      "sha256": "7db934eb38e49877daaef0f3d9107758a5609587f7144c8497ef4dc5ae2d7a4c"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/prince_tzeentch.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1577278,
+      "sha256": "822b67ccbfa5ee9665810adad6d57b0d24b64a56a04f759917951c430b9211ae"
+    },
+    "kits": [
+      "prince_tzeentch.base"
+    ]
+  },
+  {
+    "body": "raider",
+    "direct": true,
+    "units": [
+      "unit_cha_landraider"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/raider.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 914504,
+      "sha256": "78dcd89aaeee3c8de78bc410cbd17a477f9a878c17d048d06f282414fae6a562"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/raider.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 3387429,
+      "sha256": "83d38531cd2026e7663fdebf47f3d3af1aca890933f988e97f4b5f6e0f055982"
+    },
+    "kits": [
+      "raider.battery"
+    ]
+  },
+  {
+    "body": "raptor",
+    "direct": true,
+    "units": [
+      "unit_cha_raptor"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/raptor.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 84184,
+      "sha256": "5b782c9aa366864248219ecbe44d22b4466f347d8a0a0156e4cba5461a6513e9"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/raptor.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1278166,
+      "sha256": "6b0740de6e9bab434f190820f13a3f910bcff182571544f594b10023171f734d"
+    },
+    "kits": [
+      "raptor.flamer",
+      "raptor.melta",
+      "raptor.pistol",
+      "raptor.plasma_pistol"
+    ]
+  },
+  {
+    "body": "rhino",
+    "direct": true,
+    "units": [
+      "unit_cha_rhino"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/rhino.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 840560,
+      "sha256": "89ea19c1b4c7a7fea8480cda70b39e31a763bc20f6960c0f111b22cd3339419f"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/rhino.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 2680848,
+      "sha256": "efee6e8e43e95e8e6634ae5bbdb92b84f34977f9bc23096857f3d4389cabd9e8"
+    },
+    "kits": [
+      "rhino.base"
+    ]
+  },
+  {
+    "body": "rider",
+    "direct": true,
+    "units": [
+      "unit_dae_jugg"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/rider.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 282572,
+      "sha256": "cdcbf76f97808a5c760d5e9d145e626c1b10c56a5981ced5058610737ef6788a"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/rider.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1501038,
+      "sha256": "d7b7473fb829013bdeb8e104e1f8b51165226d7f32036b6ddfe1e488d2248d5d"
+    },
+    "kits": [
+      "rider.base"
+    ]
+  },
+  {
+    "body": "rubric",
+    "direct": true,
+    "units": [
+      "unit_cha_rubric_marine"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/rubric.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1226096,
+      "sha256": "ec83178a853efdd2acd0fd0e31b082c1474c5a0e6fc12296a97fa103d541d04e"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/rubric.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1588926,
+      "sha256": "f2ec3fb6a1f88977d3b4db5c138750d52a64d15182e77246827ac96af32d38b5"
+    },
+    "kits": [
+      "rubric.base",
+      "rubric.plasma_pistol"
+    ]
+  },
+  {
+    "body": "scarab",
+    "direct": false,
+    "units": [],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/scarab.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1269664,
+      "sha256": "8cd6e327d234d598ea12a5821ac3be6d11373bc8e18187ddfa0cdf42a15ea989"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/scarab.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 4495246,
+      "sha256": "89d7c3a5d878c3261bf33bab7747d07368bda89d266c916c12bfc3d7c015c3a0"
+    },
+    "kits": []
+  },
+  {
+    "body": "scorpion",
+    "direct": true,
+    "units": [
+      "unit_cha_brass_scorpion",
+      "unit_dae_greater_brass_scorpion"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/scorpion.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 458860,
+      "sha256": "5cf77723ef707fe5a0ac770ece67d5c7f52b860d3c1540edd28c3cd089717d49"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/scorpion.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1594446,
+      "sha256": "a4f408a322eda66b2fb0e7b6c4c057b6ebe61ff3b370c6eea762889fdd91f6e7"
+    },
+    "kits": [
+      "scorpion.base"
+    ]
+  },
+  {
+    "body": "screamer",
+    "direct": true,
+    "units": [
+      "unit_cha_screamers",
+      "unit_dae_screamers"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/screamer.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 68132,
+      "sha256": "02eac62c319262335a8515b44b07f21863b3904f36e170e954053760f21dd6e5"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/screamer.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 259110,
+      "sha256": "f70b9ec5a3be6a67d9a2ae191786ac0bf21a8b309f4368a63a95abb0dc0cd443"
+    },
+    "kits": [
+      "screamer.base"
+    ]
+  },
+  {
+    "body": "seer",
+    "direct": true,
+    "units": [
+      "unit_cha_psyker"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/seer.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 662164,
+      "sha256": "a33f879b7a9873a32196d806ab3c8aaa77e72517a9eb615319971ccc6a8e9c6a"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/seer.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 5317135,
+      "sha256": "dddd3f90ae508ec4ac17c4a5dce806258240c60786336024daa4257340f99043"
+    },
+    "kits": [
+      "seer.base"
+    ]
+  },
+  {
+    "body": "shadow",
+    "direct": true,
+    "units": [
+      "unit_dae_horblu"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/shadow.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 495988,
+      "sha256": "c15d36d8a2cb9647c040dd15656fce19f61a6a271ddb309e3eb806123db43c2f"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/shadow.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 342422,
+      "sha256": "6a19b689bc47e2c8a5efb68bcd735f1aae54ccbcb16b54465e03011b67b0257f"
+    },
+    "kits": [
+      "shadow.base"
+    ]
+  },
+  {
+    "body": "skull",
+    "direct": true,
+    "units": [
+      "unit_dae_lost_soul"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/skull.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 10700,
+      "sha256": "58871f93b6f224c5317806399052067c3c5cf3cd876db014a3624236a81c9be7"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/skull.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 100131,
+      "sha256": "71ce4eb89f2871d80a0360cf74cb6fb5c1ae056cbe5ace7939c550159113fe23"
+    },
+    "kits": [
+      "skull.base"
+    ]
+  },
+  {
+    "body": "slherald",
+    "direct": true,
+    "units": [
+      "unit_dae_slaanesh_herald"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/slherald.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 248092,
+      "sha256": "37b377e5011aaff141d7e49c45591095a0e9fae394231d7971e219c6ac186277"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/slherald.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1070998,
+      "sha256": "0799992e6bcfb5f24be9054bbb299b68095d9ed84e703d9dcc711dc01cdf8c43"
+    },
+    "kits": [
+      "slherald.base"
+    ]
+  },
+  {
+    "body": "spawn",
+    "direct": true,
+    "units": [
+      "unit_dae_hell_spawn",
+      "unit_dae_warp_spawn"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/spawn.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 657452,
+      "sha256": "6a89611072a1f746621f006930f82d020c7944f0245366ec3ac0fad4ea7538cd"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/spawn.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 5232902,
+      "sha256": "54935179a41a9ccf26772c7e2b4d8551d2793d0b52307b36735fd70ccc569784"
+    },
+    "kits": [
+      "spawn.base"
+    ]
+  },
+  {
+    "body": "talon",
+    "direct": true,
+    "units": [
+      "unit_cha_hell_talon"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/talon.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 33340,
+      "sha256": "6dc3d3f6629b75585078f10378d5f17323b8815bc6c04cd3b8c3f431df4d3221"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/talon.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1326146,
+      "sha256": "fd1b17c96318c18cca69ade06edd32d733bcb442f8d66c9bf3d20f1253ae70c6"
+    },
+    "kits": [
+      "talon.base"
+    ]
+  },
+  {
+    "body": "terminator",
+    "direct": false,
+    "units": [],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/terminator.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 258176,
+      "sha256": "bb594af903191660cb90b0f33a5fd51a476020dfab04f4777e079cdfdbc8570a"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/terminator.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1260854,
+      "sha256": "0f9f311d0d604b07299f5cfc51f7383fd3013448a3ea0e6428a47b7c60e3c742"
+    },
+    "kits": []
+  },
+  {
+    "body": "thirster",
+    "direct": true,
+    "units": [
+      "unit_cha_bloodthirster",
+      "unit_dae_bloodthirster",
+      "unit_dae_bloodthirster_angron"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/thirster.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 471748,
+      "sha256": "30602610250b175fd08fd15cda4494d64fd884514ed46a33269ab92291359dfb"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/thirster.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 724422,
+      "sha256": "be75198a6b1499010c00c256a369b1f99488045380fd6f122da3778fbad415c1"
+    },
+    "kits": [
+      "thirster.base"
+    ]
+  },
+  {
+    "body": "thunderhawk",
+    "direct": true,
+    "units": [
+      "unit_cha_thunderhawk"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/thunderhawk.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 398128,
+      "sha256": "ca12530b401050b50d85d32c7d6795652ecaf39eb8238d7fa5b627a54f819f6b"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/thunderhawk.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1945154,
+      "sha256": "755201a6e015af1a31d90a2b40f4233eb9d7f0ba6fe0c87fa8c94893040da972"
+    },
+    "kits": [
+      "thunderhawk.base"
+    ]
+  },
+  {
+    "body": "tzherald",
+    "direct": true,
+    "units": [
+      "unit_dae_tzeentch_herald"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/tzherald.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 773244,
+      "sha256": "46a2c0fd458824015dd10a59de41c1de9a89a41e22cccf11a243d89dc4fdcfb3"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/tzherald.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 7163718,
+      "sha256": "66f144e1ef8d261636846cab8381c228a11b3d0407d409fb43a4cf7f4c6affc8"
+    },
+    "kits": [
+      "tzherald.base"
+    ]
+  },
+  {
+    "body": "unclean",
+    "direct": true,
+    "units": [
+      "unit_cha_guo",
+      "unit_dae_guo"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/unclean.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 722488,
+      "sha256": "879e2c1c91b9fe5e0fc3bad8de3bdc29ddb2ed7e190251af5872c3b6893ff1c1"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/unclean.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1187006,
+      "sha256": "cf0c141a9531ddba1fd850b6a0714bc8f89129c9dcb2944f262ad4caac3f5cf6"
+    },
+    "kits": [
+      "unclean.base"
+    ]
+  },
+  {
+    "body": "undivided",
+    "direct": true,
+    "units": [
+      "unit_dae_daemon_prince"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/undivided.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 226000,
+      "sha256": "a4126dfa547a546639ccc8f3a541146447f0a5be09e939243c17b17a351933f1"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/undivided.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1100686,
+      "sha256": "abf61292925a9714b34286ba0bfe5dd8ad6a0461417801104c1cb645504c0bea"
+    },
+    "kits": [
+      "undivided.base"
+    ]
+  },
+  {
+    "body": "vindicator",
+    "direct": true,
+    "units": [
+      "unit_cha_vindicator"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/vindicator.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 403600,
+      "sha256": "50375a30a1a65e57ff8e60860d55a4f471a589f8e5b57c67d9c35b4bee278c0e"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/vindicator.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1897502,
+      "sha256": "b30706cfdd388d9758847acb1b125a64c24ad14c26c47538b4402104e0e51248"
+    },
+    "kits": [
+      "vindicator.base"
+    ]
+  },
+  {
+    "body": "wheel",
+    "direct": true,
+    "units": [
+      "unit_cha_deathwheel"
+    ],
+    "pose": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/wheel.pose",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 18124,
+      "sha256": "e1fd6a2e4855a4e3412f9de139d11ee7c944c5c85ab27c3b06b1c3412e54c3f0"
+    },
+    "skin": {
+      "path": "AIA/GameAssets/plugins/AIA.Chaos/Bodies/wheel.mkskin",
+      "archive": "AIA-Units-Legion-01.zip",
+      "bytes": 1315521,
+      "sha256": "31f243b155341fa943dfdd15786bbf0dd9640a16e85fcac06b59a4f3c648891d"
+    },
+    "kits": [
+      "wheel.base"
+    ]
+  }
+]

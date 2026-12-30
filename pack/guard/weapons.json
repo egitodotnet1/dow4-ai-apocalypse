@@ -1,0 +1,2293 @@
+{
+  "mounts": [
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_baneblade",
+      "mounts": [
+        {
+          "name": "Baneblade battle cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "2980ce7d-8f0e-5a33-92b9-16ff126c57f3",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": 0.0458,
+          "aimLeft": 180.0,
+          "aimRight": 180.0,
+          "blastForce": 24
+        },
+        {
+          "name": "Demolisher cannon",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "3d5f55c7-bfd1-5f1d-88b2-07b5a79ef807",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.29234,
+            -5.80218
+          ],
+          "mountYaw": 0.0014,
+          "aimLeft": 5.0,
+          "aimRight": 5.0,
+          "blastForce": 30
+        },
+        {
+          "name": "Front heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "761eb996-b374-5ab2-a8da-e7518724edbe",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            0.20775,
+            -4.67077
+          ],
+          "mountYaw": 0.2101,
+          "aimLeft": 45.0,
+          "aimRight": 45.0
+        },
+        {
+          "name": "L heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "4f6bfd62-0c05-5cd6-9c5d-d3c42b03b47c",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -6.21296,
+            -1.12751
+          ],
+          "mountYaw": -89.5279,
+          "aimLeft": 0.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "L lascannon",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_bdg_adm_turretsmall_cognislascannon",
+          "guid": "b2e9f5a1-10a9-5b26-bd02-2edda96c8709",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -6.10536,
+            -0.67603
+          ],
+          "mountYaw": 0.0448,
+          "aimLeft": 180.0,
+          "aimRight": 30.0
+        },
+        {
+          "name": "R heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "e28ee39a-e966-53bb-badf-db9b8d3ba769",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            4.16752,
+            -1.12751
+          ],
+          "mountYaw": 89.8662,
+          "aimLeft": 90.0,
+          "aimRight": 0.0
+        },
+        {
+          "name": "R lascannon",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_bdg_adm_turretsmall_cognislascannon",
+          "guid": "d8c016f4-e212-54ad-ac31-7a54500c5969",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            4.04887,
+            -0.67603
+          ],
+          "mountYaw": 0.023,
+          "aimLeft": 30.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "Co-axial autocannon",
+          "mount": "Co-axial Autocannon",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "c5849299-5fee-54f6-a371-87391c166c3c",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": 0.0458,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_basilisk",
+      "mounts": [
+        {
+          "name": "Earthshaker cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_imp_ordnance_bombast",
+          "guid": "3a8db44d-5655-5b21-b433-d77ccaacede1",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.0355,
+          "aimLeft": 120.0,
+          "aimRight": 120.0,
+          "blastForce": 24
+        },
+        {
+          "name": "Hull heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "247a29db-99d4-5039-9852-7206d3158db7",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -1.0595,
+            -2.9829
+          ],
+          "mountYaw": 0.0102,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_chimera",
+      "mounts": [
+        {
+          "name": "Multi-laser",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_imp_sentinel_multilaser",
+          "guid": "f1fc20d9-56b8-5dba-b922-759caf739418",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.6457,
+          "aimLeft": 180.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "Hull heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "674d25a7-ed31-55d5-b3fd-8ac6114e7021",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -1.67474,
+            -2.25089
+          ],
+          "mountYaw": 0.0017,
+          "aimLeft": 180.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "Lasgun port L1",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_imp_guardsman_lasgun",
+          "guid": "07f1bdec-396b-58a6-bd0e-17cc3c12b022",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.05648,
+            4.83269
+          ],
+          "mountYaw": -90.0001,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Lasgun port L2",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_imp_guardsman_lasgun",
+          "guid": "16191ac7-08e4-5f11-89de-86773b79b4f4",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.21403,
+            3.68139
+          ],
+          "mountYaw": -90.0001,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Lasgun port L3",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_imp_guardsman_lasgun",
+          "guid": "f908dffd-085c-51a8-9044-d1db4b9ccb9a",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.21403,
+            2.08147
+          ],
+          "mountYaw": -90.0,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Lasgun port R1",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_imp_guardsman_lasgun",
+          "guid": "1fbfa964-35d5-533e-a6d5-c2b4108be85c",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.94745,
+            4.83269
+          ],
+          "mountYaw": 89.9999,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Lasgun port R2",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_imp_guardsman_lasgun",
+          "guid": "25843928-07d6-54a1-91ab-5f962945665e",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.94745,
+            3.43844
+          ],
+          "mountYaw": 89.9999,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Lasgun port R3",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_imp_guardsman_lasgun",
+          "guid": "c03fe06c-0ec0-5854-881e-976d1df2ed8b",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.94743,
+            1.9923
+          ],
+          "mountYaw": 89.9999,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_chimera_kronus",
+      "mounts": [
+        {
+          "name": "Kronus autocannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "dcfebb29-d473-5f6e-b920-ecb43d40afdb",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.725,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Hull heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "8134b7f9-d765-5554-8df2-feacfcd53b48",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -1.12681,
+            -2.92302
+          ],
+          "mountYaw": 0.0017,
+          "aimLeft": 180.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "Lasgun port L1",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_imp_guardsman_lasgun",
+          "guid": "c7931555-0998-528a-96d1-9aa5c6f0116b",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -1.66471,
+            4.51793
+          ],
+          "mountYaw": -90.0,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Lasgun port L2",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_imp_guardsman_lasgun",
+          "guid": "897d4141-55c1-5261-bc9e-13e883524f41",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -1.66471,
+            2.99388
+          ],
+          "mountYaw": -90.0,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Lasgun port L3",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_imp_guardsman_lasgun",
+          "guid": "5dad9a2b-ad09-5aa2-9389-66fb7721486b",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -1.66471,
+            1.39811
+          ],
+          "mountYaw": -90.0,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Lasgun port R1",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_imp_guardsman_lasgun",
+          "guid": "6dd27dc8-3b6b-5966-93ba-5bdf9e9fc3ac",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            1.63441,
+            4.51793
+          ],
+          "mountYaw": 89.9999,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Lasgun port R2",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_imp_guardsman_lasgun",
+          "guid": "a7a322bb-3586-50ef-919b-63c72b8746b0",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            1.63441,
+            2.99388
+          ],
+          "mountYaw": 89.9999,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Lasgun port R3",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_imp_guardsman_lasgun",
+          "guid": "9f3a9a55-135f-59a0-bfc3-8bfd67666e76",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            1.63441,
+            1.39811
+          ],
+          "mountYaw": 89.9999,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Pintle heavy stubber",
+          "mount": "Heavy StubberT",
+          "weapon": "wpn_imp_rogaldorntank_hvystubber",
+          "guid": "826376ec-28db-5c0b-9caa-471ee939b713",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": 9.7127,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_firesword",
+      "mounts": [
+        {
+          "name": "Titan inferno cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_spm_invictor_incendiumcannon",
+          "guid": "02fc346d-de28-546a-9c98-112871bef045",
+          "main": true,
+          "autoFire": true,
+          "barrels": 3,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.0001,
+          "aimLeft": 180.0,
+          "aimRight": 15.0
+        },
+        {
+          "name": "Demolisher cannon",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "8528d752-67c9-50ae-8e25-cde9b359c49a",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.29187,
+            -5.80218
+          ],
+          "mountYaw": -0.5373,
+          "aimLeft": 5.0,
+          "aimRight": 5.0,
+          "blastForce": 30
+        },
+        {
+          "name": "Front heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "58fe406e-e8d2-5f4a-ba4c-9dbeb3393228",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            0.20792,
+            -4.67077
+          ],
+          "mountYaw": 0.1404,
+          "aimLeft": 45.0,
+          "aimRight": 45.0
+        },
+        {
+          "name": "L heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "1f3e4625-2411-57e2-9ddb-1c0944d07351",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -6.21251,
+            -1.1275
+          ],
+          "mountYaw": -90.5683,
+          "aimLeft": 0.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "L lascannon",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_bdg_adm_turretsmall_cognislascannon",
+          "guid": "6654e542-3d47-5ef5-8f57-463e744af694",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -6.10524,
+            -0.67603
+          ],
+          "mountYaw": 0.5582,
+          "aimLeft": 180.0,
+          "aimRight": 30.0
+        },
+        {
+          "name": "R heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "bfe94380-913a-53e2-b096-55061863df91",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            4.16796,
+            -1.12751
+          ],
+          "mountYaw": 89.9999,
+          "aimLeft": 90.0,
+          "aimRight": 0.0
+        },
+        {
+          "name": "R lascannon",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_bdg_adm_turretsmall_cognislascannon",
+          "guid": "8853baff-4bbe-5f88-a6c0-5c569ee7cba6",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            4.049,
+            -0.67603
+          ],
+          "mountYaw": -0.5373,
+          "aimLeft": 30.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "Co-axial autocannon",
+          "mount": "Co-axial Autocannon",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "f695799c-7476-56db-8d94-c4e879a84266",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.0001,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_griffon_mortar",
+      "mounts": [
+        {
+          "name": "Heavy mortar",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_adm_skorpius_belleroscannon_artillery",
+          "guid": "1c94b8e7-3c82-5326-a5e1-9437774190c2",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            0.978
+          ],
+          "mountYaw": -0.0456,
+          "aimLeft": 0.0,
+          "aimRight": 0.0,
+          "blastForce": 30
+        },
+        {
+          "name": "Hull heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "746eed0d-566c-53b4-8966-fd8d8ad9fc60",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -1.05461,
+            -2.9829
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_hellhound",
+      "mounts": [
+        {
+          "name": "Inferno cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_spm_invictor_incendiumcannon",
+          "guid": "ae29e809-d35b-51e9-b41f-dbe81dac9727",
+          "main": true,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.6471,
+          "aimLeft": 120.0,
+          "aimRight": 130.0
+        },
+        {
+          "name": "Hull heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "e79f3d48-1ae4-5c82-8199-b9d49deaf28f",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -1.74815,
+            -1.53991
+          ],
+          "mountYaw": -0.0,
+          "aimLeft": 20.0,
+          "aimRight": 20.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_hydra_aa_tank",
+      "mounts": [
+        {
+          "name": "Hydra autocannons",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_adm_dunecrawler_twinicarusautocannon",
+          "guid": "58264769-697f-5aad-9789-9f28d95f450b",
+          "main": true,
+          "autoFire": true,
+          "barrels": 4,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": 0.001,
+          "aimLeft": 180.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "Hull heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "78b83cc1-cd4a-5dd9-b545-2c0798a8f670",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -1.14159,
+            -4.83368
+          ],
+          "mountYaw": -0.0,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_laser_destroyer",
+      "mounts": [
+        {
+          "name": "Tank hunter cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_spm_repulsorexec_heavylaserdestroyer",
+          "guid": "7d9fa95e-1124-5c85-9554-14928f743cd0",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.6031,
+            -1.8419
+          ],
+          "mountYaw": 0.0456,
+          "aimLeft": 5.0,
+          "aimRight": 5.0,
+          "blastForce": 30
+        },
+        {
+          "name": "Pintle heavy stubber",
+          "mount": "Heavy StubberT",
+          "weapon": "wpn_imp_rogaldorntank_hvystubber",
+          "guid": "ef8eeb3d-8c2d-54f1-93cf-252bfcff0c0a",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.39595,
+            0.42217
+          ],
+          "mountYaw": 10.4832,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_lemanruss",
+      "mounts": [
+        {
+          "name": "Battle cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "ced1f4e0-1d9b-5ce5-a1d5-4c364712d524",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.0025,
+          "aimLeft": 180.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "Hull lascannon",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_bdg_adm_turretsmall_cognislascannon",
+          "guid": "a4636f25-5b21-5349-8866-8e70086629c1",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.59043,
+            -2.23969
+          ],
+          "mountYaw": -0.0024,
+          "aimLeft": 5.0,
+          "aimRight": 5.0
+        },
+        {
+          "name": "L sponson plasma cannon",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_imp_guardsman_plasmagun",
+          "guid": "23de23ab-9a67-5c30-ba9c-fbf652c47359",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.81454,
+            -0.32499
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 90.0,
+          "aimRight": 15.0
+        },
+        {
+          "name": "R sponson plasma cannon",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_imp_guardsman_plasmagun",
+          "guid": "2f6db030-e1c0-5657-a9dd-5c5cb500493d",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            2.82567,
+            -0.32136
+          ],
+          "mountYaw": -0.0,
+          "aimLeft": 15.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_lemanruss_annihilator",
+      "mounts": [
+        {
+          "name": "Twin lascannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_bdg_adm_turretsmall_cognislascannon",
+          "guid": "12df066d-0288-5db3-8610-19ef7fc78cc1",
+          "main": true,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.6033,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Hull lascannon",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_bdg_adm_turretsmall_cognislascannon",
+          "guid": "3cce79eb-72d5-552d-b921-4178859be315",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.58965,
+            -2.23028
+          ],
+          "mountYaw": 0.0151,
+          "aimLeft": 180.0,
+          "aimRight": 15.0
+        },
+        {
+          "name": "L sponson heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "b9cc7f4c-4c78-545f-8d9d-26c627ff6f1f",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.80407,
+            -0.32393
+          ],
+          "mountYaw": -90.0,
+          "aimLeft": 180.0,
+          "aimRight": 15.0
+        },
+        {
+          "name": "R sponson heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "5172da40-f4e7-503b-98fb-ec79e60337a3",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            2.81156,
+            -0.32032
+          ],
+          "mountYaw": 90.0,
+          "aimLeft": 15.0,
+          "aimRight": 180.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_lemanruss_conqueror",
+      "mounts": [
+        {
+          "name": "Conqueror cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "f37313f9-7491-5cb6-9dfe-c6110736ff9d",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.0022,
+          "aimLeft": 180.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "Hull heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "16a12772-3ac0-51f8-af44-838241433af1",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.58785,
+            -2.23024
+          ],
+          "mountYaw": -0.0024,
+          "aimLeft": 5.0,
+          "aimRight": 5.0
+        },
+        {
+          "name": "L sponson heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "94321376-fed3-5b8a-a9f6-519b54abbc74",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.80227,
+            -0.32389
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 90.0,
+          "aimRight": 15.0
+        },
+        {
+          "name": "R sponson heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "8dbf46e0-e382-5080-b0c7-38856ae4cd04",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            2.81335,
+            -0.32027
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 15.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Co-axial heavy bolter",
+          "mount": "Co-axial Autocannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "a2585ee0-b7bb-5667-855f-395108a3cb90",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.4649,
+          "aimLeft": 180.0,
+          "aimRight": 180.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_lemanruss_demolisher",
+      "mounts": [
+        {
+          "name": "Demolisher cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "0e4461d3-c454-5241-acb9-6d0df6e969dd",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.0022,
+          "aimLeft": 180.0,
+          "aimRight": 180.0,
+          "blastForce": 20
+        },
+        {
+          "name": "Hull heavy flamer",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "0391abc9-01b1-5aa0-a8c2-ef2aa12eb00c",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.75974,
+            -3.12431
+          ],
+          "mountYaw": -0.0021,
+          "aimLeft": 20.0,
+          "aimRight": 20.0
+        },
+        {
+          "name": "L sponson heavy flamer",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "7075967d-d233-590d-a444-b6884de19f69",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.80227,
+            -0.32389
+          ],
+          "mountYaw": 0.0001,
+          "aimLeft": 180.0,
+          "aimRight": 15.0
+        },
+        {
+          "name": "R sponson heavy flamer",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "93889ec3-6f0f-5435-ada3-edabf38c5c7d",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            2.81335,
+            -0.32027
+          ],
+          "mountYaw": -0.0,
+          "aimLeft": 15.0,
+          "aimRight": 180.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_lemanruss_eradicator",
+      "mounts": [
+        {
+          "name": "Eradicator nova cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "af56cfca-6776-5b88-bc48-05f3ce3f2b74",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.0021,
+          "aimLeft": 180.0,
+          "aimRight": 180.0,
+          "blastForce": 40
+        },
+        {
+          "name": "Hull heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "660d86e6-faa7-56b0-a580-580e9d76c1ce",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.58785,
+            -2.23024
+          ],
+          "mountYaw": -0.0024,
+          "aimLeft": 5.0,
+          "aimRight": 5.0
+        },
+        {
+          "name": "L sponson heavy flamer",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "4cce1790-dc88-58f5-b62c-ec77c2cf7ffc",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.80227,
+            -0.32389
+          ],
+          "mountYaw": 0.0001,
+          "aimLeft": 180.0,
+          "aimRight": 15.0
+        },
+        {
+          "name": "R sponson heavy flamer",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "769630b9-e729-523c-9000-18281f6b0ba3",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            2.81335,
+            -0.32027
+          ],
+          "mountYaw": -0.0,
+          "aimLeft": 15.0,
+          "aimRight": 180.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_lemanruss_executioner",
+      "mounts": [
+        {
+          "name": "Executioner plasma cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_spm_repulsorexec_plasmainci_plasmainci",
+          "guid": "8e038bdd-393f-5408-a6a5-8dbc7a3832ab",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.0021,
+          "aimLeft": 180.0,
+          "aimRight": 180.0,
+          "blastForce": 20
+        },
+        {
+          "name": "Hull lascannon",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_bdg_adm_turretsmall_cognislascannon",
+          "guid": "1cf23871-b53b-553f-9ee1-3ef5b2dc8c51",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.58785,
+            -2.23024
+          ],
+          "mountYaw": -0.0024,
+          "aimLeft": 5.0,
+          "aimRight": 5.0
+        },
+        {
+          "name": "L sponson plasma cannon",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_imp_guardsman_plasmagun",
+          "guid": "e317574b-02dd-5546-a3de-60c58c1adccd",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.80227,
+            -0.32389
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 90.0,
+          "aimRight": 5.0
+        },
+        {
+          "name": "R sponson plasma cannon",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_imp_guardsman_plasmagun",
+          "guid": "1d1ead8e-7f19-5d6c-9650-a988804e6224",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            2.81335,
+            -0.32027
+          ],
+          "mountYaw": -0.0,
+          "aimLeft": 5.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_lemanruss_exterminator",
+      "mounts": [
+        {
+          "name": "Exterminator twin autocannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "21b9676d-a867-5d5e-be51-ac66c984d3bd",
+          "main": true,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": 0.3345,
+          "aimLeft": 180.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "Hull heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "d82240ce-da2b-5870-8340-1fd009eb0e9a",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.58785,
+            -2.23024
+          ],
+          "mountYaw": -0.0024,
+          "aimLeft": 5.0,
+          "aimRight": 5.0
+        },
+        {
+          "name": "L sponson heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "d87a035f-f626-5ed7-93ee-a24b318d4f55",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.80227,
+            -0.32389
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 90.0,
+          "aimRight": 15.0
+        },
+        {
+          "name": "R sponson heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "0304dc2b-5f4a-59ca-bf05-feba13a210be",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            2.81335,
+            -0.32027
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 15.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_lemanruss_inferno",
+      "mounts": [
+        {
+          "name": "Inferno cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_spm_invictor_incendiumcannon",
+          "guid": "4b7eb15d-fe7a-5671-bba8-1518b6154beb",
+          "main": true,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.6033,
+          "aimLeft": 180.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "Hull heavy flamer",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "e73abf40-94a8-5eea-a679-5ae2b7e3e327",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.58965,
+            -2.23028
+          ],
+          "mountYaw": 0.0151,
+          "aimLeft": 20.0,
+          "aimRight": 20.0
+        },
+        {
+          "name": "L sponson heavy flamer",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "2ba5a848-a136-5180-8ccd-4eae267db50e",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.80407,
+            -0.32393
+          ],
+          "mountYaw": -90.0,
+          "aimLeft": 180.0,
+          "aimRight": 15.0
+        },
+        {
+          "name": "R sponson heavy flamer",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer",
+          "guid": "7da6818d-2b45-5515-a600-8eb98a8aa2a8",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            2.81156,
+            -0.32032
+          ],
+          "mountYaw": 90.0,
+          "aimLeft": 15.0,
+          "aimRight": 180.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_lemanruss_punisher",
+      "mounts": [
+        {
+          "name": "Punisher gatling cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_imp_rogaldorntank_castigatorgatling",
+          "guid": "232038d7-4f77-5033-ac99-8fb2997336bc",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.1424,
+          "aimLeft": 180.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "Hull heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "51edf00d-199d-5f1d-b1f4-41be7527b9d6",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.58785,
+            -2.23024
+          ],
+          "mountYaw": -0.0024,
+          "aimLeft": 5.0,
+          "aimRight": 5.0
+        },
+        {
+          "name": "L sponson heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "affa454a-1415-50f4-aa83-e6719d722caa",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.80227,
+            -0.32389
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 90.0,
+          "aimRight": 15.0
+        },
+        {
+          "name": "R sponson heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "853d43ec-22e6-5943-a78b-d3cc6c121001",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            2.81335,
+            -0.32027
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 15.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_lemanruss_vanquisher",
+      "mounts": [
+        {
+          "name": "Vanquisher cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_adm_skorpius_ferrumitecannon",
+          "guid": "6711d0ad-acab-56d7-8dd4-e68f199be114",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.0027,
+          "aimLeft": 180.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "Hull heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "970028f4-a9b7-5fbe-af63-18b37c1e2d36",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.58785,
+            -2.23024
+          ],
+          "mountYaw": -0.0024,
+          "aimLeft": 5.0,
+          "aimRight": 5.0
+        },
+        {
+          "name": "L sponson heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "6fc48312-c5aa-518e-ad5e-9f5a45e88bad",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.80227,
+            -0.32389
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 90.0,
+          "aimRight": 15.0
+        },
+        {
+          "name": "R sponson heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "0be027c3-4f7f-5907-86d5-d4349dda6850",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            2.81335,
+            -0.32027
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 15.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Co-axial heavy bolter",
+          "mount": "Co-axial Autocannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "86ec599e-c7d6-52b4-83cb-f26afb567e6f",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.4649,
+          "aimLeft": 180.0,
+          "aimRight": 180.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_lemanruss_vanquisher_command",
+      "mounts": [
+        {
+          "name": "Command Vanquisher cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_adm_skorpius_ferrumitecannon",
+          "guid": "29af0bbf-0791-5325-ad78-7b3c1382c263",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.0027,
+          "aimLeft": 180.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "Hull lascannon",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_bdg_adm_turretsmall_cognislascannon",
+          "guid": "cc4ab695-e21a-5bd0-8531-2c7a5a7884ea",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.58785,
+            -2.23024
+          ],
+          "mountYaw": -0.0024,
+          "aimLeft": 5.0,
+          "aimRight": 5.0
+        },
+        {
+          "name": "L sponson heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "35fb6a21-1a2b-576b-8228-9a9e7de84fe9",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -2.80227,
+            -0.32389
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 90.0,
+          "aimRight": 15.0
+        },
+        {
+          "name": "R sponson heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "5273980e-c279-59fc-8101-b741b49d7521",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            2.81335,
+            -0.32027
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 15.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "Co-axial heavy bolter",
+          "mount": "Co-axial Autocannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "ba1c43b8-ff6b-539f-8eb9-7090d1859510",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.4649,
+          "aimLeft": 180.0,
+          "aimRight": 180.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_sentinel",
+      "mounts": [
+        {
+          "name": "Armoured Sentinel multi-laser",
+          "mount": "Militarum Multi-Laser",
+          "weapon": "wpn_imp_sentinel_multilaser",
+          "guid": "144e6435-02c1-5dcb-a6e4-08a230461967",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.37888,
+            -1.59744
+          ],
+          "mountYaw": 0.9134,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_shadowsword",
+      "mounts": [
+        {
+          "name": "Volcano cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_adm_knightcastellan_volcanoalance",
+          "guid": "26ddeb18-14a2-5df2-b8a0-6fb876ee5c1d",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -0.2503,
+            1.3273
+          ],
+          "mountYaw": 0.3893,
+          "aimLeft": 5.0,
+          "aimRight": 5.0
+        },
+        {
+          "name": "L heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "a6733c32-db2d-53b0-94c3-5c890b1c4ddd",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -5.19273,
+            1.00717
+          ],
+          "mountYaw": -90.105,
+          "aimLeft": 0.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "R heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "04343f7a-1af0-5298-86f9-f20d345a9212",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            5.18774,
+            1.00718
+          ],
+          "mountYaw": 90.1412,
+          "aimLeft": 90.0,
+          "aimRight": 0.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_stormblade",
+      "mounts": [
+        {
+          "name": "Plasma blastgun",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_spm_repulsorexec_plasmainci_plasmainci",
+          "guid": "db92ad82-b8f4-51ce-8e7e-4396567394bc",
+          "main": true,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            0.0,
+            1.5811
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 5.0,
+          "aimRight": 5.0,
+          "blastForce": 36
+        },
+        {
+          "name": "Hull heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "fab533b8-e7b2-5533-88cb-59f382fd574e",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -1.8745,
+            -0.978
+          ],
+          "mountYaw": -0.0,
+          "aimLeft": 10.0,
+          "aimRight": 10.0
+        },
+        {
+          "name": "left heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "9ecaabf0-fe57-5db6-83a2-33d617c99c31",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -5.7126,
+            1.68223
+          ],
+          "mountYaw": -0.0,
+          "aimLeft": 90.0,
+          "aimRight": 7.0
+        },
+        {
+          "name": "left lascannon",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_bdg_spm_listeningpost_lastalon",
+          "guid": "b339bd63-dab5-5534-97d8-3a21869915d9",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -5.41788,
+            2.01175
+          ],
+          "mountYaw": -0.0,
+          "aimLeft": 180.0,
+          "aimRight": 10.0
+        },
+        {
+          "name": "right heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "10da6374-d392-5f7b-8d9f-79e6069d4950",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            5.69339,
+            1.68223
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 7.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "right lascannon",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_bdg_spm_listeningpost_lastalon",
+          "guid": "7464a53d-f206-5f7f-a215-ee4f3d954172",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            5.40719,
+            2.01175
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 5.0,
+          "aimRight": 180.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_stormhammer",
+      "mounts": [
+        {
+          "name": "Forward twin battle cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "82e71bea-9553-5bba-a9c4-a05fe5fb8578",
+          "main": true,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            0.0,
+            -0.07228
+          ],
+          "mountYaw": -0.0001,
+          "aimLeft": 180.0,
+          "aimRight": 180.0,
+          "blastForce": 30
+        },
+        {
+          "name": "Rear twin battle cannon",
+          "mount": "Co-axial Autocannon",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "4dd3e664-d21e-5777-a9bd-073990299785",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            2.61969,
+            4.59318
+          ],
+          "mountYaw": -0.0001,
+          "aimLeft": 180.0,
+          "aimRight": 180.0,
+          "blastForce": 30
+        },
+        {
+          "name": "LA lascannon",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_bdg_adm_turretsmall_cognislascannon",
+          "guid": "e2872a39-8b5b-5073-9702-2b1222a4297d",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -3.72168,
+            4.46717
+          ],
+          "mountYaw": 0.0456,
+          "aimLeft": 180.0,
+          "aimRight": 5.0
+        },
+        {
+          "name": "LA heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "cc6032cb-3799-51d3-867b-0b7463ed6f46",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -3.82895,
+            4.01569
+          ],
+          "mountYaw": -90.0206,
+          "aimLeft": 140.0,
+          "aimRight": 5.0
+        },
+        {
+          "name": "LB lascannon",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_bdg_adm_turretsmall_cognislascannon",
+          "guid": "c45dac3a-5ed1-5e3a-9b60-d84f28270129",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -3.72168,
+            -0.62619
+          ],
+          "mountYaw": 0.0455,
+          "aimLeft": 180.0,
+          "aimRight": 30.0
+        },
+        {
+          "name": "LB heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "af68a6c4-b87f-5d7b-b169-30d0b1d32e72",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -3.82895,
+            -1.07767
+          ],
+          "mountYaw": -90.0206,
+          "aimLeft": 90.0,
+          "aimRight": 0.0
+        },
+        {
+          "name": "RA lascannon",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_bdg_adm_turretsmall_cognislascannon",
+          "guid": "1704f381-a34b-5eb8-82ea-0108dbfcd818",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            6.43256,
+            4.46717
+          ],
+          "mountYaw": 0.0457,
+          "aimLeft": 5.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "RA heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "fc1714b6-c079-5117-8869-bd114f62ed2e",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            6.55152,
+            4.01569
+          ],
+          "mountYaw": 90.067,
+          "aimLeft": 5.0,
+          "aimRight": 140.0
+        },
+        {
+          "name": "RB lascannon",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_bdg_adm_turretsmall_cognislascannon",
+          "guid": "29be613f-4bb4-5a6a-8418-59b9ad1c3665",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            6.43256,
+            -0.62619
+          ],
+          "mountYaw": 0.0457,
+          "aimLeft": 30.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "RB heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "2544a50a-b838-5712-86bb-03639c78d6d8",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            6.55152,
+            -1.07767
+          ],
+          "mountYaw": 90.067,
+          "aimLeft": 0.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_stormlord",
+      "mounts": [
+        {
+          "name": "Vulcan mega-bolter",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_spm_repulsorexec_heavyonslaughtgatlingcannon",
+          "guid": "1ddcaacd-56a9-59c6-b5a2-5429ad695574",
+          "main": true,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            1.0269,
+            2.0701
+          ],
+          "mountYaw": -0.0,
+          "aimLeft": 1.0,
+          "aimRight": 1.0
+        },
+        {
+          "name": "Casemate heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "d5b5245a-d452-508f-84df-f2906fccd06a",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -1.2714,
+            -3.6675
+          ],
+          "mountYaw": 0.0456,
+          "aimLeft": 45.0,
+          "aimRight": 45.0
+        },
+        {
+          "name": "Front heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "11906d81-a8af-58c7-9636-19e2237fd352",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            1.2225,
+            -2.5428
+          ],
+          "mountYaw": -0.0192,
+          "aimLeft": 45.0,
+          "aimRight": 45.0
+        },
+        {
+          "name": "L heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "77983806-6f6a-56bd-91c7-2bbf89e61281",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -5.19273,
+            1.00718
+          ],
+          "mountYaw": -90.1027,
+          "aimLeft": 0.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "L lascannon",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_bdg_spm_listeningpost_lastalon",
+          "guid": "de50fcb3-ac37-5c78-a918-dc9290e88308",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -5.08546,
+            1.45865
+          ],
+          "mountYaw": 0.0455,
+          "aimLeft": 180.0,
+          "aimRight": 30.0
+        },
+        {
+          "name": "R heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "d54eebe2-2aa1-5067-a657-4bbf406e1a24",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            5.18774,
+            1.00718
+          ],
+          "mountYaw": 90.0841,
+          "aimLeft": 90.0,
+          "aimRight": 0.0
+        },
+        {
+          "name": "R lascannon",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_bdg_spm_listeningpost_lastalon",
+          "guid": "6e2e895d-c97e-5688-ad92-1db9d3540bb2",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            5.06878,
+            1.45865
+          ],
+          "mountYaw": 0.0457,
+          "aimLeft": 30.0,
+          "aimRight": 180.0
+        },
+        {
+          "name": "Co-axial autocannon",
+          "mount": "Co-axial Autocannon",
+          "weapon": "wpn_imp_rogaldorntank_coxialautocannon",
+          "guid": "b000651f-3f6b-52ae-a758-17e8132595f6",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            5.0856,
+            1.467
+          ],
+          "mountYaw": 0.0456,
+          "aimLeft": 90.0,
+          "aimRight": 90.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_stormsword",
+      "mounts": [
+        {
+          "name": "Siege cannon",
+          "mount": "Oppressor Cannon",
+          "weapon": "wpn_imp_rogaldorntank_oppressorcannon",
+          "guid": "e67c7060-15af-502b-af90-b4a1f25be848",
+          "main": true,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            0.0,
+            1.5811
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 5.0,
+          "aimRight": 5.0,
+          "blastForce": 30
+        },
+        {
+          "name": "Hull heavy bolter",
+          "mount": "Castigator Gatling Cannon",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "5c392c0b-b2fa-5c17-8858-14ad0941cc76",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -1.8745,
+            -0.97802
+          ],
+          "mountYaw": -0.0,
+          "aimLeft": 10.0,
+          "aimRight": 10.0
+        },
+        {
+          "name": "left heavy bolter",
+          "mount": "Heavy BolterL",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "40372c7e-d07a-51b1-87ff-5a0c1c4d4644",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -5.7126,
+            1.68223
+          ],
+          "mountYaw": -0.0,
+          "aimLeft": 90.0,
+          "aimRight": 7.0
+        },
+        {
+          "name": "left Flamestorm cannon",
+          "mount": "Heavy StubberL",
+          "weapon": "wpn_spm_invictor_incendiumcannon",
+          "guid": "de62692b-a3fd-5108-b1ac-676e31cb0114",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            -5.41788,
+            2.01175
+          ],
+          "mountYaw": -0.0,
+          "aimLeft": 180.0,
+          "aimRight": 15.0
+        },
+        {
+          "name": "right heavy bolter",
+          "mount": "Heavy BolterR",
+          "weapon": "wpn_imp_rogaldorntank_heavybolter",
+          "guid": "dc190a1e-4b84-5ac2-845e-1141de02ecbf",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            5.69339,
+            1.68223
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 7.0,
+          "aimRight": 90.0
+        },
+        {
+          "name": "right Flamestorm cannon",
+          "mount": "Heavy StubberR",
+          "weapon": "wpn_spm_invictor_incendiumcannon",
+          "guid": "c4a0dc76-5835-5982-a758-4a130918f022",
+          "main": false,
+          "autoFire": true,
+          "barrels": 1,
+          "origin": [
+            5.40719,
+            2.01175
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 15.0,
+          "aimRight": 180.0
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_taurox",
+      "mounts": []
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_valkyrie_transport",
+      "mounts": []
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_titan_reaver",
+      "mounts": [
+        {
+          "name": "Praedo Volcano",
+          "mount": "Arm R",
+          "weapon": "wpn_warlord_arm",
+          "guid": "48b82d2b-1f08-4516-9ca8-b19abbff79c1",
+          "main": true,
+          "autoFire": false,
+          "barrels": 1,
+          "origin": [
+            5.45,
+            0.1
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 26,
+          "aimRight": 26
+        },
+        {
+          "name": "Praedo Laser Blaster",
+          "mount": "Arm L",
+          "weapon": "wpn_warlord_carapace",
+          "guid": "b50553f5-0da0-4f07-aab7-9865ad4c9a53",
+          "main": false,
+          "autoFire": true,
+          "barrels": 3,
+          "origin": [
+            -5.5,
+            0.55
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 32,
+          "aimRight": 32
+        },
+        {
+          "name": "Praedo Missile Pod",
+          "mount": "Carapace",
+          "weapon": "wpn_adm_dunecrawler_gatlingrocket",
+          "guid": "be24b98a-683a-4527-bf25-b8a734bb64b2",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            0.0,
+            0.6
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 40,
+          "aimRight": 40
+        }
+      ]
+    },
+    {
+      "op": "setUnitWeapons",
+      "unit": "unit_am_titan_lucius",
+      "mounts": [
+        {
+          "name": "Lucius Arm R",
+          "mount": "Arm R",
+          "weapon": "wpn_warlord_carapace",
+          "guid": "4556a56f-b3e2-56be-b183-5d3cb811919c",
+          "main": true,
+          "autoFire": false,
+          "barrels": 2,
+          "origin": [
+            10.075659668703821,
+            -0.5019113300492611
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 28,
+          "aimRight": 28
+        },
+        {
+          "name": "Lucius Arm L",
+          "mount": "Arm L",
+          "weapon": "wpn_warlord_carapace",
+          "guid": "9b93cb43-0b98-540b-83e3-cd3bfe728662",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -10.075659668703821,
+            -0.5019113300492611
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 28,
+          "aimRight": 28
+        },
+        {
+          "name": "Lucius Crown R",
+          "mount": "Arm R",
+          "weapon": "wpn_warlord_carapace",
+          "guid": "946da134-100d-5a11-b899-fd05a5ff4950",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            7.855357861951496,
+            0.32394088669950744
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 5,
+          "aimRight": 31
+        },
+        {
+          "name": "Lucius Crown L",
+          "mount": "Arm L",
+          "weapon": "wpn_warlord_carapace",
+          "guid": "ebf9c57a-0a91-581a-b3cf-7434767f0e24",
+          "main": false,
+          "autoFire": true,
+          "barrels": 2,
+          "origin": [
+            -7.855357861951496,
+            0.32394088669950744
+          ],
+          "mountYaw": 0.0,
+          "aimLeft": 31,
+          "aimRight": 5
+        }
+      ]
+    }
+  ],
+  "weapons": {},
+  "options": {}
+}

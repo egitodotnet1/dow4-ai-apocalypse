@@ -1,0 +1,287 @@
+[
+  {
+    "op": "setFactionSelectable",
+    "faction": "ImperialGuard",
+    "heroes": [
+      "unit_imp_commander_default"
+    ]
+  },
+  {
+    "op": "startingStructureOverride",
+    "faction": "ImperialGuard",
+    "structure": "bdg_am_hq_s1",
+    "template": "bdg_spm_hq_s1"
+  },
+  {
+    "op": "setPointInfrastructure",
+    "faction": "ImperialGuard",
+    "powerNode": {
+      "open": "bdg_am_powernode_open_s1",
+      "edge": "bdg_am_powernode_edge_s1",
+      "corner": "bdg_am_powernode_corner_s1"
+    },
+    "generator": "bdg_am_powergenerator_s1",
+    "listeningPosts": [
+      "bdg_am_listeningpost_s1",
+      "bdg_am_listeningpost_s2",
+      "bdg_am_listeningpost_s3"
+    ]
+  },
+  {
+    "op": "aiProfile",
+    "faction": "ImperialGuard",
+    "donor": "SpaceMarine",
+    "structure": "bdg_am_hq_s1",
+    "idRemap": {
+      "bdg_spm_hq_s1": "bdg_am_hq_s1",
+      "bdg_spm_production1_s1": "bdg_am_barracks_s1",
+      "unit_spm_intercessor_boltrifle_default": "unit_am_conscripts",
+      "unit_spm_asintercessor_chainswd_default": "unit_am_stormtrooper",
+      "bdg_spm_production2_s1": "bdg_am_armored_command_s1",
+      "bdg_spm_researchcenter_s1": "bdg_am_armory_s1",
+      "bdg_spm_turretsmall_base_s1": "bdg_am_turretsmall_s1",
+      "bdg_spm_turretlarge_base_s1": "bdg_am_turretlarge_s1",
+      "bdg_imp_production1_s1": "bdg_am_barracks_s1",
+      "bdg_spm_production3_s1": "bdg_am_depot_s1",
+      "bdg_spm_redeployment_s1": "bdg_am_mars_pattern_s1"
+    },
+    "additionalProduction": {
+      "bdg_spm_production3_s1": [
+        "bdg_am_relay_s1"
+      ],
+      "bdg_spm_production2_s1": [
+        "bdg_am_industry_s1"
+      ]
+    },
+    "producers": {
+      "bdg_am_hq_s1": {
+        "line": [
+          "unit_am_conscripts"
+        ],
+        "command": [
+          "unit_am_commissar",
+          "unit_am_priest",
+          "unit_am_psyker",
+          "unit_am_command_squad_colonel",
+          "unit_am_commander_squad"
+        ],
+        "marksman": [
+          "unit_am_assassin"
+        ],
+        "elite": [
+          "unit_am_stormtrooper"
+        ]
+      },
+      "bdg_am_barracks_s1": {
+        "line": [
+          "unit_am_guardsmen"
+        ],
+        "fireteam": [
+          "unit_am_guardsmen_specialweapons",
+          "unit_am_heavy_weapons_team_squad",
+          "unit_am_heavy_weapons_team_support_squad"
+        ],
+        "elite": [
+          "unit_am_commissar_cadet",
+          "unit_am_kasrkin"
+        ],
+        "command": [
+          "unit_am_commander",
+          "unit_am_command_squad_advance_sp",
+          "unit_am_officer_squad",
+          "unit_am_officer_support_squad"
+        ],
+        "melee": [
+          "unit_am_ogryns"
+        ]
+      },
+      "bdg_am_depot_s1": {
+        "carrier": [
+          "unit_am_chimera",
+          "unit_am_chimera_kronus"
+        ],
+        "light": [
+          "unit_am_hellhound",
+          "unit_am_sentinel",
+          "unit_am_hydra_aa_tank"
+        ],
+        "artillery": [
+          "unit_am_griffon_mortar",
+          "unit_am_basilisk"
+        ],
+        "tank": [
+          "unit_am_laser_destroyer",
+          "unit_am_lemanruss",
+          "unit_am_lemanruss_vanquisher_command"
+        ]
+      },
+      "bdg_am_armored_command_s1": {
+        "tank": [
+          "unit_am_lemanruss_punisher",
+          "unit_am_lemanruss_exterminator",
+          "unit_am_lemanruss_conqueror",
+          "unit_am_lemanruss_vanquisher",
+          "unit_am_lemanruss_eradicator",
+          "unit_am_lemanruss_demolisher",
+          "unit_am_lemanruss_inferno",
+          "unit_am_lemanruss_annihilator",
+          "unit_am_lemanruss_executioner"
+        ]
+      },
+      "bdg_am_mars_pattern_s1": {
+        "capital": [
+          "unit_am_baneblade",
+          "unit_am_stormblade",
+          "unit_am_shadowsword",
+          "unit_am_stormsword",
+          "unit_am_stormhammer",
+          "unit_am_stormlord",
+          "unit_am_firesword"
+        ]
+      },
+      "bdg_am_industry_s1": {
+        "carrier": [
+          "unit_am_taurox"
+        ]
+      },
+      "bdg_am_relay_s1": {
+        "light": [
+          "unit_am_marauder_vigilant",
+          "unit_am_vulture",
+          "unit_am_thunderbolt",
+          "unit_am_valkyrie_gunship"
+        ],
+        "carrier": [
+          "unit_am_valkyrie_transport"
+        ],
+        "artillery": [
+          "unit_am_marauder"
+        ]
+      }
+    },
+    "roles": {
+      "line": {
+        "weights": [
+          90,
+          80,
+          55,
+          28,
+          20,
+          16,
+          10
+        ]
+      },
+      "elite": {
+        "weights": [
+          10,
+          20,
+          15,
+          12,
+          12,
+          8,
+          8
+        ]
+      },
+      "fireteam": {
+        "weights": [
+          0,
+          0,
+          18,
+          20,
+          20,
+          10,
+          8
+        ]
+      },
+      "melee": {
+        "weights": [
+          0,
+          0,
+          7,
+          5,
+          6,
+          5,
+          5
+        ]
+      },
+      "command": {
+        "weights": [
+          0,
+          0,
+          5,
+          5,
+          4,
+          3,
+          3
+        ]
+      },
+      "marksman": {
+        "weights": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "light": {
+        "weights": [
+          0,
+          0,
+          0,
+          14,
+          18,
+          9,
+          6
+        ]
+      },
+      "carrier": {
+        "weights": [
+          0,
+          0,
+          0,
+          14,
+          18,
+          9,
+          6
+        ]
+      },
+      "tank": {
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          24,
+          28
+        ]
+      },
+      "artillery": {
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          14,
+          14
+        ]
+      },
+      "capital": {
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        "purchaseCap": 1
+      }
+    }
+  }
+]

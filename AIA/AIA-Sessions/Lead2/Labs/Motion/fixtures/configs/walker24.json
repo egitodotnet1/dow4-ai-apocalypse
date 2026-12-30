@@ -1,0 +1,369 @@
+{
+  "schema": "glb-motion-audit/config@1",
+  "title": "Walking sculpture with 24 domes",
+  "model": {"root": "Root"},
+  "sampling": {"fps": 30},
+  "components": [
+    {"name": "hull", "role": "body", "nodes": ["Body"], "include_descendants": false},
+    {"name": "neck", "role": "neck", "nodes": ["Neck"]},
+    {"name": "skull", "role": "head", "nodes": ["Skull"]},
+    {"name": "jaw_left", "role": "jaw", "nodes": ["Jaw_L"]},
+    {"name": "jaw_right", "role": "jaw", "nodes": ["Jaw_R"]},
+    {"name": "lamp", "role": "ornament", "nodes": ["Lamp"]},
+    {"name": "arm_front_left", "role": "arm", "nodes": ["Arm_FL_Shoulder", "Arm_FL_Elbow", "Arm_FL_Hand"]},
+    {"name": "arm_front_right", "role": "arm", "nodes": ["Arm_FR_Shoulder", "Arm_FR_Elbow", "Arm_FR_Hand"]},
+    {"name": "arm_rear_left", "role": "arm", "nodes": ["Arm_RL_Shoulder", "Arm_RL_Elbow", "Arm_RL_Hand"]},
+    {"name": "arm_rear_right", "role": "arm", "nodes": ["Arm_RR_Shoulder", "Arm_RR_Elbow", "Arm_RR_Hand"]},
+    {"name": "leg_left", "role": "leg", "nodes": ["Leg_L_Hip", "Leg_L_Knee"]},
+    {"name": "foot_left", "role": "foot", "nodes": ["Foot_L"]},
+    {"name": "leg_right", "role": "leg", "nodes": ["Leg_R_Hip", "Leg_R_Knee"]},
+    {"name": "foot_right", "role": "foot", "nodes": ["Foot_R"]},
+    {"name": "staff", "role": "staff", "nodes": ["Staff"]},
+    {"name": "piston_sleeve", "role": "machinery", "nodes": ["Piston_Sleeve"]},
+    {"name": "piston_rod", "role": "machinery", "nodes": ["Piston_Rod"]},
+    {"name": "rotor", "role": "machinery", "nodes": ["Rotor"]},
+    {"name": "signal_pin", "role": "indicator", "nodes": ["Signal_Pin"]}
+  ],
+  "clips": [
+    {
+      "name": "Idle",
+      "loop": true,
+      "duration_s": {"min": 4.95, "max": 5.05},
+      "locomotion": {"mode": "stationary", "max_yaw_deviation_deg": 3.0, "max_root_deviation": 0.03},
+      "expected_channels": [
+        {"node": "Arm_FL_Shoulder", "path": "rotation"},
+        {"node": "Arm_FL_Elbow", "path": "rotation"},
+        {"node": "Arm_FL_Hand", "path": "rotation"},
+        {"node": "Arm_FR_Shoulder", "path": "rotation"},
+        {"node": "Arm_FR_Elbow", "path": "rotation"},
+        {"node": "Arm_FR_Hand", "path": "rotation"},
+        {"node": "Arm_RL_Shoulder", "path": "rotation"},
+        {"node": "Arm_RL_Elbow", "path": "rotation"},
+        {"node": "Arm_RL_Hand", "path": "rotation"},
+        {"node": "Arm_RR_Shoulder", "path": "rotation"},
+        {"node": "Arm_RR_Elbow", "path": "rotation"},
+        {"node": "Arm_RR_Hand", "path": "rotation"},
+        {"node": "Staff", "path": "translation"},
+        {"node": "Staff", "path": "rotation"}
+      ]
+    },
+    {
+      "name": "WalkInPlace",
+      "loop": true,
+      "duration_s": {"min": 3.95, "max": 4.05},
+      "locomotion": {"mode": "in_place", "treadmill_speed": 0.5, "max_yaw_deviation_deg": 3.0, "max_root_deviation": 0.03},
+      "expected_channels": [
+        {"node": "Arm_FL_Shoulder", "path": "rotation"},
+        {"node": "Arm_FL_Elbow", "path": "rotation"},
+        {"node": "Arm_FL_Hand", "path": "rotation"},
+        {"node": "Arm_FR_Shoulder", "path": "rotation"},
+        {"node": "Arm_FR_Elbow", "path": "rotation"},
+        {"node": "Arm_FR_Hand", "path": "rotation"},
+        {"node": "Arm_RL_Shoulder", "path": "rotation"},
+        {"node": "Arm_RL_Elbow", "path": "rotation"},
+        {"node": "Arm_RL_Hand", "path": "rotation"},
+        {"node": "Arm_RR_Shoulder", "path": "rotation"},
+        {"node": "Arm_RR_Elbow", "path": "rotation"},
+        {"node": "Arm_RR_Hand", "path": "rotation"},
+        {"node": "Staff", "path": "translation"},
+        {"node": "Staff", "path": "rotation"}
+      ]
+    },
+    {
+      "name": "WalkForward",
+      "loop": true,
+      "duration_s": {"min": 3.95, "max": 4.05},
+      "locomotion": {
+        "mode": "forward",
+        "distance": 2.0,
+        "distance_tolerance": 0.05,
+        "max_yaw_deviation_deg": 3.0,
+        "max_root_deviation": 0.03
+      },
+      "expected_channels": [
+        {"node": "Arm_FL_Shoulder", "path": "rotation"},
+        {"node": "Arm_FL_Elbow", "path": "rotation"},
+        {"node": "Arm_FL_Hand", "path": "rotation"},
+        {"node": "Arm_FR_Shoulder", "path": "rotation"},
+        {"node": "Arm_FR_Elbow", "path": "rotation"},
+        {"node": "Arm_FR_Hand", "path": "rotation"},
+        {"node": "Arm_RL_Shoulder", "path": "rotation"},
+        {"node": "Arm_RL_Elbow", "path": "rotation"},
+        {"node": "Arm_RL_Hand", "path": "rotation"},
+        {"node": "Arm_RR_Shoulder", "path": "rotation"},
+        {"node": "Arm_RR_Elbow", "path": "rotation"},
+        {"node": "Arm_RR_Hand", "path": "rotation"},
+        {"node": "Staff", "path": "translation"},
+        {"node": "Staff", "path": "rotation"}
+      ]
+    },
+    {
+      "name": "Turn",
+      "loop": true,
+      "duration_s": {"min": 3.95, "max": 4.05},
+      "locomotion": {"mode": "turning", "yaw_change_deg": 90.0, "max_yaw_deviation_deg": 3.0, "max_root_deviation": 0.03},
+      "expected_channels": [
+        {"node": "Arm_FL_Shoulder", "path": "rotation"},
+        {"node": "Arm_FL_Elbow", "path": "rotation"},
+        {"node": "Arm_FL_Hand", "path": "rotation"},
+        {"node": "Arm_FR_Shoulder", "path": "rotation"},
+        {"node": "Arm_FR_Elbow", "path": "rotation"},
+        {"node": "Arm_FR_Hand", "path": "rotation"},
+        {"node": "Arm_RL_Shoulder", "path": "rotation"},
+        {"node": "Arm_RL_Elbow", "path": "rotation"},
+        {"node": "Arm_RL_Hand", "path": "rotation"},
+        {"node": "Arm_RR_Shoulder", "path": "rotation"},
+        {"node": "Arm_RR_Elbow", "path": "rotation"},
+        {"node": "Arm_RR_Hand", "path": "rotation"},
+        {"node": "Staff", "path": "translation"},
+        {"node": "Staff", "path": "rotation"}
+      ]
+    }
+  ],
+  "checks": {
+    "independent_motion": [
+      {
+        "name": "arms",
+        "components": ["arm_front_left", "arm_front_right", "arm_rear_left", "arm_rear_right"],
+        "min_rotation_deg": 3.0,
+        "min_translation": 0.005
+      },
+      {
+        "name": "jaws",
+        "components": ["jaw_left", "jaw_right"],
+        "min_rotation_deg": 3.0,
+        "min_translation": 0.005,
+        "allowed_relations": [{"components": ["jaw_left", "jaw_right"], "relations": ["mirrored"]}]
+      },
+      {
+        "name": "head",
+        "components": ["neck", "skull"],
+        "expect": "moving",
+        "min_rotation_deg": 3.0,
+        "min_translation": 0.005
+      },
+      {
+        "name": "legs_walking",
+        "components": ["leg_left", "leg_right", "foot_left", "foot_right"],
+        "clips": ["WalkInPlace", "WalkForward", "Turn"],
+        "expect": "moving",
+        "min_rotation_deg": 3.0,
+        "min_translation": 0.005
+      },
+      {
+        "name": "legs_standing",
+        "components": ["leg_left", "leg_right", "foot_left", "foot_right"],
+        "clips": ["Idle"],
+        "expect": "frozen",
+        "min_rotation_deg": 0.5
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "domes",
+        "nodes": [{"regex": "^Dome_[0-9]+$"}],
+        "count": {"exact": 24},
+        "probe": {"nearest_to": [0.0, 1.0, 0.0]},
+        "displacement": {"min": 0.01, "max": 0.035},
+        "min_peaks": 2,
+        "period_s": {"min": 0.6, "max": 3.0},
+        "sync": {"mode": "forbid", "phase_tolerance_deg": 8.0}
+      },
+      {
+        "name": "gills",
+        "nodes": ["Gill_L", "Gill_R"],
+        "count": {"exact": 2},
+        "displacement": {"min": 0.01, "max": 0.035},
+        "min_peaks": 2,
+        "period_s": {"min": 0.6, "max": 3.0},
+        "sync": {"mode": "require", "phase_tolerance_deg": 8.0}
+      }
+    ],
+    "contacts": [
+      {
+        "type": "joint",
+        "name": "neck_base",
+        "component": "neck",
+        "other": "hull",
+        "a": {"node": "Body", "point": [0.0, 0.06, 0.665]},
+        "b": {"node": "Neck"},
+        "max_gap": 0.005
+      },
+      {
+        "type": "joint",
+        "name": "skull_on_neck",
+        "component": "skull",
+        "other": "neck",
+        "a": {"node": "Neck", "point": [0.0, 0.42, 0.0]},
+        "b": {"node": "Skull"},
+        "max_gap": 0.005
+      },
+      {
+        "type": "joint",
+        "name": "jaw_left_hinge",
+        "component": "jaw_left",
+        "other": "skull",
+        "a": {"node": "Skull", "point": [0.06, 0.07, 0.22]},
+        "b": {"node": "Jaw_L"},
+        "max_gap": 0.005
+      },
+      {
+        "type": "joint",
+        "name": "jaw_right_hinge",
+        "component": "jaw_right",
+        "other": "skull",
+        "a": {"node": "Skull", "point": [-0.06, 0.07, 0.22]},
+        "b": {"node": "Jaw_R"},
+        "max_gap": 0.005
+      },
+      {
+        "type": "joint",
+        "name": "arm_front_left_shoulder",
+        "component": "arm_front_left",
+        "other": "hull",
+        "a": {"node": "Body", "point": [0.36, 0.0, 0.4]},
+        "b": {"node": "Arm_FL_Shoulder"},
+        "max_gap": 0.005
+      },
+      {
+        "type": "joint",
+        "name": "arm_front_right_shoulder",
+        "component": "arm_front_right",
+        "other": "hull",
+        "a": {"node": "Body", "point": [-0.36, 0.0, 0.4]},
+        "b": {"node": "Arm_FR_Shoulder"},
+        "max_gap": 0.005
+      },
+      {
+        "type": "joint",
+        "name": "arm_rear_left_shoulder",
+        "component": "arm_rear_left",
+        "other": "hull",
+        "a": {"node": "Body", "point": [0.36, 0.0, -0.34]},
+        "b": {"node": "Arm_RL_Shoulder"},
+        "max_gap": 0.005
+      },
+      {
+        "type": "joint",
+        "name": "arm_rear_right_shoulder",
+        "component": "arm_rear_right",
+        "other": "hull",
+        "a": {"node": "Body", "point": [-0.36, 0.0, -0.34]},
+        "b": {"node": "Arm_RR_Shoulder"},
+        "max_gap": 0.005
+      },
+      {
+        "type": "joint",
+        "name": "ankle_left",
+        "component": "foot_left",
+        "other": "leg_left",
+        "a": {"node": "Leg_L_Knee", "point": [0.0, -0.58, 0.0]},
+        "b": {"node": "Foot_L"},
+        "max_gap": 0.005
+      },
+      {
+        "type": "joint",
+        "name": "ankle_right",
+        "component": "foot_right",
+        "other": "leg_right",
+        "a": {"node": "Leg_R_Knee", "point": [0.0, -0.58, 0.0]},
+        "b": {"node": "Foot_R"},
+        "max_gap": 0.005
+      },
+      {
+        "type": "grip",
+        "name": "staff_grip",
+        "component": "staff",
+        "other": "arm_front_right",
+        "hand": {"node": "Arm_FR_Hand", "point": [0.0, -0.055, 0.0]},
+        "shaft": {"node": "Staff", "start": [0.0, 0.0, 0.0], "end": [0.0, 1.7, 0.0]},
+        "grip_at": 0.9,
+        "max_gap": 0.01,
+        "max_slip": 0.02
+      },
+      {
+        "type": "slider",
+        "name": "piston",
+        "component": "piston_rod",
+        "other": "piston_sleeve",
+        "rod": {"node": "Piston_Rod", "start": [0.0, 0.32, 0.0], "end": [0.0, 0.0, 0.0]},
+        "socket": {"node": "Piston_Sleeve", "start": [0.0, 0.02, 0.0], "end": [0.0, 0.26, 0.0]},
+        "min_insertion": 0.05,
+        "max_insertion": 0.22,
+        "max_lateral": 0.004,
+        "max_angle_deg": 2.0
+      },
+      {
+        "type": "rigid",
+        "name": "lamp_mount",
+        "component": "lamp",
+        "other": "skull",
+        "carrier": "Skull",
+        "part": "Lamp",
+        "max_translation": 0.002,
+        "max_rotation_deg": 0.5
+      }
+    ],
+    "locomotion": [
+      {
+        "name": "gait",
+        "feet": [
+          {
+            "component": "foot_left",
+            "heel": {"node": "Foot_L", "point": [0.0, -0.1, -0.1]},
+            "toe": {"node": "Foot_L", "point": [0.0, -0.1, 0.22]}
+          },
+          {
+            "component": "foot_right",
+            "heel": {"node": "Foot_R", "vertices": [1, 2]},
+            "toe": {"node": "Foot_R", "vertices": [9, 10]}
+          }
+        ],
+        "contact_height": 0.015,
+        "max_slide": 0.015,
+        "max_heel_drift": 0.015,
+        "max_penetration": 0.008,
+        "max_float": 0.015,
+        "max_asymmetry": 0.1,
+        "planted": {
+          "Idle": {"foot_left": [[0.0, 5.0]], "foot_right": [[0.0, 5.0]]},
+          "WalkInPlace": {"foot_left": [[0.0, 0.58], [1.42, 2.58], [3.42, 4.0]], "foot_right": [[0.42, 1.58], [2.42, 3.58]]}
+        }
+      }
+    ],
+    "loops": {
+      "max_rotation_deg": 0.5,
+      "max_translation": 0.003,
+      "max_scale": 0.01,
+      "max_weight": 0.02,
+      "max_velocity_ratio": 6.0
+    },
+    "rotation_continuity": {"max_step_deg": 30.0, "min_spike_deg": 10.0, "spike_ratio": 8.0},
+    "clipping": [
+      {
+        "name": "clearances",
+        "pairs": [
+          ["arm_front_right", "staff"],
+          ["staff", "hull"],
+          ["staff", "leg_right"],
+          ["arm_rear_right", "staff"],
+          ["arm_front_left", "hull"],
+          ["arm_rear_left", "hull"],
+          ["leg_left", "leg_right"],
+          ["foot_left", "foot_right"],
+          ["piston_rod", "piston_sleeve"]
+        ],
+        "intentional_overlap": [["arm_front_right", "staff"]],
+        "proximity": 0.01,
+        "frame_step": 2
+      },
+      {
+        "name": "lamp_on_skull",
+        "clips": ["Idle"],
+        "pairs": [["lamp", "skull"]],
+        "proximity": 0.01,
+        "frame_step": 10
+      }
+    ]
+  }
+}

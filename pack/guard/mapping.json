@@ -1,0 +1,2050 @@
+{
+  "unit_am_assassin": {
+    "name": "Vindicare Assassin",
+    "template": "unit_spm_eliminator_boltsniper_default",
+    "via": [
+      "bdg_am_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      8,
+      153,
+      212,
+      213
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_baneblade": {
+    "name": "Baneblade",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      90,
+      189,
+      256,
+      280
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_basilisk": {
+    "name": "Basilisk",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_depot_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      67,
+      174,
+      257,
+      281
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_chimera": {
+    "name": "Chimera",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_depot_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      59,
+      60,
+      168,
+      282,
+      307
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_chimera_kronus": {
+    "name": "Chimera Assault Tank",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_depot_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      61,
+      169,
+      258,
+      283,
+      308
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_command_squad_advance_sp": {
+    "name": "Command Squad",
+    "template": "unit_imp_commander_default",
+    "via": [
+      "bdg_am_barracks_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      46,
+      162,
+      237
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_command_squad_colonel": {
+    "name": "Lord Commissar",
+    "template": "unit_imp_commander_default",
+    "via": [
+      "bdg_am_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      9,
+      154,
+      214
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_commander": {
+    "name": "General",
+    "template": "unit_imp_commander_default",
+    "via": [
+      "bdg_am_barracks_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      45,
+      161,
+      236
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_commander_squad": {
+    "name": "Primaris Psyker",
+    "template": "unit_spm_chflibruniq_default",
+    "via": [
+      "bdg_am_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      10,
+      155,
+      215
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_commissar": {
+    "name": "Commissar",
+    "template": "unit_imp_commander_default",
+    "via": [
+      "bdg_am_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      5,
+      150,
+      209
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_commissar_cadet": {
+    "name": "Commissar Cadets",
+    "template": "unit_imp_guardsman_shocktroop-lasgun",
+    "via": [
+      "bdg_am_barracks_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_shocktroop-lasgun"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      43,
+      159,
+      226,
+      227,
+      228,
+      229
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_conscripts": {
+    "name": "Imperial Conscripts",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_am_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      4,
+      12,
+      205,
+      206,
+      207,
+      208
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_firesword": {
+    "name": "Firesword",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      96,
+      195,
+      259,
+      284
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_griffon_mortar": {
+    "name": "Medusa",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_depot_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      65,
+      172,
+      260,
+      285
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_guardsmen": {
+    "name": "Imperial Guardsmen",
+    "template": "unit_imp_guardsman_lasgun_default",
+    "via": [
+      "bdg_am_barracks_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      41,
+      157,
+      216,
+      217,
+      218,
+      219
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_guardsmen_specialweapons": {
+    "name": "Special Weapons Team",
+    "template": "unit_imp_guardsman_plasmagun-max",
+    "via": [
+      "bdg_am_barracks_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      42,
+      158,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_heavy_weapons_team_squad": {
+    "name": "Heavy Weapons Support Team",
+    "template": "unit_imp_guardsman_grenadelauncher-max",
+    "via": [
+      "bdg_am_barracks_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      44,
+      160,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_heavy_weapons_team_support_squad": {
+    "name": "Heavy Weapons Support Team",
+    "template": "unit_imp_guardsman_grenadelauncher-max",
+    "via": [
+      "bdg_am_barracks_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      47,
+      163,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_hellhound": {
+    "name": "Hellhound",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_depot_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      62,
+      170,
+      261,
+      286
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_hydra_aa_tank": {
+    "name": "Hydra AA Tank",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_depot_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      66,
+      173,
+      262,
+      287
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_kasrkin": {
+    "name": "Kasrkins",
+    "template": "unit_imp_guardsman_shocktroop-lasgun",
+    "via": [
+      "bdg_am_barracks_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_shocktroop-lasgun"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      11,
+      48,
+      49,
+      244,
+      245,
+      246,
+      247
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_laser_destroyer": {
+    "name": "Thunderer/Laser Destroyer Tank",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_depot_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      68,
+      175,
+      263,
+      288
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_lemanruss": {
+    "name": "Leman Russ Battle-tank",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_depot_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      69,
+      70,
+      176,
+      289
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_lemanruss_annihilator": {
+    "name": "Leman Russ Annihilator",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_armored_command_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      84,
+      186,
+      264,
+      290
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_lemanruss_conqueror": {
+    "name": "Leman Russ Conqueror",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_armored_command_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      79,
+      181,
+      265,
+      291
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_lemanruss_demolisher": {
+    "name": "Leman Russ Demolisher",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_armored_command_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      82,
+      184,
+      266,
+      292
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_lemanruss_eradicator": {
+    "name": "Leman Russ Eradicator",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_armored_command_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      81,
+      183,
+      267,
+      293
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_lemanruss_executioner": {
+    "name": "Leman Russ Executioner",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_armored_command_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      85,
+      187,
+      268,
+      294
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_lemanruss_exterminator": {
+    "name": "Leman Russ Exterminator",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_armored_command_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      78,
+      180,
+      269,
+      295
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_lemanruss_inferno": {
+    "name": "Leman Russ Inferno",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_armored_command_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      83,
+      185,
+      270,
+      296
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_lemanruss_punisher": {
+    "name": "Leman Russ Punisher",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_armored_command_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      77,
+      179,
+      271,
+      297
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_lemanruss_vanquisher": {
+    "name": "Leman Russ Vanquisher",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_armored_command_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      80,
+      182,
+      272,
+      298
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_lemanruss_vanquisher_command": {
+    "name": "Lieutenant's Command Tank",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_depot_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      71,
+      177,
+      273,
+      299
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_marauder": {
+    "name": "Marauder Bomber",
+    "template": "unit_ork_deffkopta_rokkit_default",
+    "via": [
+      "bdg_am_relay_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      323,
+      324,
+      325
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_marauder_vigilant": {
+    "name": "Marauder Vigilant",
+    "template": "unit_ork_deffkopta_rokkit_default",
+    "via": [
+      "bdg_am_relay_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      326,
+      327,
+      328
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_mx_assault_intercessors": {
+    "name": "Assault Intercessors",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [
+      "bdg_am_mx_astartes_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      18
+    ],
+    "archives": []
+  },
+  "unit_am_mx_bladeguard": {
+    "name": "Bladeguard Veterans",
+    "template": "unit_spm_bladeguard_default",
+    "via": [
+      "bdg_am_mx_astartes_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      20
+    ],
+    "archives": []
+  },
+  "unit_am_mx_electro_priests": {
+    "name": "Electro-Priests",
+    "template": "unit_adm_electropriest_gauntlets_default",
+    "via": [
+      "bdg_am_mx_forge_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      32
+    ],
+    "archives": []
+  },
+  "unit_am_mx_eliminators": {
+    "name": "Eliminators",
+    "template": "unit_spm_eliminator_boltsniper_default",
+    "via": [
+      "bdg_am_mx_astartes_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      19
+    ],
+    "archives": []
+  },
+  "unit_am_mx_eradicators": {
+    "name": "Eradicators",
+    "template": "unit_spm_eradic_meltarifle_default",
+    "via": [
+      "bdg_am_mx_astartes_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      22
+    ],
+    "archives": []
+  },
+  "unit_am_mx_gladiator_reaper": {
+    "name": "Gladiator Reaper",
+    "template": "unit_spm_gladiator_reaper_default",
+    "via": [
+      "bdg_am_mx_astartes_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      24
+    ],
+    "archives": []
+  },
+  "unit_am_mx_intercessors": {
+    "name": "Intercessors",
+    "template": "unit_spm_intercessor_boltrifle_default",
+    "via": [
+      "bdg_am_mx_astartes_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      17
+    ],
+    "archives": []
+  },
+  "unit_am_mx_ironstrider": {
+    "name": "Ironstrider Ballistarius",
+    "template": "unit_adm_ironstrider_cognisauto_default",
+    "via": [
+      "bdg_am_mx_forge_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      29
+    ],
+    "archives": []
+  },
+  "unit_am_mx_kastelan": {
+    "name": "Kastelan Robot",
+    "template": "unit_adm_kastelan_incencomb_default",
+    "via": [
+      "bdg_am_mx_forge_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      33
+    ],
+    "archives": []
+  },
+  "unit_am_mx_kataphron_breachers": {
+    "name": "Kataphron Breachers",
+    "template": "unit_adm_katabreach_hvyarcrifle_default",
+    "via": [
+      "bdg_am_mx_forge_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      30
+    ],
+    "archives": []
+  },
+  "unit_am_mx_kataphron_destroyers": {
+    "name": "Kataphron Destroyers",
+    "template": "unit_adm_katadestroy_gravcannon_default",
+    "via": [
+      "bdg_am_mx_forge_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      31
+    ],
+    "archives": []
+  },
+  "unit_am_mx_knight_castellan": {
+    "name": "Knight Castellan",
+    "template": "unit_adm_knightcastellan_standard_default",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      36
+    ],
+    "archives": []
+  },
+  "unit_am_mx_onager_dunecrawler": {
+    "name": "Onager Dunecrawler",
+    "template": "unit_adm_dunecrawler_eradicbeamer_default",
+    "via": [
+      "bdg_am_mx_forge_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      34
+    ],
+    "archives": []
+  },
+  "unit_am_mx_redemptor": {
+    "name": "Redemptor Dreadnought",
+    "template": "unit_spm_dreadnoughtrdm_onsgatling_default",
+    "via": [
+      "bdg_am_mx_astartes_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      23
+    ],
+    "archives": []
+  },
+  "unit_am_mx_repulsor_executioner": {
+    "name": "Repulsor Executioner",
+    "template": "unit_spm_repulsorexec_plasmainci_default",
+    "via": [
+      "bdg_am_mx_astartes_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      25
+    ],
+    "archives": []
+  },
+  "unit_am_mx_sicarians": {
+    "name": "Sicarian Infiltrators",
+    "template": "unit_adm_sicarian_blades_default",
+    "via": [
+      "bdg_am_mx_forge_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      28
+    ],
+    "archives": []
+  },
+  "unit_am_mx_skitarii_rangers": {
+    "name": "Skitarii Rangers",
+    "template": "unit_adm_skiranger_galvrifle_default",
+    "via": [
+      "bdg_am_mx_forge_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      26
+    ],
+    "archives": []
+  },
+  "unit_am_mx_skitarii_vanguard": {
+    "name": "Skitarii Vanguard",
+    "template": "unit_adm_skivanguard_radium_default",
+    "via": [
+      "bdg_am_mx_forge_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      27
+    ],
+    "archives": []
+  },
+  "unit_am_mx_skorpius": {
+    "name": "Skorpius Disintegrator",
+    "template": "unit_adm_skorpius_ferrumitecannon",
+    "via": [
+      "bdg_am_mx_forge_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      35
+    ],
+    "archives": []
+  },
+  "unit_am_mx_terminators": {
+    "name": "Terminators",
+    "template": "unit_spm_terminator_stormbolter_tls",
+    "via": [
+      "bdg_am_mx_astartes_annex_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      21
+    ],
+    "archives": []
+  },
+  "unit_am_officer_squad": {
+    "name": "Field Command Lieutenant",
+    "template": "unit_imp_commander_default",
+    "via": [
+      "bdg_am_barracks_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      51,
+      165,
+      250
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_officer_support_squad": {
+    "name": "Fire Support Lieutenant",
+    "template": "unit_imp_commander_default",
+    "via": [
+      "bdg_am_barracks_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      52,
+      166,
+      251
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_ogryns": {
+    "name": "Ogryns",
+    "template": "unit_spm_asintercessor_chainswd_default",
+    "via": [
+      "bdg_am_barracks_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      50,
+      164,
+      248,
+      249
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_priest": {
+    "name": "Priest",
+    "template": "unit_spm_chaplainuniq_default",
+    "via": [
+      "bdg_am_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      6,
+      151,
+      210
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_psyker": {
+    "name": "Psyker",
+    "template": "unit_spm_chflibruniq_default",
+    "via": [
+      "bdg_am_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_lasgun_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      7,
+      152,
+      211
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_sentinel": {
+    "name": "Sentinel Scout Walker",
+    "template": "unit_imp_sentinel_multilas_default",
+    "via": [
+      "bdg_am_depot_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_sentinel_multilas_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      63,
+      64,
+      171,
+      300
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_shadowsword": {
+    "name": "Shadowsword Titanicus",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      92,
+      191,
+      274,
+      301
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_stormblade": {
+    "name": "Stormblade",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      91,
+      190,
+      275,
+      302
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_stormhammer": {
+    "name": "Stormhammer",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      94,
+      193,
+      276,
+      303
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_stormlord": {
+    "name": "Stormlord",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      95,
+      194,
+      277,
+      304
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_stormsword": {
+    "name": "Stormsword",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      93,
+      192,
+      278,
+      305
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_stormtrooper": {
+    "name": "Tempestus Aquilons",
+    "template": "unit_imp_guardsman_shocktroop-lasgun",
+    "via": [
+      "bdg_am_hq_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_guardsman_shocktroop-lasgun"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      139,
+      200,
+      252,
+      253,
+      254,
+      255
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_taurox": {
+    "name": "Taurox",
+    "template": "unit_imp_rogaldorntank_oppressor_default",
+    "via": [
+      "bdg_am_industry_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      130,
+      197,
+      279,
+      306,
+      309
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_thunderbolt": {
+    "name": "Thunderbolt",
+    "template": "unit_ork_deffkopta_rokkit_default",
+    "via": [
+      "bdg_am_relay_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      335,
+      336,
+      337
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_titan_bellum": {
+    "name": "Imperator-class Apocalypse Titan Bellum Virgo",
+    "template": "unit_warlord",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      121,
+      122,
+      123
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_titan_lucius": {
+    "name": "Lucius-Pattern Warlord Titan",
+    "template": "unit_warlord",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      109,
+      110,
+      111,
+      386
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip"
+    ]
+  },
+  "unit_am_titan_reaver": {
+    "name": "Praedo",
+    "template": "unit_reaver",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      101,
+      102,
+      103,
+      385
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_titan_sinister": {
+    "name": "Warlord-class Psi-Titan Clamor Silens",
+    "template": "unit_warlord",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      113,
+      114,
+      115
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_titan_warhound": {
+    "name": "Canis Rex",
+    "template": "unit_warhound",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      97,
+      98,
+      99
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_titan_warlord": {
+    "name": "Mars-Pattern Warlord Titan",
+    "template": "unit_warlord",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      105,
+      106,
+      107
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_titan_warmaster": {
+    "name": "Warmaster-class titan Imperator Immortalis",
+    "template": "unit_warlord",
+    "via": [
+      "bdg_am_mars_pattern_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      117,
+      118,
+      119
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_valkyrie_gunship": {
+    "name": "Valkyrie Gunship",
+    "template": "unit_ork_deffkopta_rokkit_default",
+    "via": [
+      "bdg_am_relay_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      338,
+      339,
+      340
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "unit_am_valkyrie_transport": {
+    "name": "Valkyrie Transport",
+    "template": "unit_ork_deffkopta_rokkit_default",
+    "via": [
+      "bdg_am_relay_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      329,
+      330,
+      331,
+      342,
+      343
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "unit_am_vulture": {
+    "name": "Vulture Gunship",
+    "template": "unit_ork_deffkopta_rokkit_default",
+    "via": [
+      "bdg_am_relay_s1"
+    ],
+    "menuDonors": [
+      "unit_imp_rogaldorntank_oppressor_default"
+    ],
+    "body": "",
+    "kit": "",
+    "reference": [
+      332,
+      333,
+      334
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "bdg_am_armored_command_s1": {
+    "name": "Armored Command",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      73,
+      74,
+      75,
+      76,
+      86,
+      178,
+      347
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "bdg_am_armory_s1": {
+    "name": "Tactica Control",
+    "template": "bdg_spm_researchcenter_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      132,
+      133,
+      134,
+      135,
+      198,
+      352
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "bdg_am_barracks_s1": {
+    "name": "Infantry Command",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      38,
+      39,
+      40,
+      53,
+      54,
+      156,
+      345
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "bdg_am_basilisk_magnus_s1": {
+    "name": "Basilisk Magnus",
+    "template": "bdg_spm_turretlarge_base_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      357,
+      358,
+      359,
+      360,
+      361
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "bdg_am_depot_s1": {
+    "name": "Mechanized Command",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      55,
+      56,
+      57,
+      58,
+      72,
+      167,
+      346
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "bdg_am_earthshaker_s1": {
+    "name": "Earthshaker Platform",
+    "template": "bdg_spm_turretlarge_base_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      146,
+      147,
+      148,
+      203,
+      356
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "bdg_am_hbturret_s1": {
+    "name": "Heavy Bolter Turret",
+    "template": "bdg_spm_turretsmall_twinhvybolter_tls",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      375,
+      376,
+      377,
+      378,
+      379
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "bdg_am_hq_s1": {
+    "name": "Field Command",
+    "template": "bdg_spm_hq_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      1,
+      2,
+      3,
+      37,
+      149,
+      344
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "bdg_am_industry_s1": {
+    "name": "Industry Command",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      126,
+      127,
+      128,
+      129,
+      131,
+      196,
+      351
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "bdg_am_listeningpost_s1": {
+    "name": "Listening Post",
+    "template": "bdg_spm_listeningpost_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      314,
+      319
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "bdg_am_listeningpost_s2": {
+    "name": "Fortified Position",
+    "template": "bdg_spm_listeningpost_s2",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      315,
+      320
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "bdg_am_listeningpost_s3": {
+    "name": "Heavily Fortified Position",
+    "template": "bdg_spm_listeningpost_s3",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      316,
+      321
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "bdg_am_mars_pattern_s1": {
+    "name": "Mars Pattern Command",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      87,
+      88,
+      89,
+      125,
+      188,
+      350
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "bdg_am_mx_astartes_annex_s1": {
+    "name": "Astartes Annex",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      13,
+      14,
+      348,
+      381,
+      383
+    ],
+    "archives": []
+  },
+  "bdg_am_mx_forge_annex_s1": {
+    "name": "Forge Annex",
+    "template": "bdg_spm_production2_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      15,
+      16,
+      349,
+      382,
+      384
+    ],
+    "archives": []
+  },
+  "bdg_am_powergenerator_s1": {
+    "name": "Plasma Generator",
+    "template": "bdg_spm_powergenerator_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      313,
+      318
+    ],
+    "archives": [
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "bdg_am_powernode_corner_s1": {
+    "name": "Regimental Power Node",
+    "template": "bdg_spm_powernode_corner_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      312
+    ],
+    "archives": []
+  },
+  "bdg_am_powernode_edge_s1": {
+    "name": "Regimental Power Node",
+    "template": "bdg_spm_powernode_edge_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      311
+    ],
+    "archives": []
+  },
+  "bdg_am_powernode_open_s1": {
+    "name": "Regimental Power Node",
+    "template": "bdg_spm_powernode_open_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      310
+    ],
+    "archives": []
+  },
+  "bdg_am_relay_s1": {
+    "name": "Communications Tower",
+    "template": "bdg_spm_redeployment_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      136,
+      137,
+      138,
+      199,
+      341,
+      353
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "bdg_am_tanktrap_s1": {
+    "name": "Tank Trap",
+    "template": "bdg_ork_cover_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      371,
+      372,
+      373,
+      374
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "bdg_am_turretlarge_s1": {
+    "name": "Turret Emplacement",
+    "template": "bdg_spm_turretlarge_base_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      143,
+      144,
+      145,
+      202,
+      355
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  },
+  "bdg_am_turretsmall_s1": {
+    "name": "Turret Emplacement",
+    "template": "bdg_spm_turretsmall_base_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      140,
+      141,
+      142,
+      201,
+      354
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "bdg_am_wall_fortified_s1": {
+    "name": "Heavily Fortified Defensive Wall",
+    "template": "bdg_ork_cover_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      367,
+      368,
+      369,
+      370
+    ],
+    "archives": [
+      "AIA-Units-Guard-02.zip",
+      "AIA-Units-Guard-03.zip"
+    ]
+  },
+  "bdg_am_wall_s1": {
+    "name": "Defensive Wall",
+    "template": "bdg_ork_cover_s1",
+    "via": [],
+    "menuDonors": [],
+    "body": "",
+    "kit": "",
+    "reference": [
+      363,
+      364,
+      365,
+      366
+    ],
+    "archives": [
+      "AIA-Units-Guard-01.zip",
+      "AIA-Units-Guard-02.zip"
+    ]
+  }
+}

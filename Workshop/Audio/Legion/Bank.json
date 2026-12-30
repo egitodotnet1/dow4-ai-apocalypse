@@ -1,0 +1,32 @@
+{
+  "name": "Legion",
+  "title": "Legion · converted unit voices",
+  "archive": "AIA-Audio-Legion-01.zip",
+  "download": "https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Audio-Legion-01.zip",
+  "index": {
+    "audio": "AIA/GameAssets/plugins/AIA.Chaos/Legion/Responses.pcm",
+    "bankHash": "5a68757be21d01aea4b996b3e5a95a270ffb998fdc55530ca20a26745344f73d",
+    "bytes": 118315546,
+    "route": "AIA/GameAssets/plugins/AIA.Chaos/Legion/Responses.bin",
+    "routeHash": "8f2048263ad46faf88bca6707724036b855385f4e5778f11be443b4c2768dc3d",
+    "clips": "Workshop/Audio/Legion/Clips.tsv",
+    "clipHash": "e11829ef1b6b75027d6cb159433f8420d8b5227cce1170f14bf769acd874859c",
+    "roles": "Workshop/Audio/Legion/Events.tsv",
+    "roleHash": "38f8fae17df96813dd8ff12e4bf1ad97343596e36858f56419345c3cc4bef7ba"
+  },
+  "unitIDs": 18,
+  "events": 1544,
+  "assignments": 6124,
+  "samples": 1004,
+  "seconds": 2682.892,
+  "sources": {
+    "Chaos Rises": 1004
+  },
+  "format": "signed 16-bit little-endian PCM",
+  "rate": [
+    22050
+  ],
+  "channels": [
+    1
+  ]
+}

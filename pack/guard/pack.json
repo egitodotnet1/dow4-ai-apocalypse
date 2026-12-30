@@ -1,0 +1,59 @@
+{
+  "id": "astra-militarum",
+  "name": "Imperial Guard",
+  "revision": "0.4.3-ua19-gm019.1-air2-cal1-annex1",
+  "builds": [
+    "6938.118397",
+    "6968.118629",
+    "7037.119288",
+    "7087.119646",
+    "7153.120364"
+  ],
+  "dependencies": [
+    "aiProfile",
+    "cloneBalance",
+    "cloneUnit",
+    "constructionRequirements",
+    "groundExitFrom",
+    "recruitOptions",
+    "setConstruction",
+    "setPointInfrastructure",
+    "setRecruits",
+    "setResearch",
+    "setTransport",
+    "setUnitAppearance",
+    "setUnitMesh",
+    "setUnitVisual",
+    "setUnitWeapons",
+    "setUpgrades",
+    "showScenarioHidden",
+    "structureUpgradeSlots",
+    "vehicleYawMounts",
+    "weaponBlastForce"
+  ],
+  "ops": 387,
+  "units": 79,
+  "structures": 25,
+  "recruits": 79,
+  "construction": 17,
+  "research": 0,
+  "definition": {
+    "path": "AIA/GameAssets/plugins/DoW4.ModKit.Packs/AstraMilitarumUA/astra-militarum.modkit.json",
+    "archive": "AIA-Units-Guard-01.zip",
+    "bytes": 386099,
+    "sha256": "ae7cff630834edcb1ed7c71445acad60da1c08e99e0010a6e0341bd4a7c62fd3"
+  },
+  "scope": "ModKit definitions and explicit menu entries. Recruitment prerequisites and runtime helpers still apply.",
+  "modkit": ">=0.4.3",
+  "portraits": 75,
+  "factionId": null,
+  "schemes": "Inherited Guard painter",
+  "helpers": [
+    "DoW4UAPort"
+  ],
+  "dataFiles": [
+    "AIA-Units-Guard-01.zip",
+    "AIA-Units-Guard-02.zip",
+    "AIA-Units-Guard-03.zip"
+  ]
+}

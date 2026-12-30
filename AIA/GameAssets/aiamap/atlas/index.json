@@ -1,0 +1,26 @@
+[
+  {
+    "id": "AIA_CalderaDuel_mp_2p_01",
+    "slug": "CalderaDuel",
+    "title": "Demeisen / AIA Sunreach 1v1",
+    "players": 2
+  },
+  {
+    "id": "AIA_CalderaTwins_mp_4p_01",
+    "slug": "CalderaTwins",
+    "title": "Demeisen / AIA Sunreach 2v2",
+    "players": 4
+  },
+  {
+    "id": "AIA_CalderaSiege_mp_8p_01",
+    "slug": "CalderaSiege",
+    "title": "Demeisen / AIA Sunreach 3v5",
+    "players": 8
+  },
+  {
+    "id": "AIA_NorthVandea_mp_4p_01",
+    "slug": "NorthVandea",
+    "title": "North Vandea  •  Ridge Siege",
+    "players": 4
+  }
+]
