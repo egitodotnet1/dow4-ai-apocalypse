@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 """Private, offline AIA batch importer. No installers, game calls, uploads or automatic downloads."""
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ from selection import detect_aliases, profile, select
 from sources import (Catalog, MIB, Staging, TYR, UA, check_path, dump, file_bytes,
                      identifier, load_json, require, safe, sha, walk_files)
 
-NOTICES = ("LICENSE", "MITNC-1.0.upstream.txt", "THIRD-PARTY-NOTICES.md", "GAME-SOURCES.md")
+NOTICES = ("LICENSE", "THIRD-PARTY-NOTICES.md", "GAME-SOURCES.md")
 REVIEW = "Offline review approach credited to 星辰StarrySky as described by the project owner."
 SCHEMA = "aia-cloudimports-v1"
 

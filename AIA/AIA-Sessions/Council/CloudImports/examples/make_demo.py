@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 """Generate a small test card, its external clip and two texture layers, entirely offline."""
 import argparse
 from pathlib import Path

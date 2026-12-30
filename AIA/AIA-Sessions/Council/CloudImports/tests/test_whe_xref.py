@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 """Synthetic cards exercise the WHE layout reported from the local source check."""
 import fixtures as f
 from test_import import Workspace

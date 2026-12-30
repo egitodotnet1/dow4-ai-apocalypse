@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
+# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
 """Read the written GLB back. Compare original triangles, bind, markers and matched frames."""
 from __future__ import annotations
 
