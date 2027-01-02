@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 using System;
 using KingArt.Ui.Public.Services;
 using KingArt.UI.ViewModels;

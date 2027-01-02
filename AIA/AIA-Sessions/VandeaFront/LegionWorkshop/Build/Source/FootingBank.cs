@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 namespace Demeisen.Chaos;
 internal sealed partial class Footing {
     static System.Collections.Generic.Dictionary<string,Footing> Define()=>new(System.StringComparer.Ordinal){

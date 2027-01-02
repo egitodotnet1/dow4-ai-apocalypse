@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // Addressable assignments are resolved here. No changes to an archetype, WeaponData or a puppet controller.
 using System;
 using System.IO;

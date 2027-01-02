@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // Match the existing private Guard structure art by scale, mesh and mount.
 // Move the visible child only. No creation, orders, aim, animation or visibility.
 using System;

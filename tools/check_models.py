@@ -1,4 +1,4 @@
-# Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+# Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 """Read the tool registry. Round-trip four included GLBs and optionally a Sunreach asset directory."""
 import argparse
 import csv

@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // The position, success and owning side always come from the installed pack's actual cast.
 // Only add short visual accents. Existing impact art and gameplay remain under pack control.
 using System;

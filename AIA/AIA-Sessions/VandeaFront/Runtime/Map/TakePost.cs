@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // Attack moves get a squad to the landmark. The actual ConquerSystem decides
 // whether standing there is enough, or an explicit, reversible order is needed.
 using System;

@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // The native game formats ResourceCostViewModel._amount as a whole number.
 // Change its visible text only when the model matches a real, fractional,
 // undiscounted-in-battle Chaos quote for the local skirmish player.

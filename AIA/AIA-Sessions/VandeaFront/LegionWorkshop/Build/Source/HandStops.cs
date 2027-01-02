@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 namespace Demeisen.Chaos;
 internal static class HandStops {
     static readonly Carry possessed=new Carry(17,new int[]{17},18,new float[][]{

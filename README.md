@@ -1,14 +1,16 @@
 # AI Apocalypse · Dawn of War IV
 
-Explore the factions, edit a model or build a plugin from Demeisen’s AI Apocalypse workshop.
+Original AI Apocalypse contributions on `main` are covered by the [Demeisen No Claude License 1.0](LICENSE), adapted from [MITNC-1.0](MITNC-1.0.upstream.txt). Section 2(e) prohibits submitting the work to Claude or using Claude to develop, review or modify it, including through third-party tools. [Third-party terms](THIRD-PARTY-NOTICES.md) still apply.
 
-**[Get the developer kit](https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Workshop-Developer-01.zip)** · [All downloads](docs/downloads.md) · [Unit roster](docs/roster.tsv) · [Model and image pairs](docs/studio.md) · [Build guide](docs/developers.md) · [Credits](CREDITS.md)
+**Release downloads are withdrawn.** Use this checkout for the current source and license. The links and inventories below describe earlier packages. Keep the notices included with any copies you already have.
+
+[Archive inventory](docs/downloads.md) · [Unit roster](docs/roster.tsv) · [Model and image pairs](docs/studio.md) · [Build guide](docs/developers.md) · [Credits](CREDITS.md)
 
 | Adrammelech | Castigator | Krork Warlord |
 | --- | --- | --- |
 | [![Adrammelech front view](Artwork/banelord/Render/banelord-a.jpg)](docs/studio.md) | [![Castigator front view](Artwork/Castigator/Render/Castigator-a.jpg)](AIA/AIA-Sessions/SunreachConquest/README.md) | [![Krork Warlord front view](Artwork/Krork-Warlord/Render/Krork-Warlord-a.jpg)](docs/studio.md) |
 
-The [workshop release](https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/tag/workshop-2026.12) holds 93 ZIPs. **Pick a project first.** The archives contain overlapping versions, art studies and developer inputs. Keep them outside the game until you have chosen a matching build. You can inspect the catalogue, artwork and performance worksheet without installing a mod.
+The workshop contained 93 ZIPs with overlapping versions, art studies and developer inputs. You can inspect the catalogue, artwork and performance worksheet from this checkout without installing a mod.
 
 ## Choose a starting point
 
@@ -44,13 +46,13 @@ Both faction releases include the **same [paired preview](https://github.com/egi
 
 [Check the two supported builds and rollback procedure](Thunderhawk/README.md) before trying the [experimental helper](https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Chaos-Thunderhawk-0.8.104.2-0.8.105.2.zip). Match the current helper hash and select the right DLL for AIA 0.8.104 or 0.8.105. The HQ delivery route and the Machine Pit gunship have separate paint logic. [Preview nine Chaos liveries](Workshop/Gunship/README.md) in the [offline 3D viewer](https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/workshop-2026.12/AIA-Workshop-Gunship-01.zip). A live skirmish is still needed to confirm the colour selected by the delivery sequence.
 
-## Download and verify
+## Verify an existing download
 
-The [file browser](docs/downloads.md) has the release links, sizes and checksums. The checkout also includes an optional download client for Python 3.11+. Run these commands from the repository root to list groups and retrieve just the developer kit.
+The [archive inventory](docs/downloads.md) records sizes and checksums for the withdrawn ZIPs. With Python 3.11+ you can list groups and verify a developer kit already in `Downloads/` from the repository root.
 
 ```text
 python -I -B download.py --groups
-python -I -B download.py AIA-Workshop-Developer-01.zip --download --extract work/developer
+python -I -B download.py AIA-Workshop-Developer-01.zip --verify
 python -I -B download.py --group materials-castigator
 ```
 

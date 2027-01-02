@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 """Generated geometry only. No model, clip, texture or checksum impersonates a game asset."""
 from collections import defaultdict
 import csv

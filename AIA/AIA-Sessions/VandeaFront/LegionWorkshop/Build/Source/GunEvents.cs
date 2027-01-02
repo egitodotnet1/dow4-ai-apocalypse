@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // Render-side listeners only. Never patch the systems which aim, roll a hit, spend resources or apply damage.
 using System;
 using System.Collections.Generic;

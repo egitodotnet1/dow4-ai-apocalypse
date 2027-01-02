@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 """Read a selective restore, corroborate copies and trace all requested asset dependencies."""
 from __future__ import annotations
 

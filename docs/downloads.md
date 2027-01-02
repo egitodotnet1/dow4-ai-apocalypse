@@ -1,4 +1,6 @@
-# Download the workshop
+# Workshop archive inventory
+
+**These downloads have been withdrawn.** The links, file lists and checksums below document the last published ZIPs. Use `--verify` for existing files. The ZIPs contain the terms shipped with those archives. The current source uses the [Demeisen No Claude License 1.0](../LICENSE).
 
 [GitHub release](https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/tag/workshop-2026.12) · [ZIP hashes](../manifests/SHA256SUMS.txt) · [Member hashes](../manifests/contents.tsv) · [Credits](../CREDITS.md)
 

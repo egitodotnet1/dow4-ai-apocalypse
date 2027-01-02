@@ -1,4 +1,4 @@
-// Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // Minimal, deterministic stand-ins for the game services used by ChaosPaint. Never a loadable plugin.
 using System;
 using System.Collections.Generic;

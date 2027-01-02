@@ -1,5 +1,5 @@
 // Derived from the owner's Castigator/Signal/jet.frag.
-// SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 using System;
 using System.Numerics;
 using System.Runtime.CompilerServices;

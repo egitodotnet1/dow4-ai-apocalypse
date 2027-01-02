@@ -1,4 +1,4 @@
-// Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // Slot-local livery for the Space Marine presentation inherited by Chaos, including HQ deliveries.
 using System;
 using System.Collections.Generic;

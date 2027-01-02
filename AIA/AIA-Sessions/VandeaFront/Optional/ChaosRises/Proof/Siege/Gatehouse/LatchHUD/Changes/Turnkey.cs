@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // Only immutable receipts cross between the simulation and the local UI.
 namespace NorthVandea;
 internal enum LatchChoice { None,Open,Close,Override,Bombard,Cease }

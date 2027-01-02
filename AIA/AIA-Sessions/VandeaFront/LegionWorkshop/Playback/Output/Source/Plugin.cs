@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // Companion to the matching Chaos pack. Uses only accepted Chaos infantry skin leases.
 // Armature hierarchy and meshes live on the explicitly modded renderer, never a donor asset.
 using System;

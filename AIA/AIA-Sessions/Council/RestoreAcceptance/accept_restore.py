@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 """Check a selected AIA restore offline. Emit one JSON object, never edit the restored tree."""
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // Battle coordinates. The signs and the sim derive their positions from the very
 // same blocker that is removed by Dw4Gates. Unity Z has the opposite sign.
 using System;

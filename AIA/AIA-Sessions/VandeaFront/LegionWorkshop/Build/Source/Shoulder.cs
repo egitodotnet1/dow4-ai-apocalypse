@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // Siege tactics for North Vandea. The only geometry used here is public. Do not
 // inspect a human garrison, touch stock targeting, teleport or supply waypoints
 // to another map. A native attack move remains free to stop and engage.

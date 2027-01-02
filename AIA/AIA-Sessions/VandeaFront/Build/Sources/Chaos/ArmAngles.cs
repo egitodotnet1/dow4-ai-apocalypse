@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // From arm_arcs.py. Parent axes use p and model axes use m. Angles in degrees.
 namespace Demeisen.Chaos;
 internal static partial class ArmBank {

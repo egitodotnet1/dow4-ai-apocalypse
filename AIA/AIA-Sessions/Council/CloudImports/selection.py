@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 """Pin entities to exact animators. Display aliases are never donor searches."""
 from __future__ import annotations
 

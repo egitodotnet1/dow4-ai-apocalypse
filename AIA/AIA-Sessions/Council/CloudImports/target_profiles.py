@@ -1,4 +1,4 @@
-# Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+# Copyright 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 """Opt-in adapters for exact AIA source pairs. Generic imports still require matching rest transforms."""
 from __future__ import annotations
 import copy

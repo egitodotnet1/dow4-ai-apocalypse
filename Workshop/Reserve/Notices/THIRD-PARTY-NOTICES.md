@@ -1,6 +1,6 @@
 # Rights and credits
 
-This workflow belongs to AI Apocalypse by Demeisen. The [project license](LICENSE) covers AIA contributions. Third-party terms remain in effect. The project owner confirms permission to distribute the converted mod assets in this workshop with credit. Check applicable terms for your own use and redistribution. The importer contains no raw game files.
+This workflow belongs to AI Apocalypse by Demeisen. The [project license](LICENSE) covers AIA contributions. It adapts [MITNC 1.0](MITNC-1.0.upstream.txt) with an additional condition in section 2(e). Third-party terms remain in effect. The project owner confirms permission to distribute the converted mod assets in this workshop with credit. Check applicable terms for your own use and redistribution. The importer contains no raw game files.
 
 ## Credits for the four conversions
 

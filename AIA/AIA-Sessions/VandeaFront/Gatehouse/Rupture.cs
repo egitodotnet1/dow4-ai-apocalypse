@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // The drawing clock follows the accepted simulation event. No shell, attacker
 // or target information is queried by the renderer. Local geometry is shared
 // by the player and the offline Vandea fly-through.

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 """Read-only, case-insensitive data layers. No archive is extracted wholesale."""
 from __future__ import annotations
 

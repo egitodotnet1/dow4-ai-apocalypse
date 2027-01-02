@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // Adapted within AIA from Continuity-R2/DirectPolicy.cs (6b5e9fef13c2).
 using System;
 namespace Demeisen.Chaos.Sound;

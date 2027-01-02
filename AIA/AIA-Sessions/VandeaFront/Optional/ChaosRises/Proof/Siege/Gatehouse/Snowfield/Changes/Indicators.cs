@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // Visuals only. The terrain module still owns every moving door, its material,
 // and the native world. No Unity colliders, polling for troops or light sources.
 using System;

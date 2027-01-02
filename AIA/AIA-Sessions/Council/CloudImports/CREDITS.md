@@ -16,6 +16,7 @@ AIA is a project by Demeisen. This importer works with the original **DoW4-UA-Po
 The project recognises the original game creators, Ultimate Apocalypse contributors, Tyranids mod team and individual asset authors. Preserve each supplied author's credits, component identification and licence. Conversion does not transfer ownership. The project terms cover original AIA contributions only. Review separate permissions for the game, mods, dependencies and converted material.
 
 - [Project licence](Notices/LICENSE)
+- [Upstream licence text](Notices/MITNC-1.0.upstream.txt)
 - [Third-party notices](Notices/THIRD-PARTY-NOTICES.md)
 - [Project game-source notes](Notices/GAME-SOURCES.md)
 

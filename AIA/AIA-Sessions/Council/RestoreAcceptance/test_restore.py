@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 """All data are generated cards. The real wave is used for metadata and rejection tests only."""
 import argparse
 import contextlib

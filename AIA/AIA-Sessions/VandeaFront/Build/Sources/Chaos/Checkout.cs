@@ -1,4 +1,4 @@
-// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+// (c) 2026 Demeisen. SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 // Finish pricing privately registered upgrades before the battle sees them.
 // Never alter the shared prototype, a mixed-faction entry, or any live wallet.
 using System;

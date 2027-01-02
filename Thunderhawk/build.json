@@ -9,25 +9,25 @@
   "modkit": "b2aaf7a11f69d9267a2a1e11303d0e45e8dea6596aba7b1dc4a95a26f6af00d0",
   "check": {
     "sources": {
-      "Armour.cs": "6f265d586afd14c48cd463ef6d7b876f8f57765588d19950bf14ad629193c2e2",
-      "ChaosPaint.cs": "597d8016a43e95c56b34c4b96044e8982c4c4bb166f324b93fa14d5d58a3082d",
-      "ChaosPolicy.cs": "d8bcde0691ea8f955ed4b3ff56e108731f343e7be34e34b239bb4598e68e6b77",
+      "Armour.cs": "cf5fe9b4d2607b6f372f2aecf0444e01aa4745815db978ad26104271e739346c",
+      "ChaosPaint.cs": "bdd37a52e099fb5f9bba1dbb14ec23eaee46475fbe265398c11b760d34012e6d",
+      "ChaosPolicy.cs": "3c274e9e4522250b640d9f223e35a2b872860f5e3903f4a9f8de972dd8d55833",
       "ChapterColours.cs": "60770e7d2ca64f5e55c6afc75373d83d4556c7ca6ae75183f5754d9e419fe61c",
-      "Gunship.cs": "bff3f8f0fcd4b1b066ad36ce33eeba09fcb4c8d0d448fb791779f5dfdabb1a0a",
-      "Test/Colours.cs": "c359df7041602433e33ba00eb27796462be036fc5cc9bbc24eef462cc9fcada9",
-      "Test/GunshipTrial.cs": "877f0ab908e6e922e68b3b02032d26ab3ddd2c633577c724e4409a1708cf2be9",
-      "Test/LeaseDoubles.cs": "2783f07342bdf260136833bb512c4cc5e394e32e9bac00d6889e9d100fde2744",
-      "Test/PainterDoubles.cs": "95cf2e7a7dddb47794e49d5fc56601639f766e5db4ec4eeb5a48bbcfa68f10ed"
+      "Gunship.cs": "e9d378073e9d3ffa8110ee92658484361e50f1b1ff0f0abfd61b765d08952ac2",
+      "Test/Colours.cs": "e2e2d83252f95b2c274de38cd4a3c4de58ec38ec918fbf25cdc45edc1f5346e2",
+      "Test/GunshipTrial.cs": "5fe91c515733f2ec8a740b467f1a0a518b25e449f96e0a14a51d2c5bd77e9c98",
+      "Test/LeaseDoubles.cs": "eea028e5ba78bd26ba75f7ce7c2e668d3bfd897f0088ee033e8369c807b289e6",
+      "Test/PainterDoubles.cs": "962e864182c4226b8fbefa02474579d864e01a92cb5bb384cd7a0fbd47419bbf"
     }
   },
   "104": {
     "sources": {
-      "104/Plugin.cs": "c7dcc51e7523e77a651286eba3a3794462ecbd237c902fd17fe2f086939f6316",
-      "Armour.cs": "6f265d586afd14c48cd463ef6d7b876f8f57765588d19950bf14ad629193c2e2",
-      "ChaosPaint.cs": "597d8016a43e95c56b34c4b96044e8982c4c4bb166f324b93fa14d5d58a3082d",
-      "ChaosPolicy.cs": "d8bcde0691ea8f955ed4b3ff56e108731f343e7be34e34b239bb4598e68e6b77",
+      "104/Plugin.cs": "5fbd9edbfebfdb0ba6316a20be5b53809de6c80947278d2dcc0dea2f3e540517",
+      "Armour.cs": "cf5fe9b4d2607b6f372f2aecf0444e01aa4745815db978ad26104271e739346c",
+      "ChaosPaint.cs": "bdd37a52e099fb5f9bba1dbb14ec23eaee46475fbe265398c11b760d34012e6d",
+      "ChaosPolicy.cs": "3c274e9e4522250b640d9f223e35a2b872860f5e3903f4a9f8de972dd8d55833",
       "ChapterColours.cs": "60770e7d2ca64f5e55c6afc75373d83d4556c7ca6ae75183f5754d9e419fe61c",
-      "Gunship.cs": "bff3f8f0fcd4b1b066ad36ce33eeba09fcb4c8d0d448fb791779f5dfdabb1a0a"
+      "Gunship.cs": "e9d378073e9d3ffa8110ee92658484361e50f1b1ff0f0abfd61b765d08952ac2"
     },
     "sha256": "092ee47f4d981bb175f7bfd2b25cb1a4f8a9bfa8d0242e048e68dc24a9c5ced5",
     "replaces": "22cb12f96e715c24f495381065ba32844dd15619a6bc55e8e88725cd2ebedba7",
@@ -35,12 +35,12 @@
   },
   "105": {
     "sources": {
-      "105/Plugin.cs": "51e62916ca939240b0128e6f508a35e80ddcbc997382fe59c51b4373b3a6c571",
-      "Armour.cs": "6f265d586afd14c48cd463ef6d7b876f8f57765588d19950bf14ad629193c2e2",
-      "ChaosPaint.cs": "597d8016a43e95c56b34c4b96044e8982c4c4bb166f324b93fa14d5d58a3082d",
-      "ChaosPolicy.cs": "d8bcde0691ea8f955ed4b3ff56e108731f343e7be34e34b239bb4598e68e6b77",
+      "105/Plugin.cs": "503674b0a12de70ff3cc366005d6975fc7ae564844c48b1007a7d55cd5d65ea3",
+      "Armour.cs": "cf5fe9b4d2607b6f372f2aecf0444e01aa4745815db978ad26104271e739346c",
+      "ChaosPaint.cs": "bdd37a52e099fb5f9bba1dbb14ec23eaee46475fbe265398c11b760d34012e6d",
+      "ChaosPolicy.cs": "3c274e9e4522250b640d9f223e35a2b872860f5e3903f4a9f8de972dd8d55833",
       "ChapterColours.cs": "60770e7d2ca64f5e55c6afc75373d83d4556c7ca6ae75183f5754d9e419fe61c",
-      "Gunship.cs": "bff3f8f0fcd4b1b066ad36ce33eeba09fcb4c8d0d448fb791779f5dfdabb1a0a"
+      "Gunship.cs": "e9d378073e9d3ffa8110ee92658484361e50f1b1ff0f0abfd61b765d08952ac2"
     },
     "sha256": "76a082f2e35b98c4424aed5ab4e59a381edbdc321325452e112949d934fba5cf",
     "replaces": "17fbf680ae80cc3322d7c49d83cbba3d89141cb8a6ffe498e955a33c2236dbf3",

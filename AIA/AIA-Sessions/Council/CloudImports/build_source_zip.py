@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-2.0
+# SPDX-License-Identifier: LicenseRef-Demeisen-AIA-NoClaude-1.0
 """Build a deterministic source ZIP using an explicit text-only file list."""
 from pathlib import Path
 import argparse
@@ -18,7 +18,7 @@ PUBLIC = (
     "relic_data.py", "glb_export.py", "audit.py", "build_source_zip.py",
     "examples/make_demo.py", "tests/fixtures.py", "tests/run.py", "tests/test_import.py",
     "tests/test_whe_xref.py", "WHE-XREF.md",
-    "tests/test_sources.py", "Notices/LICENSE",
+    "tests/test_sources.py", "Notices/LICENSE", "Notices/MITNC-1.0.upstream.txt",
     "Notices/THIRD-PARTY-NOTICES.md", "Notices/GAME-SOURCES.md",
 )
 
